@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="UnitDefinition" format=3]
+[ext_resource type="Script" path="res://scripts/content/unit_definition.gd" id="u"]
+[ext_resource type="Texture2D" path="res://assets/art/expansion_20261210/eclipse_cultist.png" id="art"]
+[ext_resource type="Resource" path="res://data/skills/none.tres" id="none"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_shadow_tiles.tres" id="a0"]
+
+[sub_resource type="AtlasTexture" id="Portrait"]
+atlas = ExtResource("art")
+region = Rect2(238, 190, 487, 487)
+filter_clip = true
+
+[resource]
+script = ExtResource("u")
+role = 8
+allegiance = 1
+unit_key = &"eclipse_cultist"
+display_name = "Eclipse Cultist"
+max_hp = 140
+attack = 10
+defense = 24
+magic_attack = 22
+magic_defense = 28
+footprint = 1
+link_skill_1 = ExtResource("none")
+link_skill_2 = ExtResource("none")
+link_skill_3 = ExtResource("none")
+portrait = SubResource("Portrait")
+full_body = ExtResource("art")
+xp_reward = 5
+hp_growth = 0.08
+allowed_stages = Array[int]([18, 19, 20])
+encounter_actions = Array[Resource]([ExtResource("a0")])

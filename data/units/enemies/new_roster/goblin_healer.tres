@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="UnitDefinition" format=3 uid="uid://d3xq1r2bhb2h3"]
+
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="1_crbh6"]
+[ext_resource type="Texture2D" uid="uid://dy11pmnred0bt" path="res://assets/art/enemies_20261019/goblin_healer.png" id="art"]
+[ext_resource type="Resource" uid="uid://dwjfru8a07tef" path="res://data/skills/none.tres" id="none"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="u"]
+
+[sub_resource type="AtlasTexture" id="Portrait"]
+atlas = ExtResource("art")
+region = Rect2(174, 0, 675, 675)
+filter_clip = true
+
+[resource]
+script = ExtResource("u")
+role = 8
+allegiance = 1
+element = 4
+action_interval = 3
+unit_key = &"goblin_healer"
+display_name = "Goblin Holy Shaman"
+max_hp = 135
+attack = 4
+link_skill_1 = ExtResource("none")
+link_skill_2 = ExtResource("none")
+link_skill_3 = ExtResource("none")
+portrait = SubResource("Portrait")
+full_body = ExtResource("art")
+hp_growth = 0.08
+basic_action = 3
+allowed_stages = Array[int]([5])
+tactic = 2

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EncounterAction" format=3 uid="uid://du1eem35mvbnl"]
+
+[ext_resource type="Script" uid="uid://dbrwuj1qe3wck" path="res://scripts/content/encounter_action.gd" id="a"]
+[ext_resource type="Resource" uid="uid://d1ovydrbktq1e" path="res://data/units/enemies/new_roster/skeleton_sword.tres" id="summon"]
+
+[resource]
+script = ExtResource("a")
+action_key = &"mage_summon_1"
+display_name = "Call Reinforcements"
+kind = 2
+first_phase = 6
+target_count = 2
+summon_definition = ExtResource("summon")
+spawn_pattern = 1

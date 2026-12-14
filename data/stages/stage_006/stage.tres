@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="StageDefinition" format=3]
+[ext_resource type="Texture2D" path="res://assets/art/backgrounds/thorn_forest_v1.png" id="background"]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="s"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/stages/stage_006/waves/wave_01.tres" id="w0"]
+[ext_resource type="Resource" path="res://data/stages/stage_006/waves/wave_02.tres" id="w1"]
+[ext_resource type="Resource" path="res://data/stages/stage_006/waves/wave_03.tres" id="w2"]
+[ext_resource type="Resource" path="res://data/stages/stage_006/waves/wave_04.tres" id="w3"]
+
+[resource]
+script = ExtResource("s")
+stage_key = &"stage_006"
+stage_number = 6
+display_name = "Thornwood Verge"
+recommended_level = 10
+victory_title = "Stage 6 Clear"
+victory_message = "The Briar Huntmaster has fallen!"
+waves = Array[ExtResource("w")]([ExtResource("w0"), ExtResource("w1"), ExtResource("w2"), ExtResource("w3")])
+background = ExtResource("background")
+story_pages = PackedStringArray("The Briar Huntmaster sank into the moss. Its poison drained away like ink in water.\n\nErin: \"The forest isn't attacking us. Something is squeezing it from inside.\"", "Deeper in, an old watchtower rose above the trees. A cold light burned at its top, shaped like the Skeleton King's eyes.\n\nLucian: \"We laid him to rest. Who is wearing his face?\"")

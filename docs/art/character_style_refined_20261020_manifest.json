@@ -1,0 +1,17 @@
+{
+  "mode": "built-in image_gen edit",
+  "date": "2026-10-20",
+  "output": "docs/previews/character-style-mage-refined-20261020.png",
+  "size": [
+    1024,
+    1536
+  ],
+  "alpha": [
+    0,
+    254
+  ],
+  "sha256": "8c69917cfeadbafff5a52d3d66a0fa88c296d1bf7d7b961889d771a68d807794",
+  "prompt_file": "docs/art/character_style_refined_20261020_prompt.txt",
+  "edit_target": "docs/previews/character-style-mage-cute-ornate-20261020.png",
+  "status": "approval sample; no runtime integration"
+}

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="WaveDefinition" format=3 uid="uid://b5bqeeggv746o"]
+
+[ext_resource type="Resource" uid="uid://6psmm1jqqwj7" path="res://data/units/enemies/new_roster/goblin_axe.tres" id="added_guard"]
+[ext_resource type="Resource" uid="uid://d16y6bj215ku4" path="res://data/units/enemies/campaign/goblin_war_drummer.tres" id="e0"]
+[ext_resource type="Resource" uid="uid://dlwsyowie28v6" path="res://data/units/enemies/campaign/goblin_brute.tres" id="e1"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="u"]
+[ext_resource type="Script" uid="uid://dh24iihetndhj" path="res://scripts/content/wave_definition.gd" id="w"]
+
+[resource]
+script = ExtResource("w")
+enemy_level = 6
+reward_xp = 120
+wave_key = &"stage_004_wave_02"
+title = "Drums of Fear"
+enemies = Array[ExtResource("u")]([ExtResource("e0"), ExtResource("e1"), ExtResource("added_guard")])
+positions = Array[Vector2i]([Vector2i(1, 2), Vector2i(4, 2), Vector2i(4, 0)])
+random_spawn_patterns = 31
+hp_multiplier = 1.2
+offense_multiplier = 1.2

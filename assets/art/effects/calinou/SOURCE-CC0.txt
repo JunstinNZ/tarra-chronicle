@@ -1,0 +1,9 @@
+Lightning animation by Calinou
+Source page: https://opengameart.org/content/lightning-animation
+Original archive: https://opengameart.org/sites/default/files/lightning_1.zip
+License: CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Downloaded 2026-10-21. Eleven PNG frames (0-10), 1024x512 each, unchanged.
+Runtime rotates frames vertically, derives transparency from black background,
+and scales/fades inside each affected cell. No source pixel edits.
+Hashes and use details: docs/art/link_magic_20261021_manifest.json

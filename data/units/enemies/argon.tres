@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="UnitDefinition" format=3 uid="uid://cobarvyqhl58p"]
+
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="1"]
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="3_fcw36"]
+[ext_resource type="Texture2D" uid="uid://d2f6qcdtkroti" path="res://assets/art/characters_v2/argon.png" id="art_new"]
+
+[sub_resource type="AtlasTexture" id="Portrait"]
+atlas = ExtResource("art_new")
+region = Rect2(455, 90, 520, 520)
+filter_clip = true
+
+[resource]
+script = ExtResource("1")
+role = -1
+allegiance = 1
+element = 1
+unit_key = &"argon"
+display_name = "Argon, the Ember Dragon"
+max_hp = 480
+attack = 28
+defense = 48
+magic_attack = 25
+magic_defense = 48
+footprint = 2
+is_boss = true
+skill_name = "Ember Flame"
+portrait = SubResource("Portrait")
+full_body = ExtResource("art_new")
+accent = Color(0.99, 0.42, 0.16, 1)
+xp_reward = 25
+encounter_enabled = false
+move_steps = 2

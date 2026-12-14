@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="StageDefinition" format=3]
+[ext_resource type="Texture2D" path="res://assets/art/campaign_20261019/ironfang_stockade.png" id="background"]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="s"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/stages/stage_004/waves/wave_01.tres" id="w0"]
+[ext_resource type="Resource" path="res://data/stages/stage_004/waves/wave_02.tres" id="w1"]
+[ext_resource type="Resource" path="res://data/stages/stage_004/waves/wave_03.tres" id="w2"]
+[ext_resource type="Resource" path="res://data/stages/stage_004/waves/wave_04.tres" id="w3"]
+[resource]
+script = ExtResource("s")
+stage_key = &"stage_004"
+stage_number = 4
+display_name = "Ironfang Stockade"
+recommended_level = 7
+victory_title = "Stage 4 Clear"
+victory_message = "The Goblin King has fallen!"
+waves = Array[ExtResource("w")]([ExtResource("w0"), ExtResource("w1"), ExtResource("w2"), ExtResource("w3")])
+
+background = ExtResource("background")
+
+story_pages = PackedStringArray("The Goblin King fell to one knee. Without its roar, the drums fell silent. Frightened goblins finally stopped fighting.\n\nLena: \"They were obeying because they were afraid. That is no army.\"", "The king pointed toward the healing shrine. Their mage had stolen the seal to save a dying tribe. Now his voice spoke inside every goblin's head.\n\nWalter: \"Healing cannot begin by taking away the right to say no.\"")

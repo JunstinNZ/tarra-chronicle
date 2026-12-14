@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UnitDefinition" format=3]
+[ext_resource type="Script" path="res://scripts/content/unit_definition.gd" id="u"]
+[ext_resource type="Texture2D" path="res://assets/art/expansion_20261210/briar_huntmaster.png" id="art"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_huntmaster_1.tres" id="a0"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_huntmaster_2.tres" id="a1"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_huntmaster_3.tres" id="a2"]
+
+[sub_resource type="AtlasTexture" id="Portrait"]
+atlas = ExtResource("art")
+region = Rect2(390, 300, 420, 420)
+filter_clip = true
+
+[resource]
+script = ExtResource("u")
+role = -1
+allegiance = 1
+unit_key = &"briar_huntmaster"
+display_name = "Briar Huntmaster"
+max_hp = 726
+attack = 30
+defense = 40
+magic_attack = 24
+magic_defense = 38
+footprint = 2
+is_boss = true
+portrait = SubResource("Portrait")
+full_body = ExtResource("art")
+xp_reward = 25
+allowed_stages = Array[int]([6])
+encounter_actions = Array[Resource]([ExtResource("a0"), ExtResource("a1"), ExtResource("a2")])

@@ -1,0 +1,6 @@
+[gd_resource type="FontVariation" format=3]
+[ext_resource type="FontFile" path="res://assets/fonts/BarlowCondensed-BlackItalic.ttf" id="number"]
+[ext_resource type="FontVariation" path="res://assets/ui/themes/body_font.tres" id="fallback"]
+[resource]
+base_font = ExtResource("number")
+fallbacks = Array[Font]([ExtResource("fallback")])

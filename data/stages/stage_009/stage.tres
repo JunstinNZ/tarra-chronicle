@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="StageDefinition" format=3]
+[ext_resource type="Texture2D" path="res://assets/art/backgrounds/thorn_forest_v1.png" id="background"]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="s"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/stages/stage_009/waves/wave_01.tres" id="w0"]
+[ext_resource type="Resource" path="res://data/stages/stage_009/waves/wave_02.tres" id="w1"]
+[ext_resource type="Resource" path="res://data/stages/stage_009/waves/wave_03.tres" id="w2"]
+[ext_resource type="Resource" path="res://data/stages/stage_009/waves/wave_04.tres" id="w3"]
+
+[resource]
+script = ExtResource("s")
+stage_key = &"stage_009"
+stage_number = 9
+display_name = "Rootheart Grove"
+recommended_level = 12
+victory_title = "Stage 9 Clear"
+victory_message = "The Rootbound King has fallen!"
+waves = Array[ExtResource("w")]([ExtResource("w0"), ExtResource("w1"), ExtResource("w2"), ExtResource("w3")])
+background = ExtResource("background")
+story_pages = PackedStringArray("The rootbound echo collapsed into splinters. This time no frightened goblins scattered. There was only silence.\n\nLena: \"An echo of fear, with no one left to frighten. That is almost sadder.\"", "At the heart of the woods, a throne of thorns waited. Its mistress had guarded the forest long before the seal broke.\n\nErin: \"Veyra. The old stories said she protected travelers.\"")

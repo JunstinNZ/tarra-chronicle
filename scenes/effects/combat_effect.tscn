@@ -1,0 +1,34 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://scripts/effects/combat_effect.gd" id="1"]
+[ext_resource type="FontVariation" path="res://assets/ui/themes/damage_font.tres" id="damage_font"]
+[node name="CombatEffect" type="Node2D"]
+script = ExtResource("1")
+[node name="DamageNumber" type="Label" parent="."]
+offset_left = -35.0
+offset_top = -45.0
+offset_right = 65.0
+offset_bottom = -7.0
+mouse_filter = 2
+theme_override_fonts/font = ExtResource("damage_font")
+theme_override_font_sizes/font_size = 44
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_colors/font_outline_color = Color(0.025, 0.03, 0.04, 1)
+theme_override_constants/outline_size = 6
+horizontal_alignment = 1
+text = "120"
+[node name="Fire" type="CPUParticles2D" parent="."]
+emitting = false
+amount = 18
+lifetime = 0.7
+one_shot = true
+explosiveness = 0.7
+direction = Vector2(0, -1)
+spread = 35.0
+gravity = Vector2(0, -30)
+initial_velocity_min = 35.0
+initial_velocity_max = 110.0
+scale_amount_min = 3.0
+scale_amount_max = 7.0
+color = Color(1, 0.4, 0.05, 1)

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WaveDefinition" format=3 uid="uid://drskk2ncqow2i"]
+
+[ext_resource type="Resource" uid="uid://dswt4oiiemla3" path="res://data/units/enemies/new_roster/skeleton_mage.tres" id="e0"]
+[ext_resource type="Resource" uid="uid://d1ovydrbktq1e" path="res://data/units/enemies/new_roster/skeleton_sword.tres" id="e1"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="u"]
+[ext_resource type="Script" uid="uid://dh24iihetndhj" path="res://scripts/content/wave_definition.gd" id="w"]
+
+[resource]
+script = ExtResource("w")
+enemy_level = 5
+reward_xp = 80
+wave_key = &"stage_003_wave_01"
+title = "Ashen Spellcasters"
+enemies = Array[ExtResource("u")]([ExtResource("e0"), ExtResource("e1")])
+positions = Array[Vector2i]([Vector2i(1, 2), Vector2i(4, 2)])
+random_spawn_patterns = 31
+hp_multiplier = 1.2
+offense_multiplier = 1.2

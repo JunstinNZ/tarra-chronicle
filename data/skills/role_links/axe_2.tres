@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="SkillDefinition" format=3 uid="uid://bkbfwhr84w1uy"]
+
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="s"]
+
+[resource]
+script = ExtResource("s")
+skill_key = &"role_axe_2"
+display_name = "Axe Mastery"
+effect = 5
+target = 3
+allies_only = true
+attack_bonus = 0.1

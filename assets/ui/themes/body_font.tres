@@ -1,0 +1,9 @@
+[gd_resource type="FontVariation" format=3 uid="uid://c02s1jwo48wkb"]
+
+[ext_resource type="FontFile" uid="uid://bcc6hjnfxou8c" path="res://assets/fonts/Pretendard-Regular.otf" id="body"]
+[ext_resource type="FontFile" uid="uid://cftj5mnoqi0w0" path="res://assets/fonts/NotoSansKR.ttf" id="fallback"]
+[ext_resource type="FontFile" uid="uid://pnfqmswonqeb" path="res://assets/fonts/NotoSansTC.ttf" id="traditional"]
+
+[resource]
+fallbacks = Array[Font]([ExtResource("fallback"), ExtResource("traditional")])
+base_font = ExtResource("body")

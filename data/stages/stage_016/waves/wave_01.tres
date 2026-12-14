@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WaveDefinition" format=3]
+[ext_resource type="Script" path="res://scripts/content/unit_definition.gd" id="u"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/units/enemies/iron_breaker.tres" id="e0"]
+[ext_resource type="Resource" path="res://data/units/enemies/new_roster/skeleton_sword.tres" id="e1"]
+[ext_resource type="Resource" path="res://data/units/enemies/new_roster/goblin_axe.tres" id="e2"]
+
+[resource]
+script = ExtResource("w")
+enemy_level = 16
+reward_xp = 232
+wave_key = &"stage_016_wave_01"
+title = "Iron Footsteps"
+enemies = Array[ExtResource("u")]([ExtResource("e0"), ExtResource("e1"), ExtResource("e2")])
+positions = Array[Vector2i]([Vector2i(1, 1), Vector2i(4, 1), Vector2i(2, 3)])
+random_spawn_patterns = 31
+hp_multiplier = 1.35
+offense_multiplier = 1.35

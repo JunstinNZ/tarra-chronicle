@@ -1,0 +1,55 @@
+{
+  "mode": "built-in image_gen edit",
+  "characters": [
+    {
+      "prompt": "docs/art/pose_studies_20261020/kain_prompt.txt",
+      "source": "C:/Users/krjus/.codex/generated_images/01a13938-2476-77a2-9b0a-884ebee20fa2/exec-f0393ddc-faf6-4802-abe2-b7ebc18e75d3.png",
+      "reference": "docs/art/party_base_previous_20261020/kain.png",
+      "sha256": "223356FCB8AA0ECF097659C12D3C302AC833AC115E3C4297444D5D39CE429503",
+      "key": "kain",
+      "path": "docs/art/pose_studies_20261020/kain-guard.png"
+    },
+    {
+      "prompt": "docs/art/pose_studies_20261020/erin_prompt.txt",
+      "source": "C:/Users/krjus/.codex/generated_images/01a13938-2476-77a2-9b0a-884ebee20fa2/exec-4065860c-9bde-4e06-9e53-aba81789ba67.png",
+      "reference": "docs/art/party_base_previous_20261020/erin.png",
+      "sha256": "F979D0040F05900B86660556B8385953A51B47CDDDB0E06E3884CD292FCEB993",
+      "key": "erin",
+      "path": "docs/art/pose_studies_20261020/erin-draw.png"
+    },
+    {
+      "source": "C:/Users/krjus/.codex/generated_images/01a13938-2476-77a2-9b0a-884ebee20fa2/exec-ff7508bf-38c7-4034-8dcc-29698b0ee4f1.png",
+      "key": "lena",
+      "path": "docs/art/pose_studies_20261020/lena-active.png",
+      "prompt": "docs/art/pose_studies_20261020/lena_prompt.txt",
+      "reference": "docs/art/party_base_previous_20261020/lena.png",
+      "sha256": "ce86516b9162ac915832aeef649659aab37e38a05225cb6cdb45c6c31aac8438"
+    },
+    {
+      "source": "C:/Users/krjus/.codex/generated_images/01a13938-2476-77a2-9b0a-884ebee20fa2/exec-9bcea9bb-be25-4030-a721-69d8d931d6b2.png",
+      "key": "garr",
+      "path": "docs/art/pose_studies_20261020/garr-active.png",
+      "prompt": "docs/art/pose_studies_20261020/garr_prompt.txt",
+      "reference": "docs/art/party_base_previous_20261020/garr.png",
+      "sha256": "104317314ed4c2ffa85d17912f217f2fbb52fc417c94c89a5349d05fbb98133b"
+    },
+    {
+      "source": "C:/Users/krjus/.codex/generated_images/01a13938-2476-77a2-9b0a-884ebee20fa2/exec-ed44d5cc-5b08-435a-8cdc-731367e1fee0.png",
+      "key": "sera",
+      "path": "docs/art/pose_studies_20261020/sera-stern.png",
+      "prompt": "docs/art/pose_studies_20261020/sera-stern-prompt.txt",
+      "reference": "docs/art/pose_studies_20261020/sera-kind-previous.png",
+      "sha256": "509256dee91382f05ed5e28469ffe773c2fece00a9248d7191b0f5c8ae510ac8",
+      "display_name": "Walter"
+    },
+    {
+      "source": "C:/Users/krjus/.codex/generated_images/01a13938-2476-77a2-9b0a-884ebee20fa2/exec-9a228ca7-00ef-4d66-b116-5bdf897b9734.png",
+      "key": "lucian",
+      "path": "docs/art/pose_studies_20261020/lucian-active.png",
+      "prompt": "docs/art/pose_studies_20261020/lucian_prompt.txt",
+      "reference": "docs/art/party_base_previous_20261020/lucian.png",
+      "sha256": "d30f8b7c8f6edd4b2616e556b22b3c631f28bc9a6b0fb0accc18996377917a7a"
+    }
+  ],
+  "status": "All six active poses integrated, stable runtime paths/UIDs and practical costumes preserved"
+}

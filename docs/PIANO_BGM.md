@@ -1,0 +1,31 @@
+# Piano BGM and transitions — current 2026-10-20
+
+## 2026-10-20: Ordinary and boss BGM disabled at user request
+
+User asked to remove combat/boss background music while preserving sound effects, and defer music selection. BattleAudio now exposes Battle Music Enabled=false by default and requests MusicDirector.play_track(null) on battle entry and every wave selection. A previous title/story track fades out normally on entering combat; ordinary waves, boss practice, boss waves and Undo cannot restart BGM. SFX players, triggers and volume remain unchanged. Title/story music and global fade support remain active. Candidate stream assignments/audio files are retained for later review but are not played in shipped battles. Removed the ordinary-track Music Credits UI block because that track is no longer used; source/license files remain with retained candidate assets.
+
+Validation: music_transition_test verifies silent default ordinary/boss/undo after fading out previous music; audio_assets_test verifies default disabled and real SFX; content_test passes. Desktop audio_assets_test confirms actual effect output and SFX mute. Logs .godot/battle_no_bgm_*.log. The retained audio_routing_test explicitly opts into music to exercise optional volume routing; this is not the shipped default. Isolated user dirs; real settings/save files untouched. No Android export/device test.
+
+
+## 2026-10-20: Ordinary battle solo piano from a different publisher
+
+User disliked the earlier music sources and requested focusing ONLY on a calm piano ordinary battle theme. Replaced normal/tutorial battle assignment with In This Moment by Scott Buckley from the composer's official library, described there as intimate solo piano. Original downloaded 199.510s stereo 44.1kHz MP3 (7,984,316 bytes) is unmodified; import loop=true. This is a licensed existing composition, not agent-composed audio. Boss track, title/story tracks and 0.65s/0.9s persistent transitions remain unchanged. Earlier Mystical Piano and Pursuit are retained unassigned.
+
+IMPORTANT: This track is CC-BY-4.0, not CC0. Exact required composer credit, source and license link are visible in Pause > Help (localized intro/description), and included as assets/audio/piano/ScottBuckley-CC-BY-4.0.txt via existing export txt filter. Attribution must accompany promotional video descriptions using it, per the author's guide. Sources: https://www.scottbuckley.com.au/library/in-this-moment/ and /library/using-this-music/ . Manifest has per-track license/hash/source, no false original-composition claim.
+
+Validation: audio_assets_test, music_transition_test, content_test, localization_test and desktop audio_routing_test pass. Logs .godot/solo_piano_*; output_final authoritative. Existing test compared different piano phrases during initial fade and failed its volume-ratio assumption; now waits for fade completion and seeks the same phrase before real output comparisons. A test-only autoload identifier compile issue was corrected to root.get_node. No final script errors/warnings; certificate-store error remains environmental. No real saves/settings touched (isolated dirs); no Android export/device verification. Musical preference remains user review.
+
+
+- Title/story: Forget Me Not, Kistol, retained calm piano (124.10s).
+- Ordinary encounters/tutorial: Mystical Piano, Indieteur, calm ambient piano. Source https://opengameart.org/content/mystical-piano explicitly instructs a 1:35 loop cut. Runtime Ogg is trimmed to exactly 95s and encoded Vorbis quality 5 with FFmpeg; original WAV retained under docs/audio_sources/piano. Recipe tests/tools/prepare_mystical_piano.py.
+- Boss-authored waves: Final Stand phase 3.3 piano version, Centurion_of_war (53.333s). Source https://opengameart.org/content/final-stand-0 . Original Ogg unmodified; a dedicated dramatic track, not claimed to be piano solo.
+
+All three source pages list CC0. Source URLs/credits/license are in assets/audio/piano/SOURCES-CC0.txt and included in export. Earlier Pursuit remains unassigned. No original composition claim. Runtime streams stay compressed and loop at offset 0.
+
+MusicDirector is a persistent autoload scene with an editable AudioStreamPlayer and fade exports: fade out 0.65s, fade in 0.9s. Sequential fade-out -> stream change -> fade-in avoids abrupt cuts and overlapping songs. Same-track requests preserve playback; requests during fade-out coalesce to the most recent track. Pause and battle speed do not affect fade duration. Music bus volume/mute is independent of the transition gain and retains saved settings.
+
+Battle Audio/Music remains the editable normal-track assignment; Audio > Boss Music assigns the boss track. Local scene Music players are configuration nodes and do not also play. WaveController selects by authored wave enemy definitions (keeps boss music if only summoned mobs remain). Undo reselects after restoring the wave. Title/story request calm music. Scene changes/loading do not destroy the global player. An explicit play_track(null) fades to silence.
+
+Validation: music_transition_test verifies intermediate gain, same-track continuity, pause, latest-request wins, normal/boss selection, undo across boss boundary and stop. Existing piano_music_test, audio_assets_test, audio_routing_test, campaign_flow_test, content_test, battle_test and unit_reload_test also pass. Desktop actual output/mute checked by piano_music_test and audio_routing_test. Logs .godot/music_fades_*.log; final/transition_final logs supersede intermediate runs. Human preference/loop-boundary listening and Android device checks remain.
+
+During broader battle_test an existing UnitView cache alias error appeared when changing board cell size: _apply_definition clears/replaces _runtime_state, leaving sync's prior dictionary cleared. sync now reacquires the state after reapplication. The cause is fixed rather than suppressing a warning. Initial Windows soundfile Vorbis writer crashed; FFmpeg replaced that conversion path, verified final duration/size. Dependency tools are only under ignored .godot/audio_dsp; no tool binaries enter assets/export. Existing Windows certificate-store error remains environmental. All tests isolate user dirs; real saves/settings untouched.

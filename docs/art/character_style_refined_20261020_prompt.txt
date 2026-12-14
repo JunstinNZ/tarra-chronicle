@@ -1,0 +1,7 @@
+Built-in image_gen edit. Exact submitted prompt:
+
+Edit this original ADULT female elf mage illustration according to the user's latest body-proportion correction. She is an adult woman in her mid-twenties, rendered in a stylized fantasy game illustration.
+Change only these two things:
+1. Reduce her head AND face size modestly, about 12 percent relative to the body, so the figure is closer to SIX heads tall. Keep the current compact cute silhouette and short limbs; do not return to eight-head fashion anatomy. Preserve the recognizable facial features, amber eyes, round spectacles and confident gentle smile. The face should look less oversized and a little more mature.
+2. Increase her bust size noticeably but naturally, giving the adult figure a fuller chest under the same completely closed high-neck ivory blouse. Adjust the blouse's silhouette, fabric tension and folds to fit the fuller chest, without changing the neckline, adding cleavage, changing her outfit design or exaggerating the waist.
+Preserve the navy/ivory/gold palette, long ash-brown side braid, elf ears, exact pose holding the staff and adjusting glasses, the newly restored delicate hair lines, cloth folds, gold embroidery, belt/book/boot ornaments and ornate crystal staff with water curls. Maintain the crisp illustrated contour lines and refined cel-shaded fantasy rendering. Preserve the full-body composition and all extremities, with comfortable margins around head, boots and staff. Genuinely transparent alpha background, no scenery, backdrop, smoky halo, text or logos.

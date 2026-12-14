@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="UnitDefinition" format=3 uid="uid://c6qskwejk2sxm"]
+
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="1_b0b5p"]
+[ext_resource type="Resource" path="res://data/encounter_actions/mage_fire_1.tres" id="a0"]
+[ext_resource type="Resource" path="res://data/encounter_actions/mage_lanes_v.tres" id="a1"]
+[ext_resource type="Resource" uid="uid://dfmtuskc55njm" path="res://data/encounter_actions/mage_summon_2.tres" id="a2"]
+[ext_resource type="Resource" path="res://data/encounter_actions/mage_fire_4.tres" id="a3"]
+[ext_resource type="Resource" path="res://data/encounter_actions/mage_lanes_h.tres" id="a4"]
+[ext_resource type="Resource" path="res://data/encounter_actions/mage_fire_6.tres" id="a5"]
+[ext_resource type="Resource" uid="uid://du1eem35mvbnl" path="res://data/encounter_actions/mage_summon_1.tres" id="a6"]
+[ext_resource type="Texture2D" uid="uid://nmhdjtvdgpkt" path="res://assets/art/campaign_20261019/skeleton_mage_king.png" id="art"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="u"]
+
+[sub_resource type="AtlasTexture" id="Portrait"]
+atlas = ExtResource("art")
+region = Rect2(93, 0, 1054, 1054)
+filter_clip = true
+
+[resource]
+script = ExtResource("u")
+role = -1
+allegiance = 1
+element = 1
+unit_key = &"skeleton_mage_king"
+display_name = "Skeleton Mage King"
+max_hp = 850
+attack = 20
+defense = 42
+magic_attack = 34
+magic_defense = 42
+footprint = 2
+is_boss = true
+portrait = SubResource("Portrait")
+full_body = ExtResource("art")
+xp_reward = 25
+allowed_stages = Array[int]([3])
+encounter_actions = Array[Resource]([ExtResource("a0"), ExtResource("a1"), ExtResource("a2"), ExtResource("a3"), ExtResource("a4"), ExtResource("a5"), ExtResource("a6")])

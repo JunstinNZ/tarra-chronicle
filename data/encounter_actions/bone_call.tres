@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EncounterAction" format=3]
+[ext_resource type="Script" path="res://scripts/content/encounter_action.gd" id="a"]
+[ext_resource type="Resource" path="res://data/units/enemies/new_roster/skeleton_bow.tres" id="summon"]
+[resource]
+script = ExtResource("a")
+action_key = &"bone_call"
+display_name = "Call Reinforcements"
+kind = 2
+first_phase = 2
+repeat_phases = 4
+power = 1
+target_count = 1
+summon_definition = ExtResource("summon")

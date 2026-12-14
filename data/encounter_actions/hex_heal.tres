@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="EncounterAction" format=3]
+[ext_resource type="Script" path="res://scripts/content/encounter_action.gd" id="a"]
+[resource]
+script = ExtResource("a")
+action_key = &"hex_heal"
+display_name = "Self-Mend"
+kind = 6
+first_phase = 4
+repeat_phases = 6
+power = 1
+target_count = 1

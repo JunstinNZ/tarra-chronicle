@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="WaveDefinition" format=3]
+[ext_resource type="Script" path="res://scripts/content/unit_definition.gd" id="u"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/units/enemies/expansion/eclipse_cultist.tres" id="e0"]
+[ext_resource type="Resource" path="res://data/units/enemies/tide_acolyte.tres" id="e1"]
+[ext_resource type="Resource" path="res://data/units/enemies/expansion/bramble_creeper.tres" id="e2"]
+[ext_resource type="Resource" path="res://data/units/enemies/new_roster/skeleton_axe.tres" id="e3"]
+
+[resource]
+script = ExtResource("w")
+enemy_level = 17
+reward_xp = 244
+wave_key = &"stage_018_wave_03"
+title = "The Gate Opens"
+enemies = Array[ExtResource("u")]([ExtResource("e0"), ExtResource("e0"), ExtResource("e1"), ExtResource("e1"), ExtResource("e2"), ExtResource("e2"), ExtResource("e3"), ExtResource("e3")])
+positions = Array[Vector2i]([Vector2i(0, 0), Vector2i(2, 0), Vector2i(3, 0), Vector2i(5, 0), Vector2i(0, 2), Vector2i(2, 2), Vector2i(3, 2), Vector2i(5, 2)])
+random_spawn_patterns = 31
+action_intervals = Array[int]([0, 0, 0, 0, 0, 0, 3, 3])
+hp_multiplier = 0.8
+offense_multiplier = 1.35

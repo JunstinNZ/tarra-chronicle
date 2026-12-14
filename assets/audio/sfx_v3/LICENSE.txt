@@ -1,0 +1,34 @@
+Tarra Chronicle SFX revision - 2026-10-22
+
+CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+spookymodem - Torch Fire Spell
+https://opengameart.org/content/torch-fire-spell
+https://opengameart.org/sites/default/files/Waving%20Torch.wav
+spookymodem - Crossbow Shot
+https://opengameart.org/content/crossbow-shot
+https://opengameart.org/sites/default/files/Crossbow%20Shot.wav
+spookymodem - Weapon Blow
+https://opengameart.org/content/weapon-blow
+https://opengameart.org/sites/default/files/Weapon%20Blow.wav
+Adapted for game playback: excerpts, resampling/pitch, layering, EQ, gain and fades.
+Attribution also appears in Pause > Help. No endorsement implied.
+
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+Kenney - Impact Sounds, RPG Audio, Interface Sounds
+https://kenney.nl/assets/impact-sounds
+https://kenney.nl/assets/rpg-audio
+https://opengameart.org/content/interface-sounds
+JaggedStone - Magic Spell SFX
+https://opengameart.org/content/magic-spell-sfx
+https://opengameart.org/sites/default/files/magical_1_0.ogg
+Julie Damsgaard / Spring Spring / Spring Enterprises - Magic Words + Healing Sound Effect
+https://opengameart.org/content/magic-words-healing-sound-effect
+https://opengameart.org/sites/default/files/health_restore.wav
+ezwa (submitted by qubodup) - 6 Short water splashes
+https://opengameart.org/content/6-short-water-splashes
+https://opengameart.org/sites/default/files/ezwa-water_splash.7z
+
+Original procedural electric discharge layer by this project.
+Rebuild: tests/tools/build_sfx_v3.py
+Exact selected source hashes and per-variant layers: docs/audio_sfx_v3_manifest.json.
+All source/derivative license requirements remain with the respective components.

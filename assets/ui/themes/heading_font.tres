@@ -1,0 +1,18 @@
+[gd_resource type="FontVariation" format=3 uid="uid://dmdmk14fd5cr5"]
+
+[ext_resource type="FontVariation" uid="uid://c02s1jwo48wkb" path="res://assets/ui/themes/body_font.tres" id="body"]
+[ext_resource type="FontFile" uid="uid://uce80sieskb3" path="res://assets/fonts/NotoSerifKR.ttf" id="korean"]
+[ext_resource type="FontFile" uid="uid://bfkrxt1f5dan6" path="res://assets/fonts/Cinzel.ttf" id="latin"]
+
+[sub_resource type="FontVariation" id="KoreanHeading"]
+base_font = ExtResource("korean")
+variation_opentype = {
+&"wght": 600.0
+}
+
+[resource]
+fallbacks = Array[Font]([SubResource("KoreanHeading"), ExtResource("body")])
+base_font = ExtResource("latin")
+variation_opentype = {
+&"wght": 600.0
+}

@@ -1,0 +1,58 @@
+{
+	"campaigns": [
+		{
+			"completed": false,
+			"resume_stage": 4,
+			"save_version": 1.0,
+			"saved_cleared": [
+				"stage_001",
+				"stage_002",
+				"stage_003"
+			],
+			"seed": 1000,
+			"stages": [
+				{
+					"actions": 36,
+					"cleared": true,
+					"end_level": 1,
+					"gold": 574,
+					"retries": 0,
+					"stage": 1,
+					"start_level": 1,
+					"survivors": 6
+				},
+				{
+					"actions": 36,
+					"cleared": true,
+					"end_level": 2,
+					"gold": 814,
+					"retries": 0,
+					"stage": 2,
+					"start_level": 2,
+					"survivors": 5
+				},
+				{
+					"actions": 37,
+					"cleared": true,
+					"end_level": 4,
+					"gold": 826,
+					"retries": 0,
+					"stage": 3,
+					"start_level": 4,
+					"survivors": 3
+				},
+				{
+					"actions": 83,
+					"cleared": false,
+					"end_level": 5,
+					"gold": 378,
+					"retries": 1,
+					"stage": 4,
+					"start_level": 4,
+					"survivors": 0
+				}
+			]
+		}
+	],
+	"method": "gold-only rewards, between-attempt training/fragment buyer, legal greedy drag/swap, one retry per stage, no explicit cleared-stage farming; isolated validation save"
+}

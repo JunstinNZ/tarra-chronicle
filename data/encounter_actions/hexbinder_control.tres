@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="EncounterAction" format=3]
+[ext_resource type="Script" path="res://scripts/content/encounter_action.gd" id="a"]
+[resource]
+script = ExtResource("a")
+action_key = &"hexbinder_control"
+display_name = "Domination"
+kind = 5
+first_phase = 2
+repeat_phases = 4
+power = 1
+target_count = 1

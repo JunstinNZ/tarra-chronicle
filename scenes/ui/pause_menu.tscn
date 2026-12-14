@@ -1,0 +1,215 @@
+[gd_scene format=3]
+[ext_resource type="FontVariation" path="res://assets/ui/themes/heading_font.tres" id="heading_font"]
+[ext_resource type="Script" path="res://scripts/ui/pause_menu.gd" id="script"]
+[ext_resource type="Theme" path="res://assets/ui/themes/pause_theme.tres" id="theme"]
+[ext_resource type="PackedScene" path="res://scenes/ui/affinity_legend.tscn" id="legend"]
+[ext_resource type="Texture2D" path="res://assets/ui/frames/panel_ornate.png" id="fr_ornate"]
+[sub_resource type="StyleBoxTexture" id="panel"]
+content_margin_left = 12.0
+content_margin_top = 12.0
+content_margin_right = 12.0
+content_margin_bottom = 12.0
+texture = ExtResource("fr_ornate")
+texture_margin_left = 64.0
+texture_margin_top = 64.0
+texture_margin_right = 64.0
+texture_margin_bottom = 64.0
+
+[node name="PauseMenu" type="CanvasLayer"]
+process_mode = 3
+layer = 40
+script = ExtResource("script")
+[node name="PauseButton" type="Button" parent="."]
+custom_minimum_size = Vector2(72, 72)
+offset_left = 628.0
+offset_top = 20.0
+offset_right = 700.0
+offset_bottom = 92.0
+theme = ExtResource("theme")
+theme_override_font_sizes/font_size = 28
+text = "Ⅱ"
+tooltip_text = "Pause / Escape"
+action_mode = 0
+[node name="SpeedButton" type="Button" parent="."]
+custom_minimum_size = Vector2(72, 72)
+offset_left = 544.0
+offset_top = 20.0
+offset_right = 616.0
+offset_bottom = 92.0
+theme = ExtResource("theme")
+theme_override_font_sizes/font_size = 28
+text = "1x"
+tooltip_text = "Combat speed: 1x / 2x (movement time stays 6 seconds)"
+action_mode = 0
+[node name="Overlay" type="ColorRect" parent="."]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 0.82)
+[node name="Panel" type="PanelContainer" parent="Overlay"]
+offset_left = 20.0
+offset_top = 120.0
+offset_right = 700.0
+offset_bottom = 1160.0
+theme = ExtResource("theme")
+theme_override_styles/panel = SubResource("panel")
+[node name="Margin" type="MarginContainer" parent="Overlay/Panel"]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_bottom = 24
+[node name="Body" type="VBoxContainer" parent="Overlay/Panel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 18
+[node name="Title" type="Label" parent="Overlay/Panel/Margin/Body"]
+theme_override_fonts/font = ExtResource("heading_font")
+layout_mode = 2
+text = "PAUSED"
+theme_override_font_sizes/font_size = 32
+[node name="Tabs" type="TabContainer" parent="Overlay/Panel/Margin/Body"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 28
+[node name="Audio" type="VBoxContainer" parent="Overlay/Panel/Margin/Body/Tabs"]
+layout_mode = 2
+theme_override_constants/separation = 18
+[node name="MusicLabel" type="Label" parent="Overlay/Panel/Margin/Body/Tabs/Audio"]
+layout_mode = 2
+text = "Music Volume"
+theme_override_font_sizes/font_size = 26
+[node name="Music" type="HSlider" parent="Overlay/Panel/Margin/Body/Tabs/Audio"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 64)
+value = 45.0
+step = 1.0
+[node name="EffectsLabel" type="Label" parent="Overlay/Panel/Margin/Body/Tabs/Audio"]
+layout_mode = 2
+text = "Sound Effects Volume"
+theme_override_font_sizes/font_size = 26
+[node name="Effects" type="HSlider" parent="Overlay/Panel/Margin/Body/Tabs/Audio"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 64)
+value = 70.0
+step = 1.0
+[node name="LanguageLabel" type="Label" parent="Overlay/Panel/Margin/Body/Tabs/Audio"]
+layout_mode = 2
+text = "Language"
+theme_override_font_sizes/font_size = 26
+[node name="Language" type="OptionButton" parent="Overlay/Panel/Margin/Body/Tabs/Audio"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 80)
+theme_override_font_sizes/font_size = 28
+auto_translate_mode = 2
+[node name="LanguageHint" type="Label" parent="Overlay/Panel/Margin/Body/Tabs/Audio"]
+layout_mode = 2
+text = "Changes apply immediately and save automatically."
+autowrap_mode = 3
+[node name="Help" type="ScrollContainer" parent="Overlay/Panel/Margin/Body/Tabs"]
+layout_mode = 2
+horizontal_scroll_mode = 0
+[node name="Content" type="VBoxContainer" parent="Overlay/Panel/Margin/Body/Tabs/Help"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 18
+[node name="MoveTitle" type="Label" parent="Overlay/Panel/Margin/Body/Tabs/Help/Content"]
+theme_override_fonts/font = ExtResource("heading_font")
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "MOVE"
+autowrap_mode = 3
+[node name="MoveText" type="Label" parent="Overlay/Panel/Margin/Body/Tabs/Help/Content"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Use the top-right 1x/2x button to change combat playback speed; movement still lasts 6 seconds. While dragging, cyan cells show basic attack range, green cells healing range, and green arrows Linker connections. Enemy actions show red range cells before landing. Drag an ally to reposition your party. Moving through allies swaps their positions. The 6-second timer starts on the first move. Release to finish."
+autowrap_mode = 3
+[node name="PincerTitle" type="Label" parent="Overlay/Panel/Margin/Body/Tabs/Help/Content"]
+theme_override_fonts/font = ExtResource("heading_font")
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "PINCER / LINK"
+autowrap_mode = 3
+[node name="PincerText" type="Label" parent="Overlay/Panel/Margin/Body/Tabs/Help/Content"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Learned link skills activate cumulatively with 1 / 2 / 3 Linkers on the same Attacker side. Learn additional skills at camp. Link 2 boosts its caster for that pincer; Cleric Link 2 converts link healing into three recovery ticks. Cleric basic recovery remains immediate. Mage Link 3 deals elemental magic damage along a full cross centered on the linked Attacker."
+autowrap_mode = 3
+[node name="BasicsTitle" type="Label" parent="Overlay/Panel/Margin/Body/Tabs/Help/Content"]
+theme_override_fonts/font = ExtResource("heading_font")
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "ROLE BASIC ACTIONS"
+[node name="BasicsText" type="Label" parent="Overlay/Panel/Margin/Body/Tabs/Help/Content"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Pincer basics hit every enclosed enemy. Sword, Axe and Bow use ATK against DEF; Mage uses MATK against MDEF. A Cleric participating as Attacker or Linker heals allies one cell around himself instead, without self-healing or enemy damage. Enemies retain their own independent attack patterns."
+autowrap_mode = 3
+[node name="AffinityTitle" type="Label" parent="Overlay/Panel/Margin/Body/Tabs/Help/Content"]
+theme_override_fonts/font = ExtResource("heading_font")
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "AFFINITIES"
+autowrap_mode = 3
+[node name="AffinityText" type="Label" parent="Overlay/Panel/Margin/Body/Tabs/Help/Content"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Follow the arrows for x1.5 damage. Reverse the arrows for x0.5 damage. Other matchups are neutral (x1.0). Holy and healing are excluded."
+autowrap_mode = 3
+[node name="AffinityLegend" parent="Overlay/Panel/Margin/Body/Tabs/Help/Content" instance=ExtResource("legend")]
+layout_mode = 2
+[node name="Saved" type="Label" parent="Overlay/Panel/Margin/Body"]
+layout_mode = 2
+text = "Language and audio settings save automatically."
+theme_override_font_sizes/font_size = 18
+autowrap_mode = 3
+[node name="Restart" type="Button" parent="Overlay/Panel/Margin/Body"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 80)
+text = "Restart Battle"
+theme_override_font_sizes/font_size = 28
+[node name="Resume" type="Button" parent="Overlay/Panel/Margin/Body"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 80)
+text = "Resume / Esc"
+theme_override_font_sizes/font_size = 28
+
+[node name="GrowthTitle" type="Label" parent="Overlay/Panel/Margin/Body/Tabs/Help/Content"]
+theme_override_fonts/font = ExtResource("heading_font")
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "LEVELS AND ROLE LINKS"
+[node name="GrowthText" type="Label" parent="Overlay/Panel/Margin/Body/Tabs/Help/Content"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+autowrap_mode = 3
+text = "Earn gold in battle. Train your allies here before the next journey."
+
+[node name="TitleScreen" type="Button" parent="Overlay/Panel/Margin/Body"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 80)
+text = "Title Screen"
+theme_override_font_sizes/font_size = 28
+
+
+[node name="MusicCredits" type="Label" parent="Overlay/Panel/Margin/Body/Tabs/Help/Content"]
+layout_mode = 2
+auto_translate_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Music: 'Chasing Daylight' / 'Signal to Noise'
+Scott Buckley — CC-BY 4.0
+www.scottbuckley.com.au
+https://creativecommons.org/licenses/by/4.0/
+Edited for game playback: loudness, loop overlap and Ogg conversion."
+autowrap_mode = 3
+
+[node name="SFXCredits" type="Label" parent="Overlay/Panel/Margin/Body/Tabs/Help/Content"]
+layout_mode = 2
+auto_translate_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "SFX: Torch Fire Spell, Crossbow Shot, Weapon Blow by spookymodem (OpenGameArt.org), CC-BY 3.0.
+https://creativecommons.org/licenses/by/3.0/
+Edited: cuts, pitch, layers, EQ and fades.
+Additional CC0 sounds: Kenney, JaggedStone, Julie Damsgaard / Spring Spring, ezwa (via qubodup).
+Source links: assets/audio/sfx_v3/LICENSE.txt"
+autowrap_mode = 3

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="TerrainPlacement" load_steps=4 format=3]
+[ext_resource type="Script" path="res://scripts/content/terrain_placement.gd" id="s"]
+[ext_resource type="Texture2D" path="res://assets/art/terrain/terrain_samples_v1.png" id="sheet"]
+[sub_resource type="AtlasTexture" id="tile"]
+atlas = ExtResource("sheet")
+region = Rect2(561,30,414,410)
+filter_clip = true
+[resource]
+script = ExtResource("s")
+kind = 1
+cell = Vector2i(2,3)
+texture = SubResource("tile")
+blocks_movement = false

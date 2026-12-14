@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EncounterAction" format=3]
+[ext_resource type="Script" path="res://scripts/content/encounter_action.gd" id="a"]
+[resource]
+script = ExtResource("a")
+action_key = &"x_undertow"
+display_name = "Undertow"
+kind = 11
+first_phase = 3
+repeat_phases = 3
+power = 0.8
+target_count = 1
+lane_axis = 1
+push_cells = 2

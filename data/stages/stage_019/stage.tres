@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="StageDefinition" format=3]
+[ext_resource type="Texture2D" path="res://assets/art/backgrounds/bell_tower_v1.png" id="background"]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="s"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/stages/stage_019/waves/wave_01.tres" id="w0"]
+[ext_resource type="Resource" path="res://data/stages/stage_019/waves/wave_02.tres" id="w1"]
+[ext_resource type="Resource" path="res://data/stages/stage_019/waves/wave_03.tres" id="w2"]
+[ext_resource type="Resource" path="res://data/stages/stage_019/waves/wave_04.tres" id="w3"]
+
+[resource]
+script = ExtResource("s")
+stage_key = &"stage_019"
+stage_number = 19
+display_name = "Bell Tower"
+recommended_level = 20
+victory_title = "Stage 19 Clear"
+victory_message = "The Hollow Bellwarden falls silent!"
+waves = Array[ExtResource("w")]([ExtResource("w0"), ExtResource("w1"), ExtResource("w2"), ExtResource("w3")])
+background = ExtResource("background")
+story_pages = PackedStringArray("The Hollow Bellwarden's robe settled to the floor, empty. It had been the echo of the goblin mage: a voice that tried to save others by commanding them.\n\nWalter: \"Some echoes never learned what the first one finally did.\"", "At the top of the tower, the cracked bell trembled. Something stepped out of the crack.\n\nGarr: \"The one who has been calling all along.\"")

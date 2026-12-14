@@ -1,0 +1,70 @@
+[gd_scene format=3]
+[ext_resource type="FontVariation" path="res://assets/ui/themes/heading_font.tres" id="heading"]
+[ext_resource type="FontVariation" path="res://assets/ui/themes/body_font.tres" id="body"]
+[sub_resource type="StyleBoxFlat" id="plate"]
+bg_color = Color(0.012,0.03,0.04,0.88)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+[node name="AttackerPanel" type="Node2D"]
+[node name="Backdrop" type="Panel" parent="."]
+z_index = -2
+offset_right = 404.0
+offset_bottom = 100.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("plate")
+[node name="Accent" type="ColorRect" parent="."]
+z_index = -1
+offset_right = 404.0
+offset_bottom = 2.0
+color = Color(0.54,0.80,0.83,0.85)
+mouse_filter = 2
+[node name="Portrait" type="TextureRect" parent="."]
+offset_left = 0.0
+offset_top = -132.0
+offset_right = 340.0
+offset_bottom = 368.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+[node name="TextPlate" type="Panel" parent="."]
+z_index = -1
+mouse_filter = 2
+theme_override_styles/panel = SubResource("plate")
+[node name="Owner" type="Label" parent="."]
+z_index = 80
+z_as_relative = false
+offset_left = 146.0
+offset_top = 7.0
+offset_right = 396.0
+offset_bottom = 33.0
+mouse_filter = 2
+theme_override_fonts/font = ExtResource("heading")
+theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 6
+theme_override_colors/font_outline_color = Color(0.005,0.008,0.012,1)
+theme_override_colors/font_shadow_color = Color(0,0,0,0.95)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 2
+theme_override_colors/font_color = Color(0.97,0.99,1,1)
+text_overrun_behavior = 3
+[node name="Skill" type="Label" parent="."]
+z_index = 80
+z_as_relative = false
+offset_left = 146.0
+offset_top = 34.0
+offset_right = 396.0
+offset_bottom = 76.0
+mouse_filter = 2
+theme_override_fonts/font = ExtResource("body")
+theme_override_font_sizes/font_size = 16
+theme_override_constants/outline_size = 6
+theme_override_colors/font_outline_color = Color(0.005,0.008,0.012,1)
+theme_override_colors/font_shadow_color = Color(0,0,0,0.95)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 2
+theme_override_colors/font_color = Color(1,0.93,0.77,1)
+text_overrun_behavior = 0
+autowrap_mode = 3
+max_lines_visible = -1

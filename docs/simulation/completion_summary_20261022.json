@@ -1,0 +1,80 @@
+[
+  {
+    "scenario": "balanced",
+    "seed": 1000,
+    "battles": 51,
+    "wins": 22,
+    "turns": 2148.0,
+    "wait_seconds": 9553.320000000229,
+    "first_full_clear_battle": 41,
+    "first_full_clear_turns": 1574.0,
+    "gold_earned": 30542.0,
+    "training_spend": 20075.0,
+    "fragment_spend": 9630.0,
+    "purchases": 127,
+    "levels": [
+      9,
+      9,
+      9,
+      8,
+      8,
+      8
+    ],
+    "estimates": [
+      {
+        "speed": 1,
+        "low_hours": 8.0,
+        "high_hours": 17.0
+      },
+      {
+        "speed": 2,
+        "low_hours": 6.7,
+        "high_hours": 14.8
+      },
+      {
+        "speed": 3,
+        "low_hours": 6.2,
+        "high_hours": 14.1
+      }
+    ]
+  },
+  {
+    "scenario": "skills",
+    "seed": 1001,
+    "battles": 49,
+    "wins": 19,
+    "turns": 2062.0,
+    "wait_seconds": 9634.370000000365,
+    "first_full_clear_battle": 49,
+    "first_full_clear_turns": 2062.0,
+    "gold_earned": 25844.0,
+    "training_spend": 17875.0,
+    "fragment_spend": 6480.0,
+    "purchases": 119,
+    "levels": [
+      9,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "estimates": [
+      {
+        "speed": 1,
+        "low_hours": 7.8,
+        "high_hours": 16.5
+      },
+      {
+        "speed": 2,
+        "low_hours": 6.5,
+        "high_hours": 14.3
+      },
+      {
+        "speed": 3,
+        "low_hours": 6.0,
+        "high_hours": 13.5
+      }
+    ]
+  }
+]

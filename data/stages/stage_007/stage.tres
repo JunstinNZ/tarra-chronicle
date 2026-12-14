@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="StageDefinition" format=3]
+[ext_resource type="Texture2D" path="res://assets/art/backgrounds/thorn_forest_v1.png" id="background"]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="s"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/stages/stage_007/waves/wave_01.tres" id="w0"]
+[ext_resource type="Resource" path="res://data/stages/stage_007/waves/wave_02.tres" id="w1"]
+[ext_resource type="Resource" path="res://data/stages/stage_007/waves/wave_03.tres" id="w2"]
+[ext_resource type="Resource" path="res://data/stages/stage_007/waves/wave_04.tres" id="w3"]
+
+[resource]
+script = ExtResource("s")
+stage_key = &"stage_007"
+stage_number = 7
+display_name = "Fallen Watchtower"
+recommended_level = 10
+victory_title = "Stage 7 Clear"
+victory_message = "The Bone Sentinel has fallen!"
+waves = Array[ExtResource("w")]([ExtResource("w0"), ExtResource("w1"), ExtResource("w2"), ExtResource("w3")])
+background = ExtResource("background")
+story_pages = PackedStringArray("The sentinel's bones scattered, and the light inside them faded into a faint ring of sound.\n\nGarr: \"An echo. The cracked seal remembers every king we fought, and it is sending their shadows back.\"", "From the tower top, the travelers saw the forest floor pulse like a heartbeat. The vines were gathering into a single hollow.\n\nKain: \"Then we cut it out at the root.\"")

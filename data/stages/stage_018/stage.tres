@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="StageDefinition" format=3]
+[ext_resource type="Texture2D" path="res://assets/art/backgrounds/ruined_fortress_v1.png" id="background"]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="s"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/stages/stage_018/waves/wave_01.tres" id="w0"]
+[ext_resource type="Resource" path="res://data/stages/stage_018/waves/wave_02.tres" id="w1"]
+[ext_resource type="Resource" path="res://data/stages/stage_018/waves/wave_03.tres" id="w2"]
+[ext_resource type="Resource" path="res://data/stages/stage_018/waves/wave_04.tres" id="w3"]
+
+[resource]
+script = ExtResource("s")
+stage_key = &"stage_018"
+stage_number = 18
+display_name = "Eclipse Gate"
+recommended_level = 19
+victory_title = "Stage 18 Clear"
+victory_message = "Nyx, the Eclipse Regent, lets the light through!"
+waves = Array[ExtResource("w")]([ExtResource("w0"), ExtResource("w1"), ExtResource("w2"), ExtResource("w3")])
+background = ExtResource("background")
+story_pages = PackedStringArray("Nyx's eclipse broke apart, and light poured through the gate.\n\nNyx: \"I covered the crack with night so no one would hear the bell. The darkness only made it louder.\"", "Beyond the gate rose the bell tower. Its bell hung cracked, and a hollow figure kept ringing it.\n\nKain: \"Last climb. Let's finish this.\"")

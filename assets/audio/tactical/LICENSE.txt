@@ -1,0 +1,19 @@
+Music for Tarra Chronicle - 2026-10-22
+
+'Chasing Daylight' by Scott Buckley - released under CC-BY 4.0.
+'Signal to Noise' by Scott Buckley - released under CC-BY 4.0.
+www.scottbuckley.com.au
+License: https://creativecommons.org/licenses/by/4.0/
+
+Official track pages:
+https://www.scottbuckley.com.au/library/chasing-daylight/
+https://www.scottbuckley.com.au/library/signal-to-noise/
+Usage guidance: https://www.scottbuckley.com.au/library/using-this-music/
+
+Game adaptations: loudness normalization, edge silence removal,
+four-second tail/head overlap for repeat playback, stereo Ogg Vorbis conversion.
+Music composed and performed/produced by Scott Buckley, not by this project.
+In-game attribution: Pause > Help (also available from camp settings).
+Include the above attribution in promotional video descriptions using these tracks.
+Do not submit these recordings to audio fingerprinting/Content ID services.
+Source URLs, hashes and measured output metadata: docs/audio_tactical_manifest.json.

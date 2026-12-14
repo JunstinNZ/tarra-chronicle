@@ -1,0 +1,31 @@
+[gd_resource type="Theme" format=3 uid="uid://clw47237kwgq1"]
+
+[sub_resource type="StyleBoxFlat" id="ButtonHover"]
+bg_color = Color(0.24, 0.27, 0.27, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.54, 0.8, 0.83, 1)
+
+[sub_resource type="StyleBoxFlat" id="ButtonNormal"]
+bg_color = Color(0.16, 0.17, 0.17, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.46, 0.4, 0.28, 1)
+
+[sub_resource type="StyleBoxFlat" id="ButtonPressed"]
+bg_color = Color(0.11, 0.13, 0.13, 1)
+
+[sub_resource type="SystemFont" id="Font"]
+font_names = PackedStringArray("Segoe UI", "Noto Sans", "sans-serif")
+
+[resource]
+default_font = SubResource("Font")
+default_font_size = 16
+Button/styles/hover = SubResource("ButtonHover")
+Button/styles/normal = SubResource("ButtonNormal")
+Button/styles/pressed = SubResource("ButtonPressed")
+Label/colors/font_color = Color(0.87, 0.86, 0.8, 1)

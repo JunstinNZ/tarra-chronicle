@@ -1,0 +1,202 @@
+msgid ""
+msgstr ""
+"Language: pt_BR\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Summoning stops at %d living enemies, including bosses."
+msgstr "As invocações param ao atingir %d inimigos vivos, incluindo chefes."
+
+msgid "Gold : %d"
+msgstr "Ouro : %d"
+
+msgid "Stage %d · Wave %d"
+msgstr "Fase %d · Onda %d"
+
+msgid "Stage %d cleared!"
+msgstr "Fase %d concluída!"
+
+msgid "Enemy rewards: +%d G"
+msgstr "Inimigos: +%d G"
+
+msgid "Wave rewards: +%d G"
+msgstr "Ondas: +%d G"
+
+msgid "Clear reward: +%d G"
+msgstr "Conclusão: +%d G"
+
+msgid "First-clear bonus: +%d G"
+msgstr "Primeira vitória: +%d G"
+
+msgid "Gold earned this run: +%d G"
+msgstr "Ouro recebido: +%d G"
+
+msgid "Gold owned: %d G"
+msgstr "Ouro atual: %d G"
+
+msgid "Go to Camp"
+msgstr "Ir ao acampamento"
+
+msgid " (width: %d tiles)"
+msgstr " (largura: %d casas)"
+
+msgid "Radiant Blessing"
+msgstr "Bênção radiante"
+
+msgid "Inferno Cross"
+msgstr "Cruz de chamas"
+
+msgid "Tidal Cross"
+msgstr "Cruz das marés"
+
+msgid "Buy with Gold"
+msgstr "Usar ouro"
+
+msgid "When this Cleric is an Attacker or Linker in a pincer, restores allies one cell up/down/left/right from the Cleric using MATK x1.0. No self-heal, revival or enemy damage. Uses no skill slot; link healing keeps its separate area."
+msgstr "Quando o Clérigo participa de uma pinça como atacante ou vinculador, cura com MATK x1,0 os aliados a uma casa acima, abaixo, à esquerda ou à direita de si. Não cura a si mesmo, não revive nem causa dano aos inimigos. Não usa espaço de habilidade; a cura de elo mantém sua própria área."
+
+msgid "When two allies enclose a continuous row or column of enemies, each Attacker hits every enemy between them once. Empty cells and obstacles prevent forming that pincer. %s Linkers do not use damaging basics; Clerics instead heal around themselves. Uses no link skill slot."
+msgstr "Quando dois aliados cercam uma fila ou coluna contínua de inimigos, cada atacante atinge uma vez todos os inimigos entre eles. Casas vazias e obstáculos impedem a pinça. %s Vinculadores não usam ataques básicos de dano; Clérigos curam ao redor de si. Não usa espaço de elo."
+
+msgid "Pincer basics hit every enclosed enemy. Sword, Axe and Bow use ATK against DEF; Mage uses MATK against MDEF. A Cleric participating as Attacker or Linker heals allies one cell around himself instead, without self-healing or enemy damage. Enemies retain their own independent attack patterns."
+msgstr "Os ataques básicos de pinça atingem todos os inimigos cercados. Espada, Machado e Arco usam ATK contra DEF; Mago usa MATK contra MDEF. O Clérigo que participa como atacante ou vinculador cura aliados a uma casa nas quatro direções a partir de si, sem curar a si mesmo nem causar dano aos inimigos. Os inimigos mantêm seus padrões independentes."
+
+msgid "Learned link skills activate cumulatively with 1 / 2 / 3 Linkers on the same Attacker side. Learn additional skills at camp. Link 2 boosts its caster for that pincer; Cleric Link 2 converts link healing into three recovery ticks. Cleric basic recovery remains immediate. Mage Link 3 deals elemental magic damage along a full cross centered on the linked Attacker."
+msgstr "Habilidades aprendidas são ativadas cumulativamente com 1, 2 ou 3 vinculadores do mesmo atacante. Aprenda outras no acampamento. Elo 2 fortalece seu usuário nessa pinça; o do Clérigo converte a cura de elo em três pulsos. Sua cura básica continua imediata. Elo 3 do Mago causa dano mágico elemental numa cruz completa a partir do atacante."
+
+msgid "Cleric"
+msgstr "Clérigo"
+
+msgid "Shop"
+msgstr "Loja"
+
+msgid "Travelers’ Camp"
+msgstr "Acampamento dos viajantes"
+
+msgid "Next Journey"
+msgstr "Próxima jornada"
+
+msgid "Expedition Party"
+msgstr "Expedição"
+
+msgid "Experience Training"
+msgstr "Treinamento"
+
+msgid "Skill Fragments"
+msgstr "Fragmentos de habilidade"
+
+msgid "Detailed Stats"
+msgstr "Atributos detalhados"
+
+msgid "Depart for Next Stage"
+msgstr "Partir para a batalha"
+
+msgid "Return to Camp"
+msgstr "Voltar ao acampamento"
+
+msgid "Loading camp"
+msgstr "Preparando o acampamento"
+
+msgid "Entering camp"
+msgstr "Entrando no acampamento"
+
+msgid "Replay Stage %d"
+msgstr "Rejogar fase %d"
+
+msgid "Begin Prologue"
+msgstr "Iniciar prólogo"
+
+msgid "Train the selected ally"
+msgstr "Fortaleça o aliado selecionado"
+
+msgid "Learn Link Skills 2 and 3"
+msgstr "Aprenda elos 2 e 3"
+
+msgid "From %d G"
+msgstr "A partir de %d G"
+
+msgid "Gain %d EXP for %d G."
+msgstr "Receba %d EXP por %d G."
+
+msgid "Buy for %d G"
+msgstr "Comprar por %d G"
+
+msgid "Collect %d fragments to learn a link skill. Link 1 is available from the start."
+msgstr "Junte %d fragmentos para aprender uma habilidade de elo. O elo 1 está disponível desde o início."
+
+msgid "Learned"
+msgstr "Aprendida"
+
+msgid "Not learned"
+msgstr "Não aprendida"
+
+msgid "Purchase complete."
+msgstr "Compra concluída."
+
+msgid "Purchase failed. Check your gold and try again."
+msgstr "Não foi possível comprar. Confira seu ouro e tente novamente."
+
+msgid "Could not save. Please try again."
+msgstr "Não foi possível salvar. Tente novamente."
+
+msgid "Earn gold in battle. Train your allies here before the next journey."
+msgstr "Ganhe ouro em batalha e prepare seus aliados aqui para a próxima jornada."
+
+msgid "Start a new journey? This replaces saved levels, gold, skills and stage progress."
+msgstr "Iniciar uma nova jornada? Níveis, ouro, habilidades aprendidas e progresso serão reiniciados."
+
+msgid "Details"
+msgstr "Detalhes"
+
+msgid "Hide"
+msgstr "Ocultar"
+
+msgid "Basic"
+msgstr "Básico"
+
+msgid "Self"
+msgstr "Si mesmo"
+
+msgid "Rows"
+msgstr "Linhas"
+
+msgid "Columns"
+msgstr "Colunas"
+
+msgid "Nearby"
+msgstr "Próximos"
+
+msgid "Pincered"
+msgstr "Cercados"
+
+msgid "Chain members"
+msgstr "Corrente"
+
+msgid "All allies"
+msgstr "Todos os aliados"
+
+msgid "All enemies"
+msgstr "Todos os inimigos"
+
+msgid "Lv.%d"
+msgstr "Nv.%d"
+
+msgid "Physical ×%.1f"
+msgstr "Físico ×%.1f"
+
+msgid "Magic ×%.1f"
+msgstr "Mágico ×%.1f"
+
+msgid "Heal ×%.1f"
+msgstr "Cura ×%.1f"
+
+msgid "Regen %d turns"
+msgstr "Regeneração %d turnos"
+
+msgid "%s %d tiles"
+msgstr "%s %d casas"
+
+msgid "%s full line"
+msgstr "%s linha inteira"
+
+msgid "Width %d"
+msgstr "Largura %d"

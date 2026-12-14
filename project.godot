@@ -1,0 +1,62 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Tarra Chronicle"
+config/version="0.2.0"
+run/main_scene="res://scenes/flow/opening_screen.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+boot_splash/bg_color=Color(0.025, 0.04, 0.04, 1)
+boot_splash/stretch_mode=4
+boot_splash/image="res://assets/art/title_20261206/party_title_v3.png"
+config/icon="res://assets/ui/icons/app_icon_1024.png"
+
+[audio]
+
+buses/default_bus_layout="res://assets/audio/battle_bus_layout.tres"
+
+[autoload]
+
+MusicDirector="*res://scenes/flow/music_director.tscn"
+GameSession="*res://scripts/flow/game_session.gd"
+LanguageSettings="*res://scripts/localization/language_settings.gd"
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/size/window_width_override=540
+window/size/window_height_override=960
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/content_library/plugin.cfg")
+
+[gui]
+
+theme/custom="res://assets/ui/themes/battle_theme.tres"
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://assets/localization/ko.po", "res://assets/localization/zh_TW.po", "res://assets/localization/es.po", "res://assets/localization/pt_BR.po", "res://assets/localization/camp_ko.po", "res://assets/localization/camp_zh_TW.po", "res://assets/localization/camp_es.po", "res://assets/localization/camp_pt_BR.po", "res://assets/localization/stages20_ko.po", "res://assets/localization/stages20_es.po", "res://assets/localization/stages20_pt_BR.po", "res://assets/localization/stages20_zh_TW.po")
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true

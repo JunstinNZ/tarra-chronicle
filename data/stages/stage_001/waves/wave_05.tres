@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="WaveDefinition" format=3 uid="uid://pxh85qwlsx6r"]
+
+[ext_resource type="Script" uid="uid://dh24iihetndhj" path="res://scripts/content/wave_definition.gd" id="1"]
+[ext_resource type="Resource" uid="uid://7dfagvlfij4s" path="res://data/units/enemies/bosses/slime_king.tres" id="4"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="5"]
+
+[resource]
+script = ExtResource("1")
+enemy_level = 2
+reward_xp = 85
+wave_key = &"stage_001_wave_05"
+title = "Slime King"
+enemies = Array[ExtResource("5")]([ExtResource("4")])
+positions = Array[Vector2i]([Vector2i(2, 1)])
+random_spawn_patterns = 31
+hp_multiplier = 1.1
+offense_multiplier = 1.1

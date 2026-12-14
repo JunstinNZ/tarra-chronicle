@@ -1,0 +1,1452 @@
+# Tarra Chronicle Korean translation. English source strings are stable lookup keys.
+msgid ""
+msgstr ""
+"Language: ko\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "PAUSED"
+msgstr "일시정지"
+
+msgid "Battle Log"
+msgstr "배틀 로그"
+
+msgid "Options"
+msgstr "옵션"
+
+msgid "Audio"
+msgstr "음량"
+
+msgid "Help"
+msgstr "도움말"
+
+msgid "Language"
+msgstr "언어"
+
+msgid "Music Volume"
+msgstr "음악 음량"
+
+msgid "Sound Effects Volume"
+msgstr "효과음 음량"
+
+msgid "Changes apply immediately and save automatically."
+msgstr "변경 사항은 즉시 적용되며 자동으로 저장됩니다."
+
+msgid "Language, audio settings and battle logs save automatically."
+msgstr "언어·음량 설정과 배틀 로그는 자동으로 저장됩니다."
+
+msgid "Copy Battle Log"
+msgstr "배틀 로그 복사"
+
+msgid "Restart Battle"
+msgstr "전투 다시 시작"
+
+msgid "Resume / Esc"
+msgstr "계속하기 / Esc"
+
+msgid "Pause / Escape"
+msgstr "일시정지 / Esc"
+
+msgid "Combat speed: 1x / 2x (movement time stays 6 seconds)"
+msgstr "전투 속도: 1배 / 2배 (이동 시간은 6초 유지)"
+
+msgid "MOVE"
+msgstr "이동"
+
+msgid "PINCER / LINK"
+msgstr "협공 / 링크"
+
+msgid "ROLE BASIC ACTIONS"
+msgstr "직업별 기본 행동"
+
+msgid "AFFINITIES"
+msgstr "상성"
+
+msgid "Use the top-right 1x/2x button to change combat playback speed; movement still lasts 6 seconds. While dragging, cyan cells show basic attack range, green cells healing range, and green arrows Linker connections. Enemy actions show red range cells before landing. Drag an ally to reposition your party. Moving through allies swaps their positions. The 6-second timer starts on the first move. Release to finish."
+msgstr "오른쪽 위 1x/2x 버튼으로 전투 재생 속도를 바꿀 수 있습니다. 이동 시간은 항상 6초입니다. 아군을 드래그하면 적용 대상과 링크 참여자 주위에 파란 프레임이 표시되고, 초록 화살표로 링커 연결을 확인할 수 있습니다. 적의 공격 대상에는 붉은 경고 프레임이 나타납니다. 아군 위를 지나면 서로 자리를 바꿉니다. 첫 이동부터 시간이 흐르며, 손을 놓으면 이동이 끝납니다."
+
+msgid "Place two allies on opposite sides of an enemy to attack. Allies in a straight line from either attacker can join the chain, even across empty cells. Enemies block links. Count Linkers separately for each Attacker; exclude both Attackers and the opposite side. A Linker uses its owning Attacker's count. 1 extra link unlocks skill 1; 2 unlock skills 1 and 2; 3+ unlock all three. Unlocks are cumulative, and existing skill conditions still apply. Without extra links, no active link skill is used. Equipped role skill 1 is centered on the caster's assigned Attacker, using caster stats. Holy heals the Attacker and its adjacent cross, plus a separate cross around the caster; overlapping zones heal twice."
+msgstr "적의 양쪽에 아군 두 명을 배치하면 협공합니다. 이 두 유닛을 공격자라고 합니다. 공격자와 직선으로 이어진 아군은 빈칸 너머에서도 링커로 참여하며, 적이 사이에 있으면 연결이 끊깁니다. 링커 수는 각 공격자 편을 따로 계산하고, 두 공격자와 반대편 링커는 제외합니다. 1명이면 스킬 1, 2명이면 스킬 1·2, 3명 이상이면 세 스킬이 모두 해제됩니다. 링커는 자신이 속한 공격자 편의 수를 사용하며, 개별 발동 조건도 충족해야 합니다. 링커가 없으면 링크 스킬은 발동하지 않습니다. 직업별 링크 스킬 1은 연결된 공격자를 중심으로 적용하며 위력은 시전자 능력치를 사용합니다. 홀리는 공격자 자신과 상하좌우 1칸, 시전자 상하좌우 1칸을 각각 회복합니다. 겹치는 대상은 두 번 회복합니다."
+
+msgid "Basic actions are centered on each unit, not the pincered enemy. Sword: up/down 2 each. Axe: left/right 2 each. Bow: four directions 1 each. Fire: up/down 2 each (magic). Water: left/right 2 each (magic). Lightning: four directions 1 each (magic). Holy: four directions 2 each (healing, MATK x1.0, no self-heal). Only units within these patterns are affected. Only allied Attackers (the two direct pincer units) use basic actions; Linkers use link skills only. Enemy attackers act independently on their countdown, without a pincer partner or Linker. No link slot is used."
+msgstr "기본 행동의 중심은 적이 아닌 행동하는 유닛 자신입니다. 검: 상하 각 2칸. 도끼: 좌우 각 2칸. 활: 상하좌우 각 1칸. 불: 상하 각 2칸 마법. 물: 좌우 각 2칸 마법. 번개: 상하좌우 각 1칸 마법. 홀리: 상하좌우 각 2칸 회복(마법공격력 ×1, 자신 제외). 이 범위 안에 있는 대상만 영향을 받습니다. 아군은 직접 협공하는 두 공격자만 기본 행동을 사용하고, 링커는 링크 스킬만 사용합니다. 적은 협공 상대나 링커 없이 행동 카운트에 따라 혼자 공격합니다. 기본 행동은 링크 스킬 슬롯을 사용하지 않습니다."
+
+msgid "Follow the arrows for x1.5 damage. Reverse the arrows for x0.5 damage. Other matchups are neutral (x1.0). Holy and healing are excluded."
+msgstr "화살표 방향은 피해 ×1.5, 반대 방향은 피해 ×0.5입니다. 다른 조합은 ×1이며, 홀리와 회복에는 적용되지 않습니다."
+
+msgid "ARROW: STRONG x1.5  |  REVERSE: WEAK x0.5"
+msgstr "화살표 방향 ×1.5  |  반대 방향 ×0.5"
+
+msgid "Holy: neutral"
+msgstr "홀리: 상성 없음"
+
+msgid "WEAPONS"
+msgstr "무기"
+
+msgid "MAGIC"
+msgstr "마법"
+
+msgid "Sword"
+msgstr "검"
+
+msgid "Axe"
+msgstr "도끼"
+
+msgid "Bow"
+msgstr "활"
+
+msgid "Fire"
+msgstr "불"
+
+msgid "Water"
+msgstr "물"
+
+msgid "Lightning"
+msgstr "번개"
+
+msgid "Holy"
+msgstr "홀리"
+
+msgid "None"
+msgstr "없음"
+
+msgid "Unknown"
+msgstr "알 수 없음"
+
+msgid "WAVE %02d"
+msgstr "웨이브 %02d"
+
+msgid "TURN %02d /"
+msgstr "턴 %02d /"
+
+msgid "DONE"
+msgstr "종료"
+
+msgid "WAIT"
+msgstr "대기"
+
+msgid "%.1fs"
+msgstr "%.1f초"
+
+msgid "Incoming: %s"
+msgstr "공격 예고: %s"
+
+msgid "DEFEAT"
+msgstr "패배"
+
+msgid "VICTORY"
+msgstr "승리"
+
+msgid "Ashen Ruins"
+msgstr "잿빛 유적"
+
+msgid "Fallen Halls"
+msgstr "무너진 회랑"
+
+msgid "Gate of the Dead"
+msgstr "망자의 문"
+
+msgid "Dragon's Lair"
+msgstr "용의 둥지"
+
+msgid "Argon, the Ember Dragon"
+msgstr "잿불의 용 아르곤"
+
+msgid "Kain"
+msgstr "카인"
+
+msgid "Lena"
+msgstr "레나"
+
+msgid "Walter"
+msgstr "발터"
+
+msgid "Lucian"
+msgstr "루시안"
+
+msgid "Erin"
+msgstr "에린"
+
+msgid "Garr"
+msgstr "가르"
+
+msgid "Ashen Soldier"
+msgstr "잿빛 병사"
+
+msgid "Undead Sentinel"
+msgstr "망자의 파수꾼"
+
+msgid "Ruins Archer"
+msgstr "유적의 궁수"
+
+msgid "Flash Slash"
+msgstr "섬광 베기"
+
+msgid "Axe Cleave"
+msgstr "도끼 가르기"
+
+msgid "Wind Arrow"
+msgstr "바람 화살"
+
+msgid "Flame Burst"
+msgstr "화염 폭발"
+
+msgid "Water Pulse"
+msgstr "물의 파동"
+
+msgid "Thunderbolt"
+msgstr "벼락"
+
+msgid "Healing Prayer"
+msgstr "치유의 기도"
+
+msgid "Extend Chain"
+msgstr "링크 확장"
+
+msgid "Fire Burst"
+msgstr "불꽃 폭발"
+
+msgid "Fire Wave"
+msgstr "화염 파도"
+
+msgid "Water Wave"
+msgstr "물결 파도"
+
+msgid "Water Burst"
+msgstr "물보라 폭발"
+
+msgid "Lightning Burst"
+msgstr "번개 폭발"
+
+msgid "Lightning Wave"
+msgstr "번개 파동"
+
+msgid "Holy Restore"
+msgstr "성스러운 회복"
+
+msgid "Heal All"
+msgstr "전체 회복"
+
+msgid "Focused Strike"
+msgstr "집중 타격"
+
+msgid "Sweeping Strike"
+msgstr "휩쓸기"
+
+msgid "Shield Bash"
+msgstr "방패 강타"
+
+msgid "Piercing Spear"
+msgstr "관통 찌르기"
+
+msgid "Rend"
+msgstr "찢기"
+
+msgid "Reaper's Strike"
+msgstr "사신의 일격"
+
+msgid "Ember Flame"
+msgstr "잿불 화염"
+
+msgid "U N I T   D E T A I L S"
+msgstr "유닛 정보"
+
+msgid "STATS"
+msgstr "능력치"
+
+msgid "SKILLS  /  SELECT TO INSPECT"
+msgstr "스킬 / 선택하여 상세 보기"
+
+msgid "HP"
+msgstr "체력"
+
+msgid "ATK"
+msgstr "물리공격"
+
+msgid "DEF"
+msgstr "물리방어"
+
+msgid "MATK"
+msgstr "마법공격"
+
+msgid "MDEF"
+msgstr "마법방어"
+
+msgid "Back to Battle"
+msgstr "전투로 돌아가기"
+
+msgid "ALLY"
+msgstr "아군"
+
+msgid "ENEMY"
+msgstr "적군"
+
+msgid "1 tile"
+msgstr "1칸"
+
+msgid "%d × %d tiles"
+msgstr "%d × %d칸"
+
+msgid "Knocked out"
+msgstr "전투 불능"
+
+msgid "Weapon: %s · Element: %s"
+msgstr "무기: %s · 속성: %s"
+
+msgid "Link Skill %d (%d+ extra links)\n"
+msgstr "링크 스킬 %d (링커 %d명 이상)\n"
+
+msgid "No equipped skills."
+msgstr "장착한 스킬이 없습니다."
+
+msgid "Skill Details"
+msgstr "스킬 상세"
+
+msgid "Select a skill above to see its effect and activation conditions."
+msgstr "위의 스킬을 선택하면 효과와 발동 조건을 확인할 수 있습니다."
+
+msgid "Stored skill: enemy activation is not enabled.\n\n"
+msgstr "편집용 스킬: 적의 링크 스킬 발동은 아직 적용되지 않았습니다.\n\n"
+
+msgid "No skill assigned to this slot. Never activates and has no effect."
+msgstr "이 슬롯에는 스킬이 없습니다. 발동하지 않으며 효과도 없습니다."
+
+msgid "%s\nEmpty slot"
+msgstr "%s\n빈 슬롯"
+
+msgid "No skill assigned; never activates"
+msgstr "미지정 슬롯: 발동하지 않음"
+
+msgid "Passive"
+msgstr "상시"
+
+msgid "Pincer"
+msgstr "협공"
+
+msgid "Chain"
+msgstr "링크"
+
+msgid "Equip"
+msgstr "장착"
+
+msgid "View skill details"
+msgstr "스킬 상세 보기"
+
+msgid "%d LINK"
+msgstr "링커 %d명"
+
+msgid "up/down"
+msgstr "상하"
+
+msgid "left/right"
+msgstr "좌우"
+
+msgid "up/down/left/right"
+msgstr "상하좌우"
+
+msgid "targets %s %d tile(s) each from the linked Attacker"
+msgstr "연결된 공격자 기준 %s 각 %d칸"
+
+msgid ", including that Attacker"
+msgstr ", 공격자 자신 포함"
+
+msgid "; also allies up/down/left/right %d tile(s) each from the caster. Each zone applies separately, including overlap"
+msgstr "; 추가로 시전자 기준 상하좌우 각 %d칸의 아군. 두 범위는 별도로 적용되며 겹치면 중복 적용"
+
+msgid ". Range is centered on the assigned Attacker; power uses the caster's stats"
+msgstr ". 범위의 중심은 연결된 공격자이며 위력은 시전자의 능력치를 사용"
+
+msgid "pincered enemies"
+msgstr "협공 대상인 적"
+
+msgid "members of this chain"
+msgstr "현재 링크 참여자"
+
+msgid "all living allies"
+msgstr "살아 있는 모든 아군"
+
+msgid "all enemies"
+msgstr "모든 적"
+
+msgid "the caster"
+msgstr "시전자 자신"
+
+msgid "pincered enemies and nearby enemies"
+msgstr "협공 대상 및 주변 적"
+
+msgid "pincered rows and the rows beside them"
+msgstr "협공 대상의 행과 인접한 행"
+
+msgid "pincered columns and the columns beside them"
+msgstr "협공 대상의 열과 인접한 열"
+
+msgid "Pincer only: activates when this unit directly pincers an enemy."
+msgstr "협공 전용: 이 유닛이 직접 적을 협공할 때 발동합니다."
+
+msgid "Chain: can activate while pincering or joining a chain."
+msgstr "링크: 직접 협공하거나 링커로 참여할 때 발동할 수 있습니다."
+
+msgid "Equip: always active while this unit is alive."
+msgstr "장착: 이 유닛이 살아 있는 동안 항상 적용됩니다."
+
+msgid " Activation chance: %d%%."
+msgstr " 발동 확률: %d%%."
+
+msgid " Requires at least %d participants (including pincer leaders)."
+msgstr " 총 참여자 %d명 이상 필요(두 공격자 포함)."
+
+msgid " Caster HP: %.0f%% to %.0f%%."
+msgstr " 시전자 체력: %.0f%%~%.0f%%."
+
+msgid " Allies only."
+msgstr " 아군 전용."
+
+msgid "Deal ×%.1f physical damage to %s. Uses ATK against DEF."
+msgstr "배율 ×%.1f 물리 피해. 대상: %s. 물리공격력과 대상의 물리방어력으로 계산합니다."
+
+msgid "Deal ×%.1f magic damage to %s. Uses MATK against MDEF."
+msgstr "배율 ×%.1f 마법 피해. 대상: %s. 마법공격력과 대상의 마법방어력으로 계산합니다."
+
+msgid "Restore HP to %s. Healing scales with MATK (×%.1f), up to %d HP per target."
+msgstr "회복 대상: %s. 마법공격력 ×%.1f로 계산하며 대상당 최대 %d의 체력을 회복합니다."
+
+msgid "Extend this side of the chain through the holder and later participants. Enemies and obstacles still block links."
+msgstr "보유자와 이후 참여자를 통해 이쪽 링크를 확장합니다. 적과 장애물은 계속 연결을 차단합니다."
+
+msgid " Element: %s."
+msgstr " 속성: %s."
+
+msgid "caster's weapon"
+msgstr "시전자의 무기"
+
+msgid " Weapon: %s. Advantage ×1.5; disadvantage ×0.5."
+msgstr " 무기: %s. 유리하면 ×1.5, 불리하면 ×0.5."
+
+msgid " Elemental advantage ×1.5; disadvantage ×0.5. Holy is neutral."
+msgstr " 속성 유리 ×1.5, 불리 ×0.5. 홀리는 상성이 없습니다."
+
+msgid " Passive chain extension is evaluated while building links, before active slot gates."
+msgstr " 링크 확장은 연결을 구성할 때 적용되며, 링크 슬롯 해제 조건보다 먼저 계산됩니다."
+
+msgid "\n\nSlot gates count only Linkers assigned to this Attacker: 1 unlocks slot 1; 2 unlock slots 1-2; 3+ unlock all three. Attackers and the opposite side are excluded. A Linker uses its owning Attacker's count. Existing conditions still apply."
+msgstr "\n\n슬롯은 이 공격자 편의 링커 수로 해제됩니다. 1명: 스킬 1, 2명: 스킬 1·2, 3명 이상: 세 스킬 모두. 두 공격자와 반대편 링커는 제외합니다. 링커는 자신이 속한 공격자 편의 수를 사용하며, 개별 발동 조건도 충족해야 합니다."
+
+msgid "Basic Action (No Slot)"
+msgstr "기본 행동 (슬롯 사용 안 함)"
+
+msgid "Action Countdown"
+msgstr "행동 카운트"
+
+msgid "Stored Link Skills"
+msgstr "편집용 링크 스킬"
+
+msgid "Acts in %d enemy phase(s), then repeats every %d phase(s)."
+msgstr "적 행동 단계 %d회 후 행동하며, 이후 %d회마다 행동합니다."
+
+msgid "Three skill slots are editable in the content library. Enemy skill activation is not enabled; this enemy still uses its ordinary attack only."
+msgstr "콘텐츠 목록에서 세 스킬 슬롯을 편집할 수 있습니다. 적의 링크 스킬 발동은 아직 적용되지 않아, 이 적은 기본 공격만 사용합니다."
+
+msgid "Flame · 2 Columns"
+msgstr "화염 · 2열"
+
+msgid "Flame · 2 Rows"
+msgstr "화염 · 2행"
+
+msgid "Meteor · Entire Board"
+msgstr "유성 · 전체 보드"
+
+msgid "On odd-numbered turns, deals %d base damage before elemental affinity to allies in the two columns occupied by this boss. The highlighted cells show the next attack."
+msgstr "홀수 턴에 보스가 있는 두 열의 아군을 공격합니다. 속성 상성 적용 전 기본 피해는 %d입니다. 경고 표시는 다음 공격 범위를 나타냅니다."
+
+msgid "On even-numbered turns, deals %d base damage before elemental affinity to allies in the two rows occupied by this boss. Attacks before moving."
+msgstr "짝수 턴에 보스가 있는 두 행의 아군을 공격합니다. 속성 상성 적용 전 기본 피해는 %d이며, 이동 전에 공격합니다."
+
+msgid "Below half HP, every third turn deals %d base damage before elemental affinity to all allies on the board. Next attack: %s."
+msgstr "체력이 절반 미만이면 3턴마다 모든 아군을 공격합니다. 속성 상성 적용 전 기본 피해는 %d입니다. 다음 공격: %s."
+
+msgid "up/down 2 tiles each"
+msgstr "상하 각 2칸"
+
+msgid "left/right 2 tiles each"
+msgstr "좌우 각 2칸"
+
+msgid "up/down/left/right 1 tile each"
+msgstr "상하좌우 각 1칸"
+
+msgid "up/down/left/right 2 tiles each"
+msgstr "상하좌우 각 2칸"
+
+msgid "Physical damage: ATK against DEF."
+msgstr "물리공격력과 대상의 물리방어력으로 물리 피해를 계산합니다."
+
+msgid "%s magic damage: MATK against MDEF."
+msgstr "%s 마법 피해: 마법공격력과 대상의 마법방어력으로 계산합니다."
+
+msgid "Restore nearby allies by MATK x1.0 (no self-heal)."
+msgstr "주변 아군을 마법공격력 ×1만큼 회복합니다(자신 제외)."
+
+msgid "Centered on this unit: %s. %s Uses no link skill slot. Only allied Attackers (the two direct pincer units) use basic actions; Linkers use link skills only. Enemy attackers act independently on their countdown and need neither a pincer partner nor a Linker. Targets outside this pattern are not hit, even if pincered. Each target is affected once per action; units do not block the area."
+msgstr "이 유닛 자신 기준: %s. %s 링크 스킬 슬롯은 사용하지 않습니다. 아군은 직접 협공하는 두 공격자만 기본 행동을 사용하며 링커는 링크 스킬만 사용합니다. 적은 행동 카운트에 따라 혼자 공격하며 협공 상대나 링커가 필요하지 않습니다. 협공 대상이라도 이 범위 밖에 있으면 맞지 않습니다. 대상마다 행동당 한 번 적용되며, 다른 유닛이 범위를 막지는 않습니다."
+
+msgid "Damage and healing show HP before -> after."
+msgstr "피해와 회복에는 체력 변화 전 → 후가 표시됩니다."
+
+msgid "STAGE %02d / WAVE %02d / TURN %02d"
+msgstr "스테이지 %02d / 웨이브 %02d / 턴 %02d"
+
+msgid "[Undone] "
+msgstr "[되돌림] "
+
+msgid "Battle restarted."
+msgstr "전투를 다시 시작했습니다."
+
+msgid " Boss practice."
+msgstr " 보스 연습."
+
+msgid "Wave begins: %s."
+msgstr "웨이브 시작: %s."
+
+msgid "\nYOUR ATTACKS"
+msgstr "\n아군 공격"
+
+msgid "\nENEMY ACTIONS"
+msgstr "\n적 행동"
+
+msgid "%s uses %s (%d %s)."
+msgstr "%s → %s 사용 (링커 %d%s)."
+
+msgid "Linker"
+msgstr "명"
+
+msgid "Linkers"
+msgstr "명"
+
+msgid "%s: %s did not activate."
+msgstr "%s: %s 미발동."
+
+msgid "%s -> %s: %d damage [%s]\n  HP %d -> %d%s"
+msgstr "%s → %s: 피해 %d [%s]\n  체력 %d → %d%s"
+
+msgid " — defeated"
+msgstr " — 쓰러짐"
+
+msgid "%s -> %s: +%d HP [%s]\n  HP %d -> %d%s"
+msgstr "%s → %s: 체력 +%d [%s]\n  체력 %d → %d%s"
+
+msgid " (already full)"
+msgstr " (이미 최대 체력)"
+
+msgid "%s recovers %d HP between waves. HP %d -> %d"
+msgstr "%s: 웨이브 사이 체력 %d 회복. 체력 %d → %d"
+
+msgid "%s waits: acts next turn."
+msgstr "%s 대기: 다음 턴에 행동."
+
+msgid "%s waits: acts in %d turns."
+msgstr "%s 대기: %d턴 후 행동."
+
+msgid "%s acts."
+msgstr "%s 행동."
+
+msgid "Undo: returned to the saved position. Actions marked [Undone] were reversed."
+msgstr "이전 위치로 되돌렸습니다. [되돌림] 표시가 있는 행동은 취소되었습니다."
+
+msgid "Attack"
+msgstr "공격"
+
+msgid "Healing"
+msgstr "회복"
+
+msgid "Holy basic heal"
+msgstr "홀리 기본 회복"
+
+msgid "Sword basic"
+msgstr "검 기본 공격"
+
+msgid "Axe basic"
+msgstr "도끼 기본 공격"
+
+msgid "Bow basic"
+msgstr "활 기본 공격"
+
+msgid "Fire basic"
+msgstr "불 기본 공격"
+
+msgid "Water basic"
+msgstr "물 기본 공격"
+
+msgid "Lightning basic"
+msgstr "번개 기본 공격"
+
+msgid "Holy basic"
+msgstr "홀리 기본 행동"
+
+msgid "Unit"
+msgstr "유닛"
+
+msgid "Skill"
+msgstr "스킬"
+
+msgid "Target"
+msgstr "대상"
+
+msgid "Ally"
+msgstr "아군"
+
+msgid "Enemy"
+msgstr "적군"
+
+msgid "Battle"
+msgstr "전투"
+
+msgid "Watch the attack warning and form a pincer."
+msgstr "공격 예고를 확인하고 협공을 구성하세요."
+
+msgid "Drag an ally to pincer an enemy."
+msgstr "아군을 드래그하여 적을 협공하세요."
+
+msgid "Pincer enemies. Allies in line join the chain."
+msgstr "적을 협공하세요. 직선으로 이어진 아군은 링커로 참여합니다."
+
+msgid "Resolving pincers..."
+msgstr "협공 처리 중..."
+
+msgid "Enemies are moving into attack positions."
+msgstr "적이 공격 위치로 이동합니다."
+
+msgid "Turn restored. Try a different route."
+msgstr "턴을 되돌렸습니다. 다른 경로를 시도하세요."
+
+msgid "Use Undo Turn to try a different move."
+msgstr "일시정지 메뉴에서 전투를 다시 시작할 수 있습니다."
+
+msgid "VICTORY · Dawn of the Ruins"
+msgstr "승리 · 유적의 새벽"
+
+msgid "You defeated Argon, the Ember Dragon!"
+msgstr "잿불의 용 아르곤을 물리쳤습니다!"
+
+msgid "Enemy phases until this unit acts"
+msgstr "이 적이 행동할 때까지 남은 적 행동 단계"
+
+msgid "View unit details"
+msgstr "유닛 정보 보기"
+
+msgid "Ready for battle"
+msgstr "전투 준비 완료"
+
+msgid "Select a skill to view its effect."
+msgstr "스킬을 선택하여 효과를 확인하세요."
+
+msgid "KO"
+msgstr "전투 불능"
+
+msgid "Next Stage"
+msgstr "다음 스테이지"
+
+msgid "Level %d"
+msgstr "레벨 %d"
+
+msgid "Learn at level %d"
+msgstr "레벨 %d에 습득"
+
+msgid "Requires level %d."
+msgstr "레벨 %d 이상 필요."
+
+msgid " (entire line to both board edges)"
+msgstr " (보드 양 끝까지 한 줄 전체)"
+
+msgid "Poison: %d turns"
+msgstr "독: %d턴"
+
+msgid "Poison"
+msgstr "독"
+
+msgid "Summon"
+msgstr "소환"
+
+msgid "Language and audio settings save automatically."
+msgstr "언어와 음량 설정은 자동으로 저장됩니다."
+
+msgid "Verdant Blight"
+msgstr "오염된 수림"
+
+msgid "Sunken Sanctum"
+msgstr "가라앉은 성소"
+
+msgid "Storm Foundry"
+msgstr "폭풍의 제련소"
+
+msgid "Eclipse Citadel"
+msgstr "일식의 성채"
+
+msgid "Thorn Stalker"
+msgstr "가시 추적자"
+
+msgid "Tide Acolyte"
+msgstr "물결 수습사제"
+
+msgid "Storm Weaver"
+msgstr "폭풍 술사"
+
+msgid "Iron Breaker"
+msgstr "강철 파괴자"
+
+msgid "Veyra, the Thorn Matron"
+msgstr "가시의 모후 베이라"
+
+msgid "Neris, the Tidemaw"
+msgstr "해일의 아귀 네리스"
+
+msgid "Orun, the Storm Titan"
+msgstr "폭풍의 거신 오룬"
+
+msgid "Nyx, the Eclipse Regent"
+msgstr "일식의 군주 닉스"
+
+msgid "Blade Horizon"
+msgstr "검의 지평선"
+
+msgid "Earth Splitter"
+msgstr "대지 가르기"
+
+msgid "Wind Compass"
+msgstr "바람의 십자"
+
+msgid "Inferno Column"
+msgstr "업화의 기둥"
+
+msgid "Tidal Horizon"
+msgstr "해일의 지평선"
+
+msgid "Thunder Cross"
+msgstr "번개의 십자"
+
+msgid "Sanctuary Cross"
+msgstr "성역의 십자"
+
+msgid "Venom Cross"
+msgstr "맹독 십자"
+
+msgid "Thorn Ring"
+msgstr "가시 고리"
+
+msgid "Tidal Rows"
+msgstr "해일의 행"
+
+msgid "Tidal Columns"
+msgstr "해일의 열"
+
+msgid "Thunder Lanes"
+msgstr "번개의 통로"
+
+msgid "Storm Cross"
+msgstr "폭풍 십자"
+
+msgid "Eclipse Lanes"
+msgstr "일식의 통로"
+
+msgid "Gravity Rows"
+msgstr "중력의 행"
+
+msgid "Spore Approach"
+msgstr "포자의 길"
+
+msgid "Thorn Ambush"
+msgstr "가시 매복"
+
+msgid "Venom Crossing"
+msgstr "독의 교차로"
+
+msgid "Blighted Grove"
+msgstr "병든 숲"
+
+msgid "Drowned Steps"
+msgstr "잠긴 계단"
+
+msgid "Flooded Choir"
+msgstr "침수된 성가대"
+
+msgid "Undertow Guard"
+msgstr "역류의 수호자"
+
+msgid "Iron Ascent"
+msgstr "강철의 오르막"
+
+msgid "Charged Engines"
+msgstr "대전된 기관"
+
+msgid "Thunder Bastion"
+msgstr "천둥의 보루"
+
+msgid "Fallen Ramparts"
+msgstr "무너진 성벽"
+
+msgid "Twilight Hunters"
+msgstr "황혼의 사냥꾼"
+
+msgid "Regent Vanguard"
+msgstr "군주의 선봉대"
+
+msgid "Black Sun Gate"
+msgstr "검은 태양의 문"
+
+msgid "Your party grows stronger. Continue to the next stage."
+msgstr "아군이 강해졌습니다. 다음 스테이지로 진행하세요."
+
+msgid "The Eclipse Regent has fallen. The five-stage chronicle is complete."
+msgstr "일식의 군주를 물리쳤습니다. 다섯 스테이지의 여정을 완수했습니다."
+
+msgid "Attacks the highlighted cells before moving. Push: %d tile(s). Poison: %d turns. Repositions after attacking."
+msgstr "표시된 범위를 먼저 공격한 뒤 위치를 바꿉니다. 밀치기 %d칸, 독 %d턴."
+
+msgid "Summons %d unit(s) every %d actions, up to %d enemies on the board. New summons wait until a later enemy phase."
+msgstr "행동 %d명 소환 / 주기 %d회. 보드 위 적 최대 %d명. 소환된 적은 다음 적 행동 단계부터 행동합니다."
+
+msgid "Stage 2 Clear"
+msgstr "스테이지 2 클리어"
+
+msgid "Stage 3 Clear"
+msgstr "스테이지 3 클리어"
+
+msgid "Stage 4 Clear"
+msgstr "스테이지 4 클리어"
+
+msgid "Stage 5 Clear"
+msgstr "스테이지 5 클리어"
+
+msgid "Boss Skill"
+msgstr "보스 스킬"
+
+msgid "LEVELS AND LINK 2"
+msgstr "레벨과 링크 2"
+
+msgid "Defeating enemies and clearing waves awards EXP to the deployed party. Levels and EXP are saved even after defeat. Link skill 2 is learned at level 4 and still requires two Linkers on that Attacker side. It reaches both board edges in its vertical, horizontal or cross pattern. After a stage victory, use Next Stage. Boss warnings show the next attack before movement; avoid poison, pushing waves and summoned reinforcements. Committed EXP rewards cannot be undone."
+msgstr "적 처치와 웨이브 완료로 출전 아군이 경험치를 얻습니다. 패배해도 레벨과 경험치는 저장됩니다. 링크 스킬 2는 레벨 4에 배우며, 해당 공격자 편에 링커가 2명 이상 필요합니다. 세로·가로·십자 범위가 보드 양 끝까지 이어집니다. 스테이지 승리 후 다음 스테이지 버튼으로 진행하세요. 보스는 이동 전에 예고된 범위를 공격합니다. 독, 밀치기, 소환 병력에 주의하세요. 경험치가 확정된 시점 이전으로는 되돌릴 수 없습니다."
+
+msgid "UNIT DETAILS"
+msgstr "유닛 정보"
+
+msgid "Maximum level"
+msgstr "최대 레벨"
+
+msgid "Link Skill %d"
+msgstr "링크 스킬 %d"
+
+msgid "%d+ Linkers"
+msgstr "링커 %d명 이상"
+
+msgid "Remaining health. At zero HP this unit is knocked out and cannot act."
+msgstr "현재 남은 체력입니다. 체력이 0이 되면 전투 불능 상태가 되어 행동할 수 없습니다."
+
+msgid "Physical attack. Increases sword, axe and bow damage against the target's physical defense."
+msgstr "물리공격력입니다. 검·도끼·활의 피해량을 높이며, 대상의 물리방어에 따라 실제 피해가 달라집니다."
+
+msgid "Physical defense. Reduces damage received from physical attacks."
+msgstr "물리방어력입니다. 물리 공격으로 받는 피해를 줄여줍니다."
+
+msgid "Magic attack. Increases elemental spell damage and the power of healing skills."
+msgstr "마법공격력입니다. 속성 마법의 피해량과 회복 스킬의 회복량을 높여줍니다."
+
+msgid "Magic defense. Reduces damage received from magical attacks."
+msgstr "마법방어력입니다. 마법 공격으로 받는 피해를 줄여줍니다."
+
+msgid "Mage"
+msgstr "법사"
+
+msgid "Mage basic"
+msgstr "법사 기본 공격"
+
+msgid "Allied basic actions reach one tile up, down, left and right from the acting unit. Sword, Axe and Bow deal physical damage; Mage deals magic damage; Holy heals adjacent allies (MATK x1.0, no self-heal). Mage is one class; learned skills and elemental affinity can differ. Only the two direct pincer Attackers use basic actions; Linkers use link skills only. Enemy attackers keep their own attack patterns and act on their countdown. No link slot is used."
+msgstr "아군 기본 행동은 자신을 기준으로 상하좌우 각각 1칸에 적용됩니다. 검사·도끼전사·궁수는 물리 피해, 법사는 마법 피해를 주고 힐러는 인접 아군을 회복합니다(마법공격력 x1.0, 자신 제외). 법사는 하나의 직업이며 배우는 스킬과 속성은 다를 수 있습니다. 직접 협공하는 공격자 2명만 기본 행동을 하고, 링크 참여자는 링크 스킬을 사용합니다. 적은 각자의 공격 범위와 대기 턴에 따라 행동합니다. 기본 행동은 링크 스킬 슬롯을 사용하지 않습니다."
+
+msgid "Place two allies on opposite sides of an enemy to attack. Straight links remain visible, but all current non-boss link skill slots are None. Linkers do not perform basic attacks."
+msgstr "서로 반대편에 아군 두 명을 배치하여 적을 협공하세요. 직선 링크 표시는 유지되지만 현재 보스 외 모든 유닛의 링크 스킬 슬롯은 없음입니다. 링커는 기본 공격을 하지 않습니다."
+
+msgid "All non-boss allies and enemies attack one adjacent tile up, down, left and right. Sword, Axe and Bow deal physical damage using ATK against DEF. Mage and Holy deal magic damage using MATK against MDEF. Holy basic attacks do not heal. Only the two direct allied pincer Attackers use basics. Enemies act independently on their countdown. Ordinary enemies have no poison or push effects."
+msgstr "보스를 제외한 아군과 적은 자신 기준 상하좌우 인접 1칸을 공격합니다. 검·도끼·활은 물리공격과 물리방어, 법사·홀리는 마법공격과 마법방어로 피해를 계산합니다. 홀리의 기본 공격은 회복하지 않습니다. 아군은 협공 공격자 두 명만 기본 공격하며 적은 카운트다운에 따라 단독 행동합니다. 일반 적의 독과 밀치기는 없습니다."
+
+msgid "Defeating enemies and clearing waves awards EXP to the deployed party. Levels and EXP persist after defeat. All current non-boss skill slots are None; level 4 does not equip a skill. After victory, use Next Stage. Boss patterns, poison, pushing and summons remain active."
+msgstr "적 처치와 웨이브 완료로 출전 파티가 경험치를 얻습니다. 패배해도 레벨과 경험치는 유지됩니다. 현재 보스 외 모든 스킬 슬롯은 없음이며 레벨 4에서도 자동 장착되지 않습니다. 승리 후 다음 스테이지로 진행하세요. 보스의 독·밀치기·소환 패턴은 유지됩니다."
+
+msgid "Rising Slash"
+msgstr "상하 베기"
+
+msgid "Sword Mastery"
+msgstr "검술 강화"
+
+msgid "Blade Column"
+msgstr "종단 베기"
+
+msgid "Cleave"
+msgstr "좌우 가르기"
+
+msgid "Axe Mastery"
+msgstr "도끼술 강화"
+
+msgid "Axe Horizon"
+msgstr "횡단 가르기"
+
+msgid "Cross Shot"
+msgstr "십자 사격"
+
+msgid "Bow Mastery"
+msgstr "궁술 강화"
+
+msgid "Crossfire"
+msgstr "전방위 사격"
+
+msgid "Arcane Field"
+msgstr "마력 지대"
+
+msgid "Arcane Mastery"
+msgstr "마력 강화"
+
+msgid "Cross Mend"
+msgstr "십자 치유"
+
+msgid "Renewal"
+msgstr "지속 치유"
+
+msgid "Radiant Cross"
+msgstr "빛의 십자"
+
+msgid "square"
+msgstr "사각형"
+
+msgid "a %d x %d square centered on the linked Attacker"
+msgstr "연결된 공격자 중심 %d x %d 정사각형"
+
+msgid "Increase the caster's ATK and MATK by %d%% for this pincer only, including its basic attack and damage link skills. Does not boost the owning Attacker or other Linkers."
+msgstr "이번 협공 동안 스킬 사용자 자신의 물리·마법 공격력이 %d%% 증가합니다. 자신의 기본 공격과 공격 링크 스킬에 적용되며, 연결된 공격자나 다른 링커는 강화하지 않습니다."
+
+msgid "Convert this caster's link healing into %d recovery ticks with the same total healing. First tick is at the end of this player resolution; later ticks occur after later player resolutions. Independent applications stack. Basic attacks remain magic damage."
+msgstr "자신의 링크 회복을 총량이 같은 %d회의 지속 회복으로 전환합니다. 첫 회복은 이번 아군 행동 종료 시, 이후 회복은 다음 아군 행동 종료 시마다 적용됩니다. 여러 번 적용하면 각각 중첩됩니다. 기본 공격은 마법 피해를 유지합니다."
+
+msgid " Uses the caster's elemental affinity."
+msgstr " 사용자 자신의 속성을 사용합니다."
+
+msgid "Allied role links unlock cumulatively with 1 / 2 / 3 Linkers on the same Attacker side. All current role links are available at level 1. Slot 2 boosts only its caster for that pincer: Sword/Axe +10%, Bow/Mage +5%. Holy slot 2 converts link healing into three equal-total recovery ticks, starting at the end of this player resolution. Reapplications stack. Mage slot 3 is None. Enemies retain basic attacks only; bosses retain their patterns."
+msgstr "같은 공격자 측 링커가 1·2·3명일 때 아군 링크 스킬이 누적 해금됩니다. 현재 직업 링크는 모두 레벨 1부터 사용할 수 있습니다. 슬롯 2는 해당 협공 동안 사용자 자신만 강화합니다. 검·도끼는 10%, 활·법사는 5%입니다. 홀리 슬롯 2는 링크 회복을 총량이 같은 3회 지속 회복으로 바꾸며 이번 아군 행동 종료 시부터 회복합니다. 재적용은 중첩됩니다. 법사 슬롯 3은 없음입니다. 적은 기본 공격만, 보스는 전용 패턴을 유지합니다."
+
+msgid "Defeating enemies and clearing waves awards EXP to the deployed party. Levels and EXP persist after defeat. Allied role skills unlock with Linker counts at level 1; level 4 has no separate skill unlock. After victory, use Next Stage. Boss patterns, poison, pushing and summons remain active."
+msgstr "적 처치와 웨이브 완료로 출전 파티가 경험치를 얻습니다. 패배해도 레벨과 경험치는 유지됩니다. 아군 직업 스킬은 레벨 1부터 링커 수로 해금되며 레벨 4에 별도 스킬 해금은 없습니다. 승리 후 다음 스테이지로 진행하세요. 보스의 독·밀치기·소환 패턴은 유지됩니다."
+
+msgid "LEVELS AND ROLE LINKS"
+msgstr "레벨과 직업 링크"
+
+msgid "Blue Slime"
+msgstr "파란 슬라임"
+
+msgid "Green Slime"
+msgstr "초록 슬라임"
+
+msgid "Red Slime"
+msgstr "빨간 슬라임"
+
+msgid "Skeleton Swordsman"
+msgstr "검을 든 해골"
+
+msgid "Skeleton Axeman"
+msgstr "도끼를 든 해골"
+
+msgid "Skeleton Archer"
+msgstr "활을 든 해골"
+
+msgid "Skeleton Fire Mage"
+msgstr "지팡이를 든 해골"
+
+msgid "Goblin Swordsman"
+msgstr "검을 든 고블린"
+
+msgid "Goblin Axeman"
+msgstr "도끼를 든 고블린"
+
+msgid "Goblin Archer"
+msgstr "활을 든 고블린"
+
+msgid "Goblin Holy Shaman"
+msgstr "지팡이를 든 고블린"
+
+msgid "Burn"
+msgstr "화상"
+
+msgid "Stun"
+msgstr "기절"
+
+msgid "Burn: %d turns"
+msgstr "화상: %d턴"
+
+msgid "Stun: %d turns"
+msgstr "기절: %d턴"
+
+msgid "This unit is stunned and cannot be dragged this turn."
+msgstr "이 유닛은 기절하여 이번 턴에 드래그할 수 없습니다."
+
+msgid "All allies are stunned. Passing this turn."
+msgstr "모든 아군이 기절하여 이번 턴을 넘깁니다."
+
+msgid "Burn on Hit"
+msgstr "적중 시 화상"
+
+msgid "Stun on Hit"
+msgstr "적중 시 기절"
+
+msgid "Each surviving target hit has a %.0f%% chance of Burn for %d turn(s), dealing %.0f%% of maximum HP per turn after the next player action. Reapplication refreshes the duration without stacking damage."
+msgstr "적중 후 생존한 대상에게 %.0f%% 확률로 %d턴 화상을 부여합니다. 다음 아군 행동 종료부터 매 턴 최대 체력의 %.0f%% 피해를 줍니다. 재적용하면 지속 시간이 갱신되며 피해는 중첩되지 않습니다."
+
+msgid "Each surviving target hit has a %.0f%% chance of Stun for %d player turn(s). Stunned allies cannot be dragged directly, but can swap positions and participate in pincers and links."
+msgstr "적중 후 생존한 대상에게 %.0f%% 확률로 아군 %d턴 동안 기절을 부여합니다. 기절한 아군은 직접 드래그할 수 없지만 자리 교환 및 협공·링크 참여는 가능합니다."
+
+msgid "Burn: %d turn(s) remaining, %d HP damage after each committed player action."
+msgstr "화상: %d턴 남음. 아군 행동 종료 시 체력 %d 피해를 받습니다."
+
+msgid "Stun: cannot be dragged for %d player turn(s). Pincer and link participation remain available."
+msgstr "기절: 아군 %d턴 동안 직접 드래그할 수 없습니다. 협공·링크에는 참여할 수 있습니다."
+
+msgid "Allied basics reach one adjacent cell up/down/left/right. Sword, Axe and Bow use ATK against DEF; Mage and Holy use MATK against MDEF. Only the two direct allied pincer Attackers use basics. Slimes and armed goblins attack a one-cell cross; skeletons attack a two-cell cross. Fire skeletons have a 20% chance to inflict one-turn Burn for 4% maximum HP. Armed goblins have a 20% chance to inflict one-turn Stun, preventing direct dragging but allowing swaps and pincer/link participation. The Holy goblin staff user heals adjacent enemies instead of attacking. Enemies act independently on their countdown."
+msgstr "아군 기본 행동은 상하좌우 인접 1칸입니다. 검·도끼·활은 물리공격과 물리방어, 법사·홀리는 마법공격과 마법방어로 피해를 계산합니다. 아군은 직접 협공하는 공격자 두 명만 기본 공격합니다. 슬라임과 무기를 든 고블린은 상하좌우 각 1칸, 해골은 각 2칸을 공격합니다. 불 해골은 20% 확률로 최대 체력 4% 피해의 1턴 화상을 부여합니다. 무기를 든 고블린은 20% 확률로 1턴 기절을 부여합니다. 기절하면 직접 드래그할 수 없지만 자리 교환과 협공·링크 참여는 가능합니다. 홀리 지팡이 고블린은 공격 대신 인접한 적군을 회복합니다. 적은 카운트다운에 따라 단독 행동합니다."
+
+msgid "Slime King"
+msgstr "대왕 슬라임"
+
+msgid "Skeleton King"
+msgstr "해골왕"
+
+msgid "Royal Charge"
+msgstr "왕의 돌진"
+
+msgid "Royal Summoning"
+msgstr "왕의 소환"
+
+msgid "Royal Cleave"
+msgstr "왕의 참격"
+
+msgid "Royal Fireburst"
+msgstr "왕의 화염"
+
+msgid "Royal Cleave + Royal Fireburst"
+msgstr "왕의 참격 + 왕의 화염"
+
+msgid "The Slime King has fallen!"
+msgstr "대왕 슬라임을 쓰러뜨렸습니다!"
+
+msgid "The Skeleton King has fallen!"
+msgstr "해골왕을 쓰러뜨렸습니다!"
+
+msgid "Every enemy phase, moves %d-%d cells in a random cardinal direction. Contacted allies take physical damage once per charge and have a %.0f%% chance of one-turn Stun. Allies are pushed ahead; if blocked, they move to the nearest empty cell so the boss can continue. Summoned enemies in the path relocate without damage."
+msgstr "매 적 행동마다 상하좌우 무작위 방향으로 %d~%d칸 이동합니다. 접촉한 아군은 돌진당 한 번 물리 피해를 받고 %.0f%% 확률로 1턴 기절합니다. 아군을 앞으로 밀며 막히면 가까운 빈칸으로 옮기고 계속 이동합니다. 경로의 소환 적은 피해 없이 이동합니다."
+
+msgid "Every %d boss turns, summons %s in random empty cells. New summons cannot act immediately. Limited only by the configured enemy cap and available space."
+msgstr "보스 행동 %d턴마다 무작위 빈칸에 %s을(를) 소환합니다. 새 소환수는 즉시 행동하지 않습니다. 설정된 적 수 제한과 빈칸 수 내에서 소환합니다."
+
+msgid "Every %d boss turns, alternates full-length vertical two-column and horizontal two-row physical strikes. Surviving targets always receive one-turn Stun. The boss stays in place."
+msgstr "보스 행동 %d턴마다 세로 2열 전체와 가로 2행 전체를 번갈아 물리 공격합니다. 생존한 피격 대상은 확정으로 1턴 기절합니다. 보스는 제자리에 머뭅니다."
+
+msgid "Every boss turn, marks a random living ally and deals fire magic damage in a 3 x 3 square centered on that ally. All surviving targets receive one-turn Burn for %.0f%% maximum HP. The mark follows its target; magic resolves before the physical strike."
+msgstr "매 보스 행동마다 무작위 생존 아군을 지정하여 해당 아군 중심 3 x 3에 불 마법 피해를 줍니다. 생존한 모든 피격 대상에게 최대 체력 %.0f%% 피해의 1턴 화상을 부여합니다. 표식은 대상을 따라가며 마법을 물리 공격보다 먼저 처리합니다."
+
+msgid "Dewdrop Marsh"
+msgstr "이슬 맺힌 습지"
+
+msgid "Crownless Crypt"
+msgstr "왕관 없는 납골당"
+
+msgid "Ripples of Charge"
+msgstr "돌진의 물결"
+
+msgid "The Budding Colony"
+msgstr "분열하는 군락"
+
+msgid "Colony in Motion"
+msgstr "움직이는 군락"
+
+msgid "Crypt Threshold"
+msgstr "납골당의 문턱"
+
+msgid "Crossed Blades"
+msgstr "교차하는 칼날"
+
+msgid "Embers of the Crypt"
+msgstr "납골당의 불씨"
+
+msgid "The Royal Guard"
+msgstr "왕의 근위대"
+
+msgid "Charging Blue Slime"
+msgstr "돌진 파란 슬라임"
+
+msgid "Budding Green Slime"
+msgstr "분열 초록 슬라임"
+
+msgid "Short Charge"
+msgstr "짧은 돌진"
+
+msgid "Slime Budding"
+msgstr "슬라임 분열"
+
+msgid "Marked Fireburst"
+msgstr "표적 화염"
+
+msgid "Vertical Strike"
+msgstr "세로 베기"
+
+msgid "Horizontal Strike"
+msgstr "가로 베기"
+
+msgid "Every %d enemy phases, charges one cell in the highlighted direction. Contact deals physical damage once and has a %.0f%% chance of one-turn Stun. Blocked allies relocate to the nearest empty cell, exactly as with the Slime King."
+msgstr "적 행동 %d턴마다 표시된 방향으로 1칸 돌진합니다. 닿은 아군에게 물리 피해를 한 번 주고 %.0f%% 확률로 1턴 기절시킵니다. 밀릴 곳이 없으면 대왕 슬라임과 동일하게 가장 가까운 빈칸으로 이동합니다."
+
+msgid "Every %d enemy phases, attacks nearby enemies and summons one Blue Slime in a random empty cell. The new slime cannot act immediately. Maximum %d enemies on the board."
+msgstr "적 행동 %d턴마다 인접 대상을 공격하고 무작위 빈칸에 파란 슬라임 1마리를 소환합니다. 소환된 슬라임은 즉시 행동하지 않습니다. 보드 내 적은 최대 %d마리입니다."
+
+msgid "Every %d enemy phases, strikes the marked ally and its surrounding 3 x 3 square with fire magic. The mark follows that ally. Surviving targets receive one-turn Burn for %.0f%% maximum HP after the next player action."
+msgstr "적 행동 %d턴마다 표적 아군 중심 3×3 범위에 불 마법 피해를 줍니다. 표적은 해당 아군을 따라갑니다. 생존한 대상은 1턴 화상을 받아 다음 아군 행동 후 최대 체력의 %.0f%% 피해를 받습니다."
+
+msgid "Three skill slots are editable in the content library. Enemy link skill activation is not enabled; authored enemy techniques are separate from these slots."
+msgstr "콘텐츠 라이브러리에서 3개 스킬 슬롯을 편집할 수 있습니다. 적 링크 스킬 발동은 보류 중이며, 적 전용 기술은 슬롯과 별개로 동작합니다."
+
+msgid "Cinder Ossuary"
+msgstr "잿불 납골당"
+
+msgid "Ironfang Stockade"
+msgstr "강철송곳니 주둔지"
+
+msgid "Hexroot Sanctum"
+msgstr "주술뿌리 성소"
+
+msgid "Skeleton Flame Warden"
+msgstr "화염 감시자 해골"
+
+msgid "Skeleton Bone Caller"
+msgstr "뼈 소환사 해골"
+
+msgid "Goblin Brute"
+msgstr "고블린 투사"
+
+msgid "Goblin War Drummer"
+msgstr "고블린 전쟁 북잡이"
+
+msgid "Goblin Rally Caller"
+msgstr "고블린 집결병"
+
+msgid "Goblin Self-Mender"
+msgstr "고블린 자가 치유사"
+
+msgid "Goblin Hexbinder"
+msgstr "고블린 정신술사"
+
+msgid "Goblin Formation Breaker"
+msgstr "고블린 진형 파괴자"
+
+msgid "Goblin Caster Guard"
+msgstr "고블린 마법 근위병"
+
+msgid "Skeleton Mage King"
+msgstr "해골 마법사 왕"
+
+msgid "Goblin King"
+msgstr "고블린 왕"
+
+msgid "Goblin Mage King"
+msgstr "고블린 마법사 왕"
+
+msgid "Ashen Spellcasters"
+msgstr "잿빛 주문술사"
+
+msgid "The Burning Lanes"
+msgstr "불타는 통로"
+
+msgid "Call of the Ossuary"
+msgstr "납골당의 부름"
+
+msgid "The Training Yard"
+msgstr "훈련 마당"
+
+msgid "Drums of Fear"
+msgstr "공포의 북소리"
+
+msgid "The Rallying Horde"
+msgstr "집결하는 무리"
+
+msgid "Healing Rituals"
+msgstr "회복의 의식"
+
+msgid "Chains of the Mind"
+msgstr "정신의 사슬"
+
+msgid "Broken Formation"
+msgstr "무너진 진형"
+
+msgid "The Inner Circle"
+msgstr "성소의 수호자"
+
+msgid "Flame Lanes"
+msgstr "화염의 줄"
+
+msgid "Call Reinforcements"
+msgstr "지원군 소환"
+
+msgid "Heavy Smash"
+msgstr "강타"
+
+msgid "War Cry"
+msgstr "공포의 함성"
+
+msgid "Domination"
+msgstr "정신 지배"
+
+msgid "Self-Mend"
+msgstr "자가 회복"
+
+msgid "Formation Break"
+msgstr "진형 붕괴"
+
+msgid "Arcane Bolt"
+msgstr "비전 탄환"
+
+msgid "Fear"
+msgstr "공포"
+
+msgid "Fear Mark"
+msgstr "공포 예고"
+
+msgid "Domination Mark"
+msgstr "지배 예고"
+
+msgid "Control Immunity"
+msgstr "제어 면역"
+
+msgid "Chain Broken"
+msgstr "지배 해제"
+
+msgid "Preparing"
+msgstr "준비 중"
+
+msgid "The Skeleton Mage King has fallen!"
+msgstr "해골 마법사 왕을 물리쳤습니다!"
+
+msgid "The Goblin King has fallen!"
+msgstr "고블린 왕을 물리쳤습니다!"
+
+msgid "The Goblin Mage King has fallen!"
+msgstr "고블린 마법사 왕을 물리쳤습니다!"
+
+msgid "This unit cannot be controlled this turn."
+msgstr "이 유닛은 이번 턴에 직접 조작할 수 없습니다."
+
+msgid "Tracked 3 x 3 fire magic and one-turn Burn."
+msgstr "표적을 따라가는 3×3 불 마법과 1턴 화상."
+
+msgid "Full-length fire lanes and one-turn Burn."
+msgstr "보드 끝까지 이어지는 화염 줄과 1턴 화상."
+
+msgid "Summon familiar guards at warned empty cells; newborns wait."
+msgstr "예고한 빈칸에 근위병을 소환합니다. 소환된 적은 즉시 행동하지 않습니다."
+
+msgid "Physical damage to the warned adjacent cross."
+msgstr "예고한 인접 십자 범위에 물리 피해를 줍니다."
+
+msgid "One-turn Fear: no direct dragging; one random free step before enemy attacks. Two-turn control immunity after release."
+msgstr "1턴 공포: 직접 이동할 수 없고 다음 적 공격 전에 무작위 빈칸으로 1칸 이동합니다. 해제 후 2턴 동안 제어 면역."
+
+msgid "One-turn Domination: no allied pincer or link participation. Damaging the caster breaks the chain. At least two uncontrolled allies remain."
+msgstr "1턴 정신 지배: 아군 협공·링크에 참여할 수 없습니다. 시전자에게 직접 공격 피해를 주면 해제됩니다. 정상 아군을 최소 2명 남깁니다."
+
+msgid "Recover a percentage of own maximum HP. No revival."
+msgstr "자신의 최대 체력에 비례하여 회복합니다. 부활은 하지 않습니다."
+
+msgid "Physical cross hit and one-cell shove. Blocked allies relocate to the nearest empty cell."
+msgstr "십자 범위에 물리 피해를 주고 1칸 밀칩니다. 막힌 아군은 가장 가까운 빈칸으로 이동합니다."
+
+msgid "Magic damage to one marked ally."
+msgstr "표적 아군 1명에게 마법 피해를 줍니다."
+
+msgid "First phase %d; repeats every %d enemy phases. Power %.2f; targets %d; heal %.0f%%. %s"
+msgstr "첫 행동은 %d단계, 이후 적 행동 %d단계마다 반복합니다. 위력 %.2f / 대상·줄·소환 수 %d / 회복 %.0f%%. %s"
+
+msgid "%s: %d turn(s) remaining."
+msgstr "%s: %d턴 남음."
+
+msgid "Attack the controlling caster to release this ally before its forced basic attack."
+msgstr "시전자를 공격하면 이 아군의 강제 기본 공격 전에 정신 지배를 해제할 수 있습니다."
+
+msgid "First acts after %d enemy phase(s), then every %d phase(s). %s"
+msgstr "처음 %d턴 후 행동하고 이후 %d턴마다 반복합니다. %s"
+
+msgid "Restores %.0f%% of maximum HP."
+msgstr "최대 체력의 %.0f%%를 회복합니다."
+
+msgid "Summons %d %s; at most %d ordinary enemies."
+msgstr "%d마리의 %s 소환. 일반 적 최대 %d마리."
+
+msgid "Up to %d marked allies."
+msgstr "표시된 아군 최대 %d명에게 적용합니다."
+
+msgid "Damage multiplier: %.2f."
+msgstr "피해 배율: %.2f."
+
+msgid "Affected lanes: %d."
+msgstr "공격하는 줄: %d개."
+
+msgid "Burn: %.0f%% maximum HP after the next player action."
+msgstr "다음 아군 행동 후 최대 체력의 %.0f%% 화상 피해."
+
+msgid "Cast Interrupted"
+msgstr "시전 방해"
+
+msgid "At the marsh border, Garr raised his staff. Six pale lights answered: one from each traveler.\n\nGarr: \"Resonance is a promise. Two people hold the line; the others lend their strength.\""
+msgstr "습지의 경계에서 가르가 지팡이를 들었다. 여섯 여행자에게서 희미한 빛이 하나씩 피어올랐다.\n\n가르: “공명은 약속이야. 둘이 전선을 만들고, 나머지는 힘을 보태는 거지.”"
+
+msgid "A distant bell rang beneath the water. The slimes along the road turned toward it as one.\n\nKain: \"Something is calling them.\"\nWalter: \"Then let us find who is asking for help.\""
+msgstr "물 아래에서 먼 종소리가 울렸다. 길가의 슬라임들이 일제히 그쪽을 향했다.\n\n카인: “누군가 저들을 부르고 있어.”\n발터: “그렇다면 누가 도움을 청하는지 알아보죠.”"
+
+msgid "The Slime King dissolved into clear water. Beneath it lay a black shard, pulsing to the rhythm of the distant bell.\n\nErin: \"The little ones gathered around it. They were frightened, too.\""
+msgstr "대왕 슬라임이 맑은 물로 흩어졌다. 그 아래에는 먼 종소리와 같은 박동으로 빛나는 검은 조각이 있었다.\n\n에린: “작은 녀석들도 이 주위로 모였어. 저들도 겁을 먹었던 거야.”"
+
+msgid "Garr recognized a broken wardstone: part of the seal that once sheltered the valley. Its call now pulled living creatures together without their consent.\n\nBeyond the reeds, the same black light flickered in an abandoned ossuary."
+msgstr "가르는 그것이 오래전 계곡을 지키던 봉인석의 파편임을 알아보았다. 뒤틀린 부름이 생명들의 의지와 상관없이 그들을 모으고 있었다.\n\n갈대 너머 버려진 납골당에서도 같은 검은 빛이 깜박였다."
+
+msgid "The Skeleton King lowered its broken blade. For a moment, the burning light in its eyes became a human gaze.\n\nWalter: \"They were guardians. Even death did not release them from their orders.\""
+msgstr "해골왕이 부러진 검을 떨어뜨렸다. 불타던 눈빛이 잠시 사람의 눈처럼 고요해졌다.\n\n발터: “이들은 수호자였어요. 죽음조차 명령에서 풀어주지 못했군요.”"
+
+msgid "Lena broke the iron chain around the throne. Behind it, a scorched inscription named the keeper of the eastern furnace.\n\nLucian: \"These flames are being fed from somewhere else. We stop the furnace, or the dead will rise again.\""
+msgstr "레나가 왕좌를 감싼 쇠사슬을 끊었다. 그 뒤 그을린 비문에는 동쪽 화로를 맡은 수호자의 이름이 남아 있었다.\n\n루시안: “다른 곳에서 불길을 보내고 있어. 화로를 멈추지 않으면 망자들은 다시 일어날 거야.”"
+
+msgid "As the three walls of fire faded, the Skeleton Mage King touched an empty socket in its staff.\n\nGarr: \"The seal was not destroyed here. Its heart was taken.\"\n\nThe freed bones settled at last. No new flames followed."
+msgstr "세 줄기의 불길이 사그라지자, 해골 마법사 왕은 지팡이의 텅 빈 홈을 짚었다.\n\n가르: “여기서 봉인이 부서진 게 아니야. 누군가 그 핵을 가져갔어.”\n\n풀려난 뼈들은 마침내 잠들었다. 더는 불길이 피어나지 않았다."
+
+msgid "Small footprints led from the furnace toward the goblin stockade. Along the trail lay medicine bottles and hurriedly wrapped bandages.\n\nErin: \"A thief carrying medicine? There is more to this than an invasion.\""
+msgstr "작은 발자국들이 화로에서 고블린 요새로 이어졌다. 길에는 약병과 급하게 감은 붕대들이 떨어져 있었다.\n\n에린: “약을 나르던 도둑이라니. 단순한 침략은 아닌 것 같아.”"
+
+msgid "The Goblin King fell to one knee. Without its roar, the drums fell silent. Frightened goblins finally stopped fighting.\n\nLena: \"They were obeying because they were afraid. That is no army.\""
+msgstr "고블린 왕이 무릎을 꿇었다. 포효가 멎자 북소리도 잦아들었다. 두려움에 몰려 싸우던 고블린들이 비로소 무기를 내려놓았다.\n\n레나: “겁에 질려 복종한 거였어. 이런 건 군대가 아니야.”"
+
+msgid "The king pointed toward the healing shrine. Their mage had stolen the seal to save a dying tribe. Now his voice spoke inside every goblin's head.\n\nWalter: \"Healing cannot begin by taking away the right to say no.\""
+msgstr "왕은 치유의 신전을 가리켰다. 부족을 살리려던 마법사가 봉인의 핵을 훔쳤고, 이제 그의 목소리는 모든 고블린의 머릿속에서 울리고 있었다.\n\n발터: “거절할 권리를 빼앗는 것으로는 치유를 시작할 수 없어요.”"
+
+msgid "The Goblin Mage King's command reached for the six travelers. Their resonance held: each voice answering freely, none drowning out another.\n\nKain: \"We fight together because we choose to.\"\n\nThe stolen seal slipped from the mage's hands."
+msgstr "고블린 마법사 왕의 명령이 여섯 여행자를 덮쳤다. 하지만 누구도 다른 이의 목소리를 지우지 않는 공명은 끊어지지 않았다.\n\n카인: “우리는 스스로 함께 싸우기로 한 거야.”\n\n훔친 봉인이 마법사의 손에서 떨어졌다."
+
+msgid "Walter tended the fallen goblins while Garr quieted the seal. The mage, freed from its whisper, could only watch the people he had tried to save.\n\nGarr: \"A bond shares a burden. It does not become a chain.\""
+msgstr "발터가 쓰러진 고블린들을 돌보는 동안 가르는 봉인을 잠재웠다. 속삭임에서 풀려난 마법사는 자신이 구하려 했던 이들을 말없이 바라보았다.\n\n가르: “유대는 짐을 나누는 거야. 사슬이 되는 게 아니지.”"
+
+msgid "By dawn, the valley bell had fallen silent. Five roads were safe again, but faint cracks still crossed the seal's heart.\n\nThe six travelers set out together. This valley was saved. Their journey had only begun.\n\nTo be continued."
+msgstr "새벽이 오자 계곡의 종소리가 멎었다. 다섯 길에 평화가 돌아왔지만 봉인의 핵에는 아직 희미한 금이 남아 있었다.\n\n여섯 여행자는 함께 길을 나섰다. 계곡은 구했지만, 여정은 이제 시작이었다.\n\n다음 이야기에서 계속됩니다."
+
+msgid "Echoes of the Broken Seal"
+msgstr "부서진 봉인의 메아리"
+
+msgid "First Resonance"
+msgstr "첫 번째 공명"
+
+msgid "Training Echo"
+msgstr "훈련의 잔상"
+
+msgid "Prologue"
+msgstr "프롤로그"
+
+msgid "Chapter %d"
+msgstr "제%d장"
+
+msgid "New Game"
+msgstr "새 게임"
+
+msgid "Continue"
+msgstr "계속하기"
+
+msgid "Tutorial"
+msgstr "튜토리얼"
+
+msgid "Title Screen"
+msgstr "시작 화면"
+
+msgid "Quit"
+msgstr "종료"
+
+msgid "Next"
+msgstr "다음"
+
+msgid "Return to Title"
+msgstr "시작 화면으로"
+
+msgid "Continue Journey"
+msgstr "여정 계속하기"
+
+msgid "Next Lesson"
+msgstr "다음 훈련"
+
+msgid "Retry Lesson"
+msgstr "다시 연습"
+
+msgid "Begin Adventure"
+msgstr "모험 시작"
+
+msgid "A new journey awaits."
+msgstr "새로운 여정이 기다립니다."
+
+msgid "Stages cleared: %d / 5"
+msgstr "클리어한 스테이지: %d / 5"
+
+msgid "Start a new journey? This replaces saved levels and stage progress."
+msgstr "새로운 여정을 시작할까요? 저장된 레벨과 스테이지 진행 상황이 초기화됩니다."
+
+msgid "Well done! Continue when you are ready."
+msgstr "잘했어요! 준비가 되면 다음으로 진행하세요."
+
+msgid "Movement"
+msgstr "이동"
+
+msgid "Two Attackers"
+msgstr "두 명의 공격자"
+
+msgid "Drag Kain onto the green tile. Hold and move smoothly; release to finish. Dragging through an ally swaps your positions."
+msgstr "카인을 초록색 칸으로 드래그하세요. 누른 채 부드럽게 이동하고 놓으면 턴이 끝납니다. 아군을 통과하면 자리를 바꿉니다."
+
+msgid "Drag Lena onto the green tile, to the right of the echo. Kain and Lena surround it on opposite sides and attack together."
+msgstr "레나를 잔상 오른쪽의 초록색 칸으로 드래그하세요. 카인과 레나가 양쪽에서 적을 둘러싸면 함께 공격합니다."
+
+msgid "Drag Garr onto the green tile below Kain. An unobstructed straight line links Garr to Kain. His link magic attacks around Kain; Garr does not make a basic attack."
+msgstr "가르를 카인 아래 초록색 칸으로 드래그하세요. 방해물 없는 직선으로 카인과 링크됩니다. 가르의 링크 마법은 카인 주변을 공격하며, 가르는 기본 공격을 하지 않습니다."
+
+msgid "Centered on this unit: %s. %s Acts independently when its countdown reaches zero. Units do not block the area."
+msgstr "자신을 중심으로 %s. %s 행동 카운트가 0이 되면 혼자 행동합니다. 중간에 유닛이 있어도 범위가 막히지 않습니다."
+
+msgid "Acts in %d phase(s)"
+msgstr "%d턴 뒤 행동"
+
+msgid "Basic Attack"
+msgstr "기본 공격"
+
+msgid "Start New Journey"
+msgstr "새 여정 시작"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Increase only the caster's MATK by %d%% for this pincer, including magic basic attacks and magic link damage. ATK is unchanged. Does not boost the owning Attacker or other Linkers."
+msgstr "이번 협공 동안 시전자 자신의 마법공격력만 %d%% 증가합니다. 마법 기본 공격과 마법 링크 피해에 적용됩니다. 물리공격력은 변하지 않습니다. 연결된 공격자나 다른 링커에게는 적용되지 않습니다."
+
+msgid "Increase only the caster's ATK by %d%% for this pincer, including physical basic attacks and physical link damage. MATK is unchanged. Does not boost the owning Attacker or other Linkers."
+msgstr "이번 협공 동안 시전자 자신의 물리공격력만 %d%% 증가합니다. 물리 기본 공격과 물리 링크 피해에 적용됩니다. 마법공격력은 변하지 않습니다. 연결된 공격자나 다른 링커에게는 적용되지 않습니다."
+
+msgid "Loading..."
+msgstr "불러오는 중…"
+
+msgid "Preparing adventure"
+msgstr "모험을 준비하고 있습니다"
+
+msgid "Loading campaign"
+msgstr "스테이지 정보를 불러오고 있습니다"
+
+msgid "Loading battlefield"
+msgstr "전투 자료를 불러오고 있습니다"
+
+msgid "Entering battlefield"
+msgstr "전투를 준비하고 있습니다"
+
+msgid "Could not load the adventure. Please try again."
+msgstr "자료를 불러오지 못했습니다. 다시 시도해 주세요."
+
+msgid "Music Credits\n'In This Moment' by Scott Buckley — released under CC-BY 4.0.\nwww.scottbuckley.com.au\nhttps://creativecommons.org/licenses/by/4.0/\nUsed unmodified as the ordinary battle theme."
+msgstr "음악 출처\n'In This Moment' by Scott Buckley — released under CC-BY 4.0.\nwww.scottbuckley.com.au\nhttps://creativecommons.org/licenses/by/4.0/\n원본 음원을 일반 전투 배경음악으로 사용합니다."

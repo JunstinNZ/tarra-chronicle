@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SkillDefinition" format=3 uid="uid://dsk3n0jahfs7v"]
+
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skill_key = &"spear"
+display_name = "Piercing Spear"
+trigger = 0
+activation_chance = 50.0

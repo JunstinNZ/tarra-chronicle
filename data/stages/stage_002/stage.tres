@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="StageDefinition" format=3]
+[ext_resource type="Texture2D" path="res://assets/art/backgrounds/skeleton_crypt_v1.png" id="background"]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="s"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/stages/stage_002/waves/wave_01.tres" id="w0"]
+[ext_resource type="Resource" path="res://data/stages/stage_002/waves/wave_02.tres" id="w1"]
+[ext_resource type="Resource" path="res://data/stages/stage_002/waves/wave_03.tres" id="w2"]
+[ext_resource type="Resource" path="res://data/stages/stage_002/waves/wave_04.tres" id="w3"]
+[ext_resource type="Resource" path="res://data/stages/stage_002/waves/wave_05.tres" id="w4"]
+[resource]
+script = ExtResource("s")
+stage_key = &"stage_002"
+stage_number = 2
+display_name = "Crownless Crypt"
+recommended_level = 3
+victory_title = "Stage 2 Clear"
+victory_message = "The Skeleton King has fallen!"
+waves = Array[ExtResource("w")]([ExtResource("w0"), ExtResource("w1"), ExtResource("w2"), ExtResource("w3"), ExtResource("w4")])
+
+background = ExtResource("background")
+
+story_pages = PackedStringArray("The Skeleton King lowered its broken blade. For a moment, the burning light in its eyes became a human gaze.\n\nWalter: \"They were guardians. Even death did not release them from their orders.\"", "Lena broke the iron chain around the throne. Behind it, a scorched inscription named the keeper of the eastern furnace.\n\nLucian: \"These flames are being fed from somewhere else. We stop the furnace, or the dead will rise again.\"")

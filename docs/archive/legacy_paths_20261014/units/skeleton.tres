@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="UnitDefinition" format=3 uid="uid://dqnqiic726uur"]
+
+[ext_resource type="Script" path="res://scripts/data/unit_definition.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/portraits.png" id="2"]
+[ext_resource type="Script" path="res://scripts/data/skill_definition.gd" id="3_hk6eh"]
+
+[sub_resource type="AtlasTexture" id="Portrait"]
+atlas = ExtResource("2")
+region = Rect2(418, 836, 418, 418)
+filter_clip = true
+
+[resource]
+script = ExtResource("1")
+display_name = "Undead Sentinel"
+max_hp = 40
+attack = 10
+skill_name = "Reaper's Strike"
+portrait = SubResource("Portrait")
+

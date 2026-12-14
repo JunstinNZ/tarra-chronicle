@@ -1,0 +1,58 @@
+[
+  {
+    "family": "Pretendard",
+    "file": "Pretendard-Regular.otf",
+    "url": "https://raw.githubusercontent.com/orioncactus/pretendard/main/packages/pretendard/dist/public/static/Pretendard-Regular.otf",
+    "license_url": "https://raw.githubusercontent.com/orioncactus/pretendard/main/LICENSE",
+    "bytes": 1574352,
+    "sha256": "3ffbacde6ab8411f1d2db54bb9b1f0b3ee2a738932033722cf0388c06aed1c93"
+  },
+  {
+    "family": "Cinzel",
+    "file": "Cinzel.ttf",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/cinzel/Cinzel%5Bwght%5D.ttf",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/cinzel/OFL.txt",
+    "bytes": 125468,
+    "sha256": "f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34"
+  },
+  {
+    "family": "Rajdhani",
+    "file": "Rajdhani-Medium.ttf",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/rajdhani/Rajdhani-Medium.ttf",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/rajdhani/OFL.txt",
+    "bytes": 384348,
+    "sha256": "12ff7dcfe4c206e3875ac53b1762eab57de6a2fa7f5a86c26b97b88d6591eac2"
+  },
+  {
+    "family": "SUIT",
+    "file": "SUIT-Medium.ttf",
+    "url": "https://raw.githubusercontent.com/sun-typeface/SUIT/main/fonts/static/ttf/SUIT-Medium.ttf",
+    "license_url": "https://raw.githubusercontent.com/sun-typeface/SUIT/main/LICENSE",
+    "bytes": 592832,
+    "sha256": "06be0060927642883b9027b275744fc8234826e6563015ebe3324f3802ae005f"
+  },
+  {
+    "family": "Lora",
+    "file": "Lora.ttf",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/Lora%5Bwght%5D.ttf",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/OFL.txt",
+    "bytes": 212196,
+    "sha256": "822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7"
+  },
+  {
+    "family": "NotoSerifKR",
+    "file": "NotoSerifKR.ttf",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifkr/NotoSerifKR%5Bwght%5D.ttf",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifkr/OFL.txt",
+    "bytes": 23795420,
+    "sha256": "11f8d5de6f1b79195efba3828aaa2ec95c1178f5ae976fb23c8d53250a9938f3"
+  },
+  {
+    "family": "GowunBatang",
+    "file": "GowunBatang-Regular.ttf",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/gowunbatang/GowunBatang-Regular.ttf",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/gowunbatang/OFL.txt",
+    "bytes": 8433296,
+    "sha256": "466c593e7147412e748af4856d5ad14709b5a860bdf62b9c2546f2c5874e9849"
+  }
+]

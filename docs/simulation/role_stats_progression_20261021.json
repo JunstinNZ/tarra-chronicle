@@ -1,0 +1,65 @@
+{
+	"campaigns": [
+		{
+			"completed": true,
+			"resume_stage": 5,
+			"save_version": 1.0,
+			"saved_cleared": [
+				"stage_001",
+				"stage_002",
+				"stage_003",
+				"stage_004",
+				"stage_005"
+			],
+			"seed": 1000,
+			"stages": [
+				{
+					"actions": 29,
+					"cleared": true,
+					"end_level": 3,
+					"retries": 0,
+					"stage": 1,
+					"start_level": 1,
+					"survivors": 6
+				},
+				{
+					"actions": 27,
+					"cleared": true,
+					"end_level": 6,
+					"retries": 0,
+					"stage": 2,
+					"start_level": 3,
+					"survivors": 6
+				},
+				{
+					"actions": 21,
+					"cleared": true,
+					"end_level": 7,
+					"retries": 0,
+					"stage": 3,
+					"start_level": 6,
+					"survivors": 6
+				},
+				{
+					"actions": 30,
+					"cleared": true,
+					"end_level": 9,
+					"retries": 0,
+					"stage": 4,
+					"start_level": 7,
+					"survivors": 5
+				},
+				{
+					"actions": 29,
+					"cleared": true,
+					"end_level": 11,
+					"retries": 0,
+					"stage": 5,
+					"start_level": 9,
+					"survivors": 6
+				}
+			]
+		}
+	],
+	"method": "real saved XP, level-ups, legal greedy drag/swap moves, wave attrition and Next Stage; one retry allowed; isolated validation save"
+}

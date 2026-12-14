@@ -1,0 +1,322 @@
+{
+  "units": [
+    {
+      "key": "goblin_axe",
+      "name": "Goblin Axeman",
+      "korean": "도끼를 든 고블린",
+      "stages": [
+        4,
+        5
+      ],
+      "resource": "data/units/enemies/new_roster/goblin_axe.tres"
+    },
+    {
+      "key": "goblin_bow",
+      "name": "Goblin Archer",
+      "korean": "활을 든 고블린",
+      "stages": [
+        4,
+        5
+      ],
+      "resource": "data/units/enemies/new_roster/goblin_bow.tres"
+    },
+    {
+      "key": "goblin_healer",
+      "name": "Goblin Holy Shaman",
+      "korean": "지팡이를 든 고블린",
+      "stages": [
+        5
+      ],
+      "resource": "data/units/enemies/new_roster/goblin_healer.tres"
+    },
+    {
+      "key": "goblin_sword",
+      "name": "Goblin Swordsman",
+      "korean": "검을 든 고블린",
+      "stages": [
+        4,
+        5
+      ],
+      "resource": "data/units/enemies/new_roster/goblin_sword.tres"
+    },
+    {
+      "key": "skeleton_axe",
+      "name": "Skeleton Axeman",
+      "korean": "도끼를 든 해골",
+      "stages": [
+        2,
+        3
+      ],
+      "resource": "data/units/enemies/new_roster/skeleton_axe.tres"
+    },
+    {
+      "key": "skeleton_bow",
+      "name": "Skeleton Archer",
+      "korean": "활을 든 해골",
+      "stages": [
+        2,
+        3
+      ],
+      "resource": "data/units/enemies/new_roster/skeleton_bow.tres"
+    },
+    {
+      "key": "skeleton_mage",
+      "name": "Skeleton Fire Mage",
+      "korean": "지팡이를 든 해골",
+      "stages": [
+        2,
+        3
+      ],
+      "resource": "data/units/enemies/new_roster/skeleton_mage.tres"
+    },
+    {
+      "key": "skeleton_sword",
+      "name": "Skeleton Swordsman",
+      "korean": "검을 든 해골",
+      "stages": [
+        2,
+        3
+      ],
+      "resource": "data/units/enemies/new_roster/skeleton_sword.tres"
+    },
+    {
+      "key": "slime_blue",
+      "name": "Blue Slime",
+      "korean": "파란 슬라임",
+      "stages": [
+        1,
+        2
+      ],
+      "resource": "data/units/enemies/new_roster/slime_blue.tres"
+    },
+    {
+      "key": "slime_charger",
+      "name": "Charging Blue Slime",
+      "korean": "돌진 파란 슬라임",
+      "stages": [
+        1
+      ],
+      "resource": "data/units/enemies/new_roster/slime_charger.tres"
+    },
+    {
+      "key": "slime_green",
+      "name": "Green Slime",
+      "korean": "초록 슬라임",
+      "stages": [
+        1,
+        2
+      ],
+      "resource": "data/units/enemies/new_roster/slime_green.tres"
+    },
+    {
+      "key": "slime_red",
+      "name": "Red Slime",
+      "korean": "빨간 슬라임",
+      "stages": [
+        2
+      ],
+      "resource": "data/units/enemies/new_roster/slime_red.tres"
+    },
+    {
+      "key": "slime_splitter",
+      "name": "Budding Green Slime",
+      "korean": "분열 초록 슬라임",
+      "stages": [
+        1
+      ],
+      "resource": "data/units/enemies/new_roster/slime_splitter.tres"
+    },
+    {
+      "key": "goblin_brute",
+      "name": "Goblin Brute",
+      "korean": "고블린 투사",
+      "stages": [
+        4
+      ],
+      "resource": "data/units/enemies/campaign/goblin_brute.tres"
+    },
+    {
+      "key": "goblin_caster_guard",
+      "name": "Goblin Caster Guard",
+      "korean": "고블린 마법 근위병",
+      "stages": [
+        5
+      ],
+      "resource": "data/units/enemies/campaign/goblin_caster_guard.tres"
+    },
+    {
+      "key": "goblin_formation_breaker",
+      "name": "Goblin Formation Breaker",
+      "korean": "고블린 진형 파괴자",
+      "stages": [
+        5
+      ],
+      "resource": "data/units/enemies/campaign/goblin_formation_breaker.tres"
+    },
+    {
+      "key": "goblin_hexbinder",
+      "name": "Goblin Hexbinder",
+      "korean": "고블린 정신술사",
+      "stages": [
+        5
+      ],
+      "resource": "data/units/enemies/campaign/goblin_hexbinder.tres"
+    },
+    {
+      "key": "goblin_rally_caller",
+      "name": "Goblin Rally Caller",
+      "korean": "고블린 집결병",
+      "stages": [
+        4,
+        5
+      ],
+      "resource": "data/units/enemies/campaign/goblin_rally_caller.tres"
+    },
+    {
+      "key": "goblin_self_mender",
+      "name": "Goblin Self-Mender",
+      "korean": "고블린 자가 치유사",
+      "stages": [
+        5
+      ],
+      "resource": "data/units/enemies/campaign/goblin_self_mender.tres"
+    },
+    {
+      "key": "goblin_war_drummer",
+      "name": "Goblin War Drummer",
+      "korean": "고블린 전쟁 북잡이",
+      "stages": [
+        4
+      ],
+      "resource": "data/units/enemies/campaign/goblin_war_drummer.tres"
+    },
+    {
+      "key": "skeleton_bone_caller",
+      "name": "Skeleton Bone Caller",
+      "korean": "뼈 소환사 해골",
+      "stages": [
+        3
+      ],
+      "resource": "data/units/enemies/campaign/skeleton_bone_caller.tres"
+    },
+    {
+      "key": "skeleton_flame_warden",
+      "name": "Skeleton Flame Warden",
+      "korean": "화염 감시자 해골",
+      "stages": [
+        3
+      ],
+      "resource": "data/units/enemies/campaign/skeleton_flame_warden.tres"
+    }
+  ],
+  "waves": {
+    "data/stages/stage_001/waves/wave_01.tres": [
+      "slime_blue",
+      "slime_green",
+      "slime_blue"
+    ],
+    "data/stages/stage_001/waves/wave_02.tres": [
+      "slime_charger",
+      "slime_blue",
+      "slime_green"
+    ],
+    "data/stages/stage_001/waves/wave_03.tres": [
+      "slime_splitter",
+      "slime_blue",
+      "slime_green"
+    ],
+    "data/stages/stage_001/waves/wave_04.tres": [
+      "slime_charger",
+      "slime_splitter",
+      "slime_blue",
+      "slime_green"
+    ],
+    "data/stages/stage_001/waves/wave_05.tres": [
+      "slime_king"
+    ],
+    "data/stages/stage_002/waves/wave_01.tres": [
+      "slime_blue",
+      "slime_green",
+      "slime_red",
+      "skeleton_sword"
+    ],
+    "data/stages/stage_002/waves/wave_02.tres": [
+      "skeleton_axe",
+      "skeleton_bow",
+      "skeleton_sword"
+    ],
+    "data/stages/stage_002/waves/wave_03.tres": [
+      "skeleton_mage",
+      "skeleton_bow",
+      "skeleton_sword"
+    ],
+    "data/stages/stage_002/waves/wave_04.tres": [
+      "skeleton_sword",
+      "skeleton_axe",
+      "skeleton_mage",
+      "skeleton_bow"
+    ],
+    "data/stages/stage_002/waves/wave_05.tres": [
+      "skeleton_king"
+    ],
+    "data/stages/stage_003/waves/wave_01.tres": [
+      "skeleton_mage",
+      "skeleton_sword"
+    ],
+    "data/stages/stage_003/waves/wave_02.tres": [
+      "skeleton_flame_warden",
+      "skeleton_bow",
+      "skeleton_axe"
+    ],
+    "data/stages/stage_003/waves/wave_03.tres": [
+      "skeleton_bone_caller",
+      "skeleton_flame_warden",
+      "skeleton_sword"
+    ],
+    "data/stages/stage_003/waves/wave_04.tres": [
+      "skeleton_mage_king"
+    ],
+    "data/stages/stage_004/waves/wave_01.tres": [
+      "goblin_brute",
+      "goblin_sword",
+      "goblin_bow"
+    ],
+    "data/stages/stage_004/waves/wave_02.tres": [
+      "goblin_war_drummer",
+      "goblin_brute",
+      "goblin_axe"
+    ],
+    "data/stages/stage_004/waves/wave_03.tres": [
+      "goblin_rally_caller",
+      "goblin_war_drummer",
+      "goblin_bow"
+    ],
+    "data/stages/stage_004/waves/wave_04.tres": [
+      "goblin_king"
+    ],
+    "data/stages/stage_005/waves/wave_01.tres": [
+      "goblin_healer",
+      "goblin_self_mender",
+      "goblin_caster_guard"
+    ],
+    "data/stages/stage_005/waves/wave_02.tres": [
+      "goblin_hexbinder",
+      "goblin_sword",
+      "goblin_axe"
+    ],
+    "data/stages/stage_005/waves/wave_03.tres": [
+      "goblin_formation_breaker",
+      "goblin_rally_caller",
+      "goblin_bow"
+    ],
+    "data/stages/stage_005/waves/wave_04.tres": [
+      "goblin_self_mender",
+      "goblin_hexbinder",
+      "goblin_formation_breaker"
+    ],
+    "data/stages/stage_005/waves/wave_05.tres": [
+      "goblin_mage_king"
+    ]
+  },
+  "design_reference": "FIVE_STAGE_COMBAT.md"
+}

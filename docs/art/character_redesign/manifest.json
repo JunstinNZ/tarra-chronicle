@@ -1,0 +1,432 @@
+{
+  "date": "2026-10-16",
+  "generator": "Built-in image_gen",
+  "reference_pages": [
+    "https://kr.pinterest.com/ronbbang/%ED%85%8C%EB%9D%BC%EB%B0%B0%ED%8B%80/",
+    "https://kr.pinterest.com/search/pins/?q=terra%20battle&rs=typed"
+  ],
+  "observed_pins": [
+    "https://kr.pinterest.com/pin/427419820883997849/",
+    "https://kr.pinterest.com/pin/815081232546690095/",
+    "https://kr.pinterest.com/pin/591449363558145862/"
+  ],
+  "reference_usage": "Original designs informed by observed clean ink contours, selective color shading, asymmetrical silhouettes and expressive poses. Pinterest thumbnails supplied to generation as style references only; downloaded originals are not runtime assets. Existing role/content keys and gameplay are unchanged.",
+  "assets": [
+    {
+      "key": "kain",
+      "definition": "data/units/allies/kain.tres",
+      "path": "assets/art/characters_v2/kain.png",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-6972a4c9-d3d2-424a-8b1e-6a2fe89a3eb5.png",
+      "portrait_region": [
+        370,
+        85,
+        390,
+        390
+      ],
+      "prompt": "Use case: stylized-concept. Production asset for Tarra Chronicle Godot tactical RPG: one original FULL-BODY character, portrait 1024x1536, isolated on a truly transparent alpha background. Input images 1 and 2 are STYLE REFERENCES ONLY from the user's Terra Battle Pinterest references: study the fine clean dark ink contours, long stylized anatomy, selective crisp cel/painted shading, clear color blocks, expressive angled pose, asymmetrical oversized equipment, intricate straps and sweeping cloth. Invent a new character; do not reproduce either referenced character, costume or pose. Match this elegant Japanese 2D tactical RPG illustration language. Bold readable silhouette at small icon sizes, face clearly visible and unobscured. Deliberate 2-3 main colors with metal/ivory accents. Clear sharp drawing, luminous clean colors, no muddy sepia or overall paper texture, no photorealism, no 3D render, no generic western armored standing knight. Composition: head near upper center, whole body, entire weapon and feet inside canvas with 8% margin, dynamic asymmetrical pose, no crop. No scenery, no vignette, no gradient backdrop, no ground plane or cast shadow. No text, no labels, no logos or UI.\nSUBJECT: KAIN, adult male SWORD hero, radically redesigned: midnight-blue cropped hair swept across one eye (both eyes readable), striking golden eyes, a short ivory and indigo sleeveless battle coat, one enormous angular enamel-white shoulder guard, bare other upper arm with black wraps, scarlet narrow sash streaming into two long forked ribbons, fitted dark leggings and tall asymmetric greaves. One very large single-edged ivory sword with an open circular brass guard, held diagonally behind his shoulders in a low forward fencing stance. Slim powerful long-limbed anatomy, mischievous confident face. Strong white/indigo/scarlet silhouette. No silver-haired cape knight."
+    },
+    {
+      "key": "lena",
+      "definition": "data/units/allies/lena.tres",
+      "path": "assets/art/characters_v2/lena.png",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-929a1e0c-6ed0-4db1-9e9e-635eb8362632.png",
+      "portrait_region": [
+        430,
+        180,
+        360,
+        360
+      ],
+      "prompt": "Use case: stylized-concept. Production asset for Tarra Chronicle Godot tactical RPG: one original FULL-BODY character, portrait 1024x1536, isolated on a truly transparent alpha background. Input images 1 and 2 are STYLE REFERENCES ONLY from the user's Terra Battle Pinterest references: study the fine clean dark ink contours, long stylized anatomy, selective crisp cel/painted shading, clear color blocks, expressive angled pose, asymmetrical oversized equipment, intricate straps and sweeping cloth. Invent a new character; do not reproduce either referenced character, costume or pose. Match this elegant Japanese 2D tactical RPG illustration language. Bold readable silhouette at small icon sizes, face clearly visible and unobscured. Deliberate 2-3 main colors with metal/ivory accents. Clear sharp drawing, luminous clean colors, no muddy sepia or overall paper texture, no photorealism, no 3D render, no generic western armored standing knight. Composition: head near upper center, whole body, entire weapon and feet inside canvas with 8% margin, dynamic asymmetrical pose, no crop. No scenery, no vignette, no gradient backdrop, no ground plane or cast shadow. No text, no labels, no logos or UI.\nSUBJECT: LENA, adult female AXE vanguard, new design: broad athletic build and deep bronze skin, very short snowy-white hair with a single vivid orange braid, sea-green eyes, cropped cobalt military jacket hanging from one shoulder, orange chest wrap, black fitted trousers and ivory knee armor. One enormous asymmetrical sun-disc AXE with cobalt enamel and broad orange blade, swung behind her in an exuberant twisting leap, one knee raised, forceful grin. Tall adult proportions. Bold cobalt/orange/ivory blocks. No red-haired medieval plate knight, no sword.\nRendering priority: uncluttered crisp flat color grouping with selective soft shadows; preserve vivid colors and clean faces."
+    },
+    {
+      "key": "erin",
+      "definition": "data/units/allies/erin.tres",
+      "path": "assets/art/characters_v2/erin.png",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-ca240866-16ce-4259-a0ea-8154208e3a5a.png",
+      "portrait_region": [
+        280,
+        115,
+        400,
+        400
+      ],
+      "prompt": "Use case: stylized-concept. Production asset for Tarra Chronicle Godot tactical RPG: one original FULL-BODY character, portrait 1024x1536, isolated on a truly transparent alpha background. Input images 1 and 2 are STYLE REFERENCES ONLY from the user's Terra Battle Pinterest references: study the fine clean dark ink contours, long stylized anatomy, selective crisp cel/painted shading, clear color blocks, expressive angled pose, asymmetrical oversized equipment, intricate straps and sweeping cloth. Invent a new character; do not reproduce either referenced character, costume or pose. Match this elegant Japanese 2D tactical RPG illustration language. Bold readable silhouette at small icon sizes, face clearly visible and unobscured. Deliberate 2-3 main colors with metal/ivory accents. Clear sharp drawing, luminous clean colors, no muddy sepia or overall paper texture, no photorealism, no 3D render, no generic western armored standing knight. Composition: head near upper center, whole body, entire weapon and feet inside canvas with 8% margin, dynamic asymmetrical pose, no crop. No scenery, no vignette, no gradient backdrop, no ground plane or cast shadow. No text, no labels, no logos or UI.\nSUBJECT: ERIN, adult female BOW ranger, new design: wiry long-limbed olive-skinned woman, chin-length dark teal hair and amber eyes, ivory high collar, black short asymmetrical hunting coat with large lime-green split coattails, fitted leggings, one elaborate segmented brass-and-green mechanical recurved BOW. A full-body twisting crouch while drawing a clearly visible arrow; ribbons and quiver sweep backward. Her face turned toward viewer, alert sly smile. Stylish ivory/black/lime silhouette, no heavy armor or typical brown elf dress.\nRendering priority: uncluttered crisp flat color grouping with selective soft shadows; preserve vivid colors and clean faces."
+    },
+    {
+      "key": "lucian",
+      "definition": "data/units/allies/lucian.tres",
+      "path": "assets/art/characters_v2/lucian.png",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-3847c2f6-8e11-4949-9d09-b3069890b53f.png",
+      "portrait_region": [
+        360,
+        120,
+        380,
+        380
+      ],
+      "prompt": "Use case: stylized-concept. Production asset for Tarra Chronicle Godot tactical RPG: one original FULL-BODY character, portrait 1024x1536, isolated on a truly transparent alpha background. Input images 1 and 2 are STYLE REFERENCES ONLY from the user's Terra Battle Pinterest references: study the fine clean dark ink contours, long stylized anatomy, selective crisp cel/painted shading, clear color blocks, expressive angled pose, asymmetrical oversized equipment, intricate straps and sweeping cloth. Invent a new character; do not reproduce either referenced character, costume or pose. Match this elegant Japanese 2D tactical RPG illustration language. Bold readable silhouette at small icon sizes, face clearly visible and unobscured. Deliberate 2-3 main colors with metal/ivory accents. Clear sharp drawing, luminous clean colors, no muddy sepia or overall paper texture, no photorealism, no 3D render, no generic western armored standing knight. Composition: head near upper center, whole body, entire weapon and feet inside canvas with 8% margin, dynamic asymmetrical pose, no crop. No scenery, no vignette, no gradient backdrop, no ground plane or cast shadow. No text, no labels, no logos or UI.\nSUBJECT: LUCIAN, adult male FIRE arcanist, new design: tall slender dark-skinned man with swept-up ivory hair and narrow red spectacles, wise amused face, angular eyebrows. Black and vermilion split ritual coat with large brass clasps and a bare wrapped forearm, fitted charcoal trousers, pointed boots. One huge open brass gimbal floats around an intense graphic orange flame above his raised hand; other hand makes a controlled spell gesture. Leaning backward in an elegant sweeping S pose, red coat tails spiral. Strong black/vermilion/gold, crisp clean illustrated flame, no full-screen magic haze, no sword.\nRendering priority: uncluttered crisp flat color grouping with selective soft shadows; preserve vivid colors and clean faces."
+    },
+    {
+      "key": "guard",
+      "definition": "data/units/allies/guard.tres",
+      "path": "assets/art/characters_v2/guard.png",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-7d8625bf-277d-40fb-ac26-aec1da13fe71.png",
+      "portrait_region": [
+        330,
+        70,
+        400,
+        400
+      ],
+      "prompt": "Use case: stylized-concept. Production asset for Tarra Chronicle Godot tactical RPG: one original FULL-BODY character, portrait 1024x1536, isolated on a truly transparent alpha background. Input images 1 and 2 are STYLE REFERENCES ONLY from the user's Terra Battle Pinterest references: study the fine clean dark ink contours, long stylized anatomy, selective crisp cel/painted shading, clear color blocks, expressive angled pose, asymmetrical oversized equipment, intricate straps and sweeping cloth. Invent a new character; do not reproduce either referenced character, costume or pose. Match this elegant Japanese 2D tactical RPG illustration language. Bold readable silhouette at small icon sizes, face clearly visible and unobscured. Deliberate 2-3 main colors with metal/ivory accents. Clear sharp drawing, luminous clean colors, no muddy sepia or overall paper texture, no photorealism, no 3D render, no generic western armored standing knight. Composition: head near upper center, whole body, entire weapon and feet inside canvas with 8% margin, dynamic asymmetrical pose, no crop. No scenery, no vignette, no gradient backdrop, no ground plane or cast shadow. No text, no labels, no logos or UI.\nSUBJECT: GARR, adult male WATER mage, radically new character: tall broad-shouldered amphibian humanoid with blue-gray skin, powerful humanlike face, pale lower jaw, expressive gold eyes and swept fin-like navy crest instead of hair. Layered high-collar ivory and teal navigator coat, belts holding engraved silver vessels, broad trousers gathered into black boots. One large semicircular silver tide-wheel floating behind one shoulder, a clear blue ribbon of water curls between his spread palms. Heavy calm martial-arts stance with torso twisting. Friendly stern expression, full face visible. Teal/ivory/ink-blue contrast. No trident or spear and no human knight.\nRendering priority: uncluttered crisp flat color grouping with selective soft shadows; preserve vivid colors and clean faces."
+    },
+    {
+      "key": "sera",
+      "definition": "data/units/allies/sera.tres",
+      "path": "assets/art/characters_v2/sera.png",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-b8d09cb4-ce31-46f1-9b18-302c97b6eaf8.png",
+      "portrait_region": [
+        420,
+        70,
+        400,
+        400
+      ],
+      "prompt": "Use case: stylized-concept. Production asset for Tarra Chronicle Godot tactical RPG: one original FULL-BODY character, portrait 1024x1536, isolated on a truly transparent alpha background. Input images 1 and 2 are STYLE REFERENCES ONLY from the user's Terra Battle Pinterest references: study the fine clean dark ink contours, long stylized anatomy, selective crisp cel/painted shading, clear color blocks, expressive angled pose, asymmetrical oversized equipment, intricate straps and sweeping cloth. Invent a new character; do not reproduce either referenced character, costume or pose. Match this elegant Japanese 2D tactical RPG illustration language. Bold readable silhouette at small icon sizes, face clearly visible and unobscured. Deliberate 2-3 main colors with metal/ivory accents. Clear sharp drawing, luminous clean colors, no muddy sepia or overall paper texture, no photorealism, no 3D render, no generic western armored standing knight. Composition: head near upper center, whole body, entire weapon and feet inside canvas with 8% margin, dynamic asymmetrical pose, no crop. No scenery, no vignette, no gradient backdrop, no ground plane or cast shadow. No text, no labels, no logos or UI.\nSUBJECT: SERA, adult female HOLY healer, new design: graceful dark-violet-haired woman with a high braided bun and loose long side locks, warm amber eyes, calm mature face. Ivory asymmetric short healer coat over flowing midnight-purple pleated dress with slits over fitted leggings, large pale-gold cuff rings and pointed white boots. Holding one ornate white forked healing STAFF diagonally, three thin disconnected gold prayer rings orbit one open palm. One foot lifted, flowing curved floating pose, long dark ribbons and clean ivory cloth form an airy crescent silhouette. Ivory/violet/gold clean color blocks, not a generic white-haired robed saint.\nRendering priority: uncluttered crisp flat color grouping with selective soft shadows; preserve vivid colors and clean faces."
+    },
+    {
+      "key": "goblin",
+      "definition": "data/units/enemies/goblin.tres",
+      "path": "assets/art/characters_v2/goblin.png",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-e44e1c3a-b9b2-4b96-9801-25e213c63872.png",
+      "portrait_region": [
+        150,
+        140,
+        400,
+        400
+      ],
+      "prompt": "Use case: stylized-concept. Production asset for Tarra Chronicle Godot tactical RPG: one original FULL-BODY character, portrait 1024x1536, isolated on a truly transparent alpha background. Input images 1 and 2 are STYLE REFERENCES ONLY from the user's Terra Battle Pinterest references: study the fine clean dark ink contours, long stylized anatomy, selective crisp cel/painted shading, clear color blocks, expressive angled pose, asymmetrical oversized equipment, intricate straps and sweeping cloth. Invent a new character; do not reproduce either referenced character, costume or pose. Match this elegant Japanese 2D tactical RPG illustration language. Bold readable silhouette at small icon sizes, face clearly visible and unobscured. Deliberate 2-3 main colors with metal/ivory accents. Clear sharp drawing, luminous clean colors, no muddy sepia or overall paper texture, no photorealism, no 3D render, no generic western armored standing knight. Composition: head near upper center, whole body, entire weapon and feet inside canvas with 8% margin, dynamic asymmetrical pose, no crop. No scenery, no vignette, no gradient backdrop, no ground plane or cast shadow. No text, no labels, no logos or UI.\nSUBJECT: ASHEN SOLDIER, original ordinary SWORD enemy. A small lean humanoid ash scavenger with a birdlike ivory half-mask exposing a sharp expressive eye, charcoal spiky hair, rust-red scarf with very long split tails, black patchwork uniform with copper buckles, thin long limbs. A single enormous notched cleaver SWORD and a tiny round wrist buckler; crouching sideways about to spring, blade angled low. Orange/charcoal/bone silhouette. Stylized threatening clever enemy, not generic green goblin, not full medieval armor. One character.\nRendering priority: use the reference's clean inked concept-sheet treatment, readable graphic color grouping and stylized anatomy, full-body isolated alpha."
+    },
+    {
+      "key": "skeleton",
+      "definition": "data/units/enemies/skeleton.tres",
+      "path": "assets/art/characters_v2/skeleton.png",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-0ac7a474-ee9d-4d37-9b77-ab5419ba0c70.png",
+      "portrait_region": [
+        400,
+        80,
+        400,
+        400
+      ],
+      "prompt": "Use case: stylized-concept. Production asset for Tarra Chronicle Godot tactical RPG: one original FULL-BODY character, portrait 1024x1536, isolated on a truly transparent alpha background. Input images 1 and 2 are STYLE REFERENCES ONLY from the user's Terra Battle Pinterest references: study the fine clean dark ink contours, long stylized anatomy, selective crisp cel/painted shading, clear color blocks, expressive angled pose, asymmetrical oversized equipment, intricate straps and sweeping cloth. Invent a new character; do not reproduce either referenced character, costume or pose. Match this elegant Japanese 2D tactical RPG illustration language. Bold readable silhouette at small icon sizes, face clearly visible and unobscured. Deliberate 2-3 main colors with metal/ivory accents. Clear sharp drawing, luminous clean colors, no muddy sepia or overall paper texture, no photorealism, no 3D render, no generic western armored standing knight. Composition: head near upper center, whole body, entire weapon and feet inside canvas with 8% margin, dynamic asymmetrical pose, no crop. No scenery, no vignette, no gradient backdrop, no ground plane or cast shadow. No text, no labels, no logos or UI.\nSUBJECT: UNDEAD SENTINEL, original ordinary AXE enemy: tall skeletal marionette with a very clear cracked ivory skull and one small turquoise flame eye, an asymmetrical tattered ink-black ceremonial coat, long mauve ribbon ties, exposed jointed bone legs in old bronze greaves. A huge single-bladed jade-and-bronze executioner's AXE slung across its back, one skeletal hand extended in a sharp dancing pose. Ivory/black/turquoise blocks and airy gaps, elegant ominous long silhouette, not a realistic decaying zombie. One creature.\nRendering priority: use the reference's clean inked concept-sheet treatment, readable graphic color grouping and stylized anatomy, full-body isolated alpha."
+    },
+    {
+      "key": "ruins_archer",
+      "definition": "data/units/enemies/ruins_archer.tres",
+      "path": "assets/art/characters_v2/ruins_archer.png",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-f2374469-64ce-4b6e-8a2e-19a1e2ba21e8.png",
+      "portrait_region": [
+        200,
+        200,
+        420,
+        420
+      ],
+      "prompt": "Use case: stylized-concept. Production asset for Tarra Chronicle Godot tactical RPG: one original FULL-BODY character, portrait 1024x1536, isolated on a truly transparent alpha background. Input images 1 and 2 are STYLE REFERENCES ONLY from the user's Terra Battle Pinterest references: study the fine clean dark ink contours, long stylized anatomy, selective crisp cel/painted shading, clear color blocks, expressive angled pose, asymmetrical oversized equipment, intricate straps and sweeping cloth. Invent a new character; do not reproduce either referenced character, costume or pose. Match this elegant Japanese 2D tactical RPG illustration language. Bold readable silhouette at small icon sizes, face clearly visible and unobscured. Deliberate 2-3 main colors with metal/ivory accents. Clear sharp drawing, luminous clean colors, no muddy sepia or overall paper texture, no photorealism, no 3D render, no generic western armored standing knight. Composition: head near upper center, whole body, entire weapon and feet inside canvas with 8% margin, dynamic asymmetrical pose, no crop. No scenery, no vignette, no gradient backdrop, no ground plane or cast shadow. No text, no labels, no logos or UI.\nSUBJECT: RUINS ARCHER, original ordinary BOW enemy: slim masked desert-hawk humanoid, golden slitted eyes under a smooth ivory beaklike visor, petrol-blue high collar and layered short mantle, wide ochre scarf flowing into graphic angular strips, fitted dark leggings and light boots. Oversized narrow BOW with a brass crescent joint and taut clearly visible bowstring, drawing one arrow in a long sideways kneeling pose. Face turned toward viewer, clean readable ochre/teal/ivory silhouette, no gun and no crossbow.\nRendering priority: use the reference's clean inked concept-sheet treatment, readable graphic color grouping and stylized anatomy, full-body isolated alpha."
+    },
+    {
+      "key": "thorn_stalker",
+      "definition": "data/units/enemies/thorn_stalker.tres",
+      "path": "assets/art/characters_v2/thorn_stalker.png",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-bab6bf53-9199-45aa-b3dc-424d225160f5.png",
+      "portrait_region": [
+        175,
+        105,
+        430,
+        430
+      ],
+      "prompt": "Use case: stylized-concept. Production asset for Tarra Chronicle Godot tactical RPG: one original FULL-BODY character, portrait 1024x1536, isolated on a truly transparent alpha background. Input images 1 and 2 are STYLE REFERENCES ONLY from the user's Terra Battle Pinterest references: study the fine clean dark ink contours, long stylized anatomy, selective crisp cel/painted shading, clear color blocks, expressive angled pose, asymmetrical oversized equipment, intricate straps and sweeping cloth. Invent a new character; do not reproduce either referenced character, costume or pose. Match this elegant Japanese 2D tactical RPG illustration language. Bold readable silhouette at small icon sizes, face clearly visible and unobscured. Deliberate 2-3 main colors with metal/ivory accents. Clear sharp drawing, luminous clean colors, no muddy sepia or overall paper texture, no photorealism, no 3D render, no generic western armored standing knight. Composition: head near upper center, whole body, entire weapon and feet inside canvas with 8% margin, dynamic asymmetrical pose, no crop. No scenery, no vignette, no gradient backdrop, no ground plane or cast shadow. No text, no labels, no logos or UI.\nSUBJECT: THORN STALKER, original ordinary BOW enemy: tall mantis-and-plant humanoid with a pale angular leafy face, expressive narrow magenta eyes, short ivory leaf crest, asymmetric dark-green segmented jacket-like carapace, long thin bent legs with leaf blade boots, trailing magenta seed tassels. Holding a great living thorn-branch recurved BOW, drawing a single pink thorn arrow; predatory off-balance sideways twisting stance. Graphic emerald/ivory/magenta color grouping. Entire anatomy and bow visible, not a generic green humanoid knight.\nRendering priority: use the reference's clean inked concept-sheet treatment, readable graphic color grouping and stylized anatomy, full-body isolated alpha."
+    },
+    {
+      "key": "tide_acolyte",
+      "definition": "data/units/enemies/tide_acolyte.tres",
+      "path": "assets/art/characters_v2/tide_acolyte.png",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-62e8805f-cc97-4827-ab6d-16cebab65d9f.png",
+      "portrait_region": [
+        345,
+        160,
+        430,
+        430
+      ],
+      "prompt": "Use case: stylized-concept. Production asset for Tarra Chronicle Godot tactical RPG: one original FULL-BODY character, portrait 1024x1536, isolated on a truly transparent alpha background. Input images 1 and 2 are STYLE REFERENCES ONLY from the user's Terra Battle Pinterest references: study the fine clean dark ink contours, long stylized anatomy, selective crisp cel/painted shading, clear color blocks, expressive angled pose, asymmetrical oversized equipment, intricate straps and sweeping cloth. Invent a new character; do not reproduce either referenced character, costume or pose. Match this elegant Japanese 2D tactical RPG illustration language. Bold readable silhouette at small icon sizes, face clearly visible and unobscured. Deliberate 2-3 main colors with metal/ivory accents. Clear sharp drawing, luminous clean colors, no muddy sepia or overall paper texture, no photorealism, no 3D render, no generic western armored standing knight. Composition: head near upper center, whole body, entire weapon and feet inside canvas with 8% margin, dynamic asymmetrical pose, no crop. No scenery, no vignette, no gradient backdrop, no ground plane or cast shadow. No text, no labels, no logos or UI.\nSUBJECT: TIDE ACOLYTE, original ordinary HOLY healer enemy: small rounded deep-sea monk creature with a friendly-unnerving porcelain-white face, two clearly visible dark eyes, pale turquoise webbed fingers, short navy legs. A dramatic huge fan-shaped shell collar, black and coral-pink patchwork healer coat, dangling ivory medicine vials, one small ornate pearl-tipped STAFF. Hunched floating posture, two long cloth streamers and a softly glowing pale-gold prayer circle held in one hand. Pearl/ink-blue/coral, clear little character face, no spear/trident, one creature.\nRendering priority: use the reference's clean inked concept-sheet treatment, readable graphic color grouping and stylized anatomy, full-body isolated alpha."
+    },
+    {
+      "key": "storm_weaver",
+      "definition": "data/units/enemies/storm_weaver.tres",
+      "path": "assets/art/characters_v2/storm_weaver.png",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-1809ec8c-7ca0-4a16-91e6-4aa59ef07c89.png",
+      "portrait_region": [
+        360,
+        100,
+        430,
+        430
+      ],
+      "prompt": "Use case: stylized-concept. Production asset for Tarra Chronicle Godot tactical RPG: one original FULL-BODY character, portrait 1024x1536, isolated on a truly transparent alpha background. Input images 1 and 2 are STYLE REFERENCES ONLY from the user's Terra Battle Pinterest references: study the fine clean dark ink contours, long stylized anatomy, selective crisp cel/painted shading, clear color blocks, expressive angled pose, asymmetrical oversized equipment, intricate straps and sweeping cloth. Invent a new character; do not reproduce either referenced character, costume or pose. Match this elegant Japanese 2D tactical RPG illustration language. Bold readable silhouette at small icon sizes, face clearly visible and unobscured. Deliberate 2-3 main colors with metal/ivory accents. Clear sharp drawing, luminous clean colors, no muddy sepia or overall paper texture, no photorealism, no 3D render, no generic western armored standing knight. Composition: head near upper center, whole body, entire weapon and feet inside canvas with 8% margin, dynamic asymmetrical pose, no crop. No scenery, no vignette, no gradient backdrop, no ground plane or cast shadow. No text, no labels, no logos or UI.\nSUBJECT: STORM WEAVER, original ordinary LIGHTNING enemy: tall spindly mothlike masked humanoid, smooth pale faceplate with a single clear violet eye, swept silver antenna crest, long black-blue magician jacket, asymmetric bright yellow cloth panels, boots ending in pointed insectlike heels. Both arms conducting short graphic yellow lightning threads between three small floating brass spools, elbow lifted in a dramatic angular dance; a wide segmented mantle resembling folded moth wings. Deep blue/yellow/ivory. No sword, no gun, no scenery, one creature.\nRendering priority: use the reference's clean inked concept-sheet treatment, readable graphic color grouping and stylized anatomy, full-body isolated alpha."
+    },
+    {
+      "key": "iron_breaker",
+      "definition": "data/units/enemies/iron_breaker.tres",
+      "path": "assets/art/characters_v2/iron_breaker.png",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-e230c57f-fc1d-4469-b431-cca350d0b030.png",
+      "portrait_region": [
+        360,
+        365,
+        430,
+        430
+      ],
+      "prompt": "Use case: stylized-concept. Production asset for Tarra Chronicle Godot tactical RPG: one original FULL-BODY character, portrait 1024x1536, isolated on a truly transparent alpha background. Input images 1 and 2 are STYLE REFERENCES ONLY from the user's Terra Battle Pinterest references: study the fine clean dark ink contours, long stylized anatomy, selective crisp cel/painted shading, clear color blocks, expressive angled pose, asymmetrical oversized equipment, intricate straps and sweeping cloth. Invent a new character; do not reproduce either referenced character, costume or pose. Match this elegant Japanese 2D tactical RPG illustration language. Bold readable silhouette at small icon sizes, face clearly visible and unobscured. Deliberate 2-3 main colors with metal/ivory accents. Clear sharp drawing, luminous clean colors, no muddy sepia or overall paper texture, no photorealism, no 3D render, no generic western armored standing knight. Composition: head near upper center, whole body, entire weapon and feet inside canvas with 8% margin, dynamic asymmetrical pose, no crop. No scenery, no vignette, no gradient backdrop, no ground plane or cast shadow. No text, no labels, no logos or UI.\nSUBJECT: IRON BREAKER, original ordinary AXE enemy: short immensely broad armored mechanical ogre, simple expressive ivory faceplate with two narrow red eye slits, massive round navy shoulder on one side and exposed copper mechanism on the other, bright yellow work-cloth sash, tiny sturdy legs and heavy asymmetrical boots. Carrying one huge single-bladed AXE made of dark steel with a clean yellow cutting edge, twisting torso ready to swing it. Charming but formidable squat silhouette, graphic navy/yellow/copper shapes, avoid realistic gritty robot rendering, one creature.\nRendering priority: use the reference's clean inked concept-sheet treatment, readable graphic color grouping and stylized anatomy, full-body isolated alpha."
+    },
+    {
+      "key": "argon",
+      "definition": "data/units/enemies/argon.tres",
+      "path": "assets/art/characters_v2/argon.png",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-4989e97d-8a9c-40d9-a05c-70275940048e.png",
+      "portrait_region": [
+        455,
+        90,
+        520,
+        520
+      ],
+      "prompt": "Use case: stylized-concept. Production asset for Tarra Chronicle Godot tactical RPG: one original FULL-BODY character, portrait 1024x1536, isolated on a truly transparent alpha background. Input images 1 and 2 are STYLE REFERENCES ONLY from the user's Terra Battle Pinterest references: study the fine clean dark ink contours, long stylized anatomy, selective crisp cel/painted shading, clear color blocks, expressive angled pose, asymmetrical oversized equipment, intricate straps and sweeping cloth. Invent a new character; do not reproduce either referenced character, costume or pose. Match this elegant Japanese 2D tactical RPG illustration language. Bold readable silhouette at small icon sizes, face clearly visible and unobscured. Deliberate 2-3 main colors with metal/ivory accents. Clear sharp drawing, luminous clean colors, no muddy sepia or overall paper texture, no photorealism, no 3D render, no generic western armored standing knight. Composition: head near upper center, whole body, entire weapon and feet inside canvas with 8% margin, dynamic asymmetrical pose, no crop. No scenery, no vignette, no gradient backdrop, no ground plane or cast shadow. No text, no labels, no logos or UI.\nSUBJECT: ARGON THE EMBER DRAGON, original stage-one FIRE boss. A tall serpentine dragon with a clean ivory skull-like face, piercing turquoise eye, backward black antler horns, brilliant vermilion segmented neck and massive black-obsidian forearms with brass-like joints. Two dramatically asymmetrical blade-shaped wings with scarlet membranes spread behind the upper body; long coiling tail forms a strong S, narrow hind legs with big claws, graphic orange flame mane. Rearing in a three-quarter twisting attack pose, whole creature and wing tips in frame. Strong black/vermilion/ivory silhouette, intelligent expressive dragon head clearly visible near upper center. Intricate elegant Japanese inked creature design, not a realistic dinosaur, not a winged human.\nPriority: an original theatrical BOSS silhouette, clean color grouping and readable face. Entire body visible. Transparent negative space, no backdrop."
+    },
+    {
+      "key": "thorn_matron",
+      "definition": "data/units/enemies/thorn_matron.tres",
+      "path": "assets/art/characters_v2/thorn_matron.png",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-12868530-c5a8-42e4-8301-34eb3feabb2a.png",
+      "portrait_region": [
+        390,
+        50,
+        420,
+        420
+      ],
+      "prompt": "Use case: stylized-concept. Production asset for Tarra Chronicle Godot tactical RPG: one original FULL-BODY character, portrait 1024x1536, isolated on a truly transparent alpha background. Input images 1 and 2 are STYLE REFERENCES ONLY from the user's Terra Battle Pinterest references: study the fine clean dark ink contours, long stylized anatomy, selective crisp cel/painted shading, clear color blocks, expressive angled pose, asymmetrical oversized equipment, intricate straps and sweeping cloth. Invent a new character; do not reproduce either referenced character, costume or pose. Match this elegant Japanese 2D tactical RPG illustration language. Bold readable silhouette at small icon sizes, face clearly visible and unobscured. Deliberate 2-3 main colors with metal/ivory accents. Clear sharp drawing, luminous clean colors, no muddy sepia or overall paper texture, no photorealism, no 3D render, no generic western armored standing knight. Composition: head near upper center, whole body, entire weapon and feet inside canvas with 8% margin, dynamic asymmetrical pose, no crop. No scenery, no vignette, no gradient backdrop, no ground plane or cast shadow. No text, no labels, no logos or UI.\nSUBJECT: VEYRA THE THORN MATRON, original stage-two WATER/POISON boss. An elegant adult plant-insect queen with a pale green expressive humanoid face, magenta slit eyes, a high asymmetric white leaf crown and short black-violet hair. A narrow long-limbed upper body with two arms in dark emerald armor, huge fan-shaped purple flower-petal mantle opening behind her, water-drop gemstones and long thorn tendrils. Lower body is a sweeping segmented orchid-mantis abdomen with four long pointed root legs; one forearm unfurls into a living thorn whip. Haughty poised floating S silhouette, head at upper center, whole queen and roots in frame. Emerald/ivory/violet with sharp pink accents, graphic elegant menace, not generic woman in dress.\nPriority: an original theatrical BOSS silhouette, clean color grouping and readable face. Entire body visible. Transparent negative space, no backdrop."
+    },
+    {
+      "key": "tidemaw",
+      "definition": "data/units/enemies/tidemaw.tres",
+      "path": "assets/art/characters_v2/tidemaw.png",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-87d7be63-284b-43c5-a723-214401389213.png",
+      "portrait_region": [
+        420,
+        20,
+        540,
+        540
+      ],
+      "prompt": "Use case: stylized-concept. Production asset for Tarra Chronicle Godot tactical RPG: one original FULL-BODY character, portrait 1024x1536, isolated on a truly transparent alpha background. Input images 1 and 2 are STYLE REFERENCES ONLY from the user's Terra Battle Pinterest references: study the fine clean dark ink contours, long stylized anatomy, selective crisp cel/painted shading, clear color blocks, expressive angled pose, asymmetrical oversized equipment, intricate straps and sweeping cloth. Invent a new character; do not reproduce either referenced character, costume or pose. Match this elegant Japanese 2D tactical RPG illustration language. Bold readable silhouette at small icon sizes, face clearly visible and unobscured. Deliberate 2-3 main colors with metal/ivory accents. Clear sharp drawing, luminous clean colors, no muddy sepia or overall paper texture, no photorealism, no 3D render, no generic western armored standing knight. Composition: head near upper center, whole body, entire weapon and feet inside canvas with 8% margin, dynamic asymmetrical pose, no crop. No scenery, no vignette, no gradient backdrop, no ground plane or cast shadow. No text, no labels, no logos or UI.\nSUBJECT: NERIS THE TIDEMAW, original stage-three WATER boss. A majestic amphibious deep-sea chimera with a prominent ivory masklike head and enormous elegant hinged jaw, one clearly visible gold eye, dark navy throat, turquoise webbed crown fins. Sleek serpentine cobalt body wrapped in asymmetric silver shell plates and coral-red prayer cords, two long expressive clawed forelimbs, huge translucent fin mantle swept diagonally and a tightly curled eel tail. Whole creature rising in a forceful corkscrew pose, dramatic curved silhouette, head near upper center, all fins inside margins. Ivory/cobalt/turquoise/coral. Delicate crisp ink detailing with simple shaded color masses, no photoreal scales or murky underwater background.\nPriority: an original theatrical BOSS silhouette, clean color grouping and readable face. Entire body visible. Transparent negative space, no backdrop."
+    },
+    {
+      "key": "sky_titan",
+      "definition": "data/units/enemies/sky_titan.tres",
+      "path": "assets/art/characters_v2/sky_titan.png",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-60e418e2-8ba3-4dda-9a0c-7fb998ddb038.png",
+      "portrait_region": [
+        320,
+        60,
+        480,
+        480
+      ],
+      "prompt": "Use case: stylized-concept. Production asset for Tarra Chronicle Godot tactical RPG: one original FULL-BODY character, portrait 1024x1536, isolated on a truly transparent alpha background. Input images 1 and 2 are STYLE REFERENCES ONLY from the user's Terra Battle Pinterest references: study the fine clean dark ink contours, long stylized anatomy, selective crisp cel/painted shading, clear color blocks, expressive angled pose, asymmetrical oversized equipment, intricate straps and sweeping cloth. Invent a new character; do not reproduce either referenced character, costume or pose. Match this elegant Japanese 2D tactical RPG illustration language. Bold readable silhouette at small icon sizes, face clearly visible and unobscured. Deliberate 2-3 main colors with metal/ivory accents. Clear sharp drawing, luminous clean colors, no muddy sepia or overall paper texture, no photorealism, no 3D render, no generic western armored standing knight. Composition: head near upper center, whole body, entire weapon and feet inside canvas with 8% margin, dynamic asymmetrical pose, no crop. No scenery, no vignette, no gradient backdrop, no ground plane or cast shadow. No text, no labels, no logos or UI.\nSUBJECT: ORUN THE STORM TITAN, original stage-four LIGHTNING boss. A monumental avian automaton giant: severe ivory owl-like face with two narrow luminous violet eyes, asymmetrical swept gold crest, immense rounded navy shoulder shell on one side and three floating brass wing segments on the other. Strong broad chest with an open circular lightning turbine, long articulated black-metal arms, sturdy bent legs and long talon boots. Yellow narrow cloth banners circle the angular limbs; crisp violet lightning joins disconnected wing segments. Low forward battle stance, entire full body visible, head near upper center. Navy/ivory/yellow/violet, exaggerated iconic giant silhouette, elegant detailed drawn concept art rather than a realistic mech.\nPriority: an original theatrical BOSS silhouette, clean color grouping and readable face. Entire body visible. Transparent negative space, no backdrop."
+    },
+    {
+      "key": "eclipse_regent",
+      "definition": "data/units/enemies/eclipse_regent.tres",
+      "path": "assets/art/characters_v2/eclipse_regent.png",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-a85515c3-72e4-41d8-9e4e-97772c1c38a6.png",
+      "portrait_region": [
+        280,
+        80,
+        440,
+        440
+      ],
+      "prompt": "Use case: stylized-concept. Production asset for Tarra Chronicle Godot tactical RPG: one original FULL-BODY character, portrait 1024x1536, isolated on a truly transparent alpha background. Input images 1 and 2 are STYLE REFERENCES ONLY from the user's Terra Battle Pinterest references: study the fine clean dark ink contours, long stylized anatomy, selective crisp cel/painted shading, clear color blocks, expressive angled pose, asymmetrical oversized equipment, intricate straps and sweeping cloth. Invent a new character; do not reproduce either referenced character, costume or pose. Match this elegant Japanese 2D tactical RPG illustration language. Bold readable silhouette at small icon sizes, face clearly visible and unobscured. Deliberate 2-3 main colors with metal/ivory accents. Clear sharp drawing, luminous clean colors, no muddy sepia or overall paper texture, no photorealism, no 3D render, no generic western armored standing knight. Composition: head near upper center, whole body, entire weapon and feet inside canvas with 8% margin, dynamic asymmetrical pose, no crop. No scenery, no vignette, no gradient backdrop, no ground plane or cast shadow. No text, no labels, no logos or UI.\nSUBJECT: NYX THE ECLIPSE REGENT, original stage-five FIRE/ECLIPSE boss. An androgynous adult sorcerer monarch with cool pale skin, long black hair swept to one side, one vivid gold eye, proud angular face and a broken ivory crescent crown. Sculptural asymmetric black and ivory long coat with vivid deep-magenta lining, very large detached bell sleeves, thin gold chains, long fitted legs and pointed black boots. One enormous disconnected black-and-gold eclipse ring arcs behind the shoulders, one hand controlling a sharp red-black sun shard and the other extended downward. Floating twisted regal pose with folded knee, sweeping angular coat tails, face upper center. Strong black/ivory/magenta graphic blocks, no mundane armored knight, no big smoky aura hiding the body, whole figure and ring within frame.\nPriority: an original theatrical BOSS silhouette, clean color grouping and readable face. Entire body visible. Transparent negative space, no backdrop."
+    }
+  ],
+  "image_validation": [
+    {
+      "key": "kain",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent_fraction": 0.5545953114827474,
+      "solid_fraction": 0.3762887318929036,
+      "sha256": "1dad9510b1362070630c3254fb86b6299f9690af8298e730934900d8de351b1a"
+    },
+    {
+      "key": "lena",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent_fraction": 0.5339800516764323,
+      "solid_fraction": 0.3888467152913411,
+      "sha256": "9de2e264cb6415c316ca526c8951a8579f5bbec0f6de6cee1fa13bebb645807b"
+    },
+    {
+      "key": "erin",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent_fraction": 0.5466302235921224,
+      "solid_fraction": 0.37096405029296875,
+      "sha256": "daf3b2ffa488f984e93adffa0385abd4055733b8d6d448890e5a73172d1a9c26"
+    },
+    {
+      "key": "lucian",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent_fraction": 0.562981923421224,
+      "solid_fraction": 0.34534645080566406,
+      "sha256": "34623a7f95db0184c02cb29887c05a4b5d3136213e05dca38c728ae91cbf234f"
+    },
+    {
+      "key": "guard",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent_fraction": 0.44039281209309894,
+      "solid_fraction": 0.46927515665690106,
+      "sha256": "055335c85de47cd3a72ccf98466df1606b87e80666c00c7b7ff1fb0ad9aa201d"
+    },
+    {
+      "key": "sera",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent_fraction": 0.46338462829589844,
+      "solid_fraction": 0.4382610321044922,
+      "sha256": "63cabb2e7948e7d15f093c87977c6101e7f41c11df1a4a49e21300487cfc2a79"
+    },
+    {
+      "key": "goblin",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent_fraction": 0.5465971628824869,
+      "solid_fraction": 0.3774878184000651,
+      "sha256": "e193019bbbfa771e9478c6cb0c12588e1a29b7b090b5f73e45895ff786911ce0"
+    },
+    {
+      "key": "skeleton",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent_fraction": 0.5237890879313151,
+      "solid_fraction": 0.3967552185058594,
+      "sha256": "6ba8e3b952123f700d3829f870d21c5773b6d7d0e93d46757222838c374ae4e2"
+    },
+    {
+      "key": "ruins_archer",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent_fraction": 0.5492674509684244,
+      "solid_fraction": 0.3775310516357422,
+      "sha256": "5ef53ea2d50b8959ce6f1764c92d20ed44c2b557e60f9cb1e3b1b7f21adbdabd"
+    },
+    {
+      "key": "thorn_stalker",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent_fraction": 0.6026325225830078,
+      "solid_fraction": 0.2857990264892578,
+      "sha256": "58f480b8b8ebb6e4ccf6b4da14cc288b8753157ee258775d3f832de7d91bd4e0"
+    },
+    {
+      "key": "tide_acolyte",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent_fraction": 0.4746074676513672,
+      "solid_fraction": 0.4432519276936849,
+      "sha256": "8bbaa439bca459d4f05e8706b800351df870117620144280b9b4ef1d7306ab3c"
+    },
+    {
+      "key": "storm_weaver",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent_fraction": 0.5299364725748698,
+      "solid_fraction": 0.37880198160807294,
+      "sha256": "f23fe962666368cdfefb0a788a100a255f05fbe59b56426eb748db5828412cc5"
+    },
+    {
+      "key": "iron_breaker",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent_fraction": 0.4626547495524089,
+      "solid_fraction": 0.4965680440266927,
+      "sha256": "b7ed6d271e124465492901829b3a2b34e11012b2b334fbf94b31220f5036aeee"
+    },
+    {
+      "key": "argon",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent_fraction": 0.39963531494140625,
+      "solid_fraction": 0.46975262959798175,
+      "sha256": "e54d3b79404a7a4a59f7250cd3fe003bb540efd168130f79838c04f3e62f8b63"
+    },
+    {
+      "key": "thorn_matron",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent_fraction": 0.5005766550699869,
+      "solid_fraction": 0.39296913146972656,
+      "sha256": "63e75aa5ee8a2faf22e0397257ccbeac76f81650ac0231b0a74cb0d6124ac6d8"
+    },
+    {
+      "key": "tidemaw",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent_fraction": 0.3392143249511719,
+      "solid_fraction": 0.509497324625651,
+      "sha256": "ed34034a165531f75d07323fdf87f8a46f7635f3fa0952188428834b3ebfa07e"
+    },
+    {
+      "key": "sky_titan",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent_fraction": 0.37247784932454425,
+      "solid_fraction": 0.5112291971842448,
+      "sha256": "4f157b175bcccded94febbdc3c6b0afed1a56e5f0f806e57c616d6e9542057f1"
+    },
+    {
+      "key": "eclipse_regent",
+      "size": [
+        1024,
+        1536
+      ],
+      "transparent_fraction": 0.45918528238932294,
+      "solid_fraction": 0.4494800567626953,
+      "sha256": "2fdcae2c14e15c0386bf4a09edb847d123d1e0400ec70bb801f3fcca4ea5579b"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+[
+  {
+    "stage": 1,
+    "wave": 1,
+    "hp_before": 1.0,
+    "hp_after": 1.1,
+    "offense": 1.1
+  },
+  {
+    "stage": 1,
+    "wave": 2,
+    "hp_before": 1.0,
+    "hp_after": 1.1,
+    "offense": 1.1
+  },
+  {
+    "stage": 1,
+    "wave": 3,
+    "hp_before": 1.0,
+    "hp_after": 1.1,
+    "offense": 1.1
+  },
+  {
+    "stage": 1,
+    "wave": 4,
+    "hp_before": 1.0,
+    "hp_after": 1.1,
+    "offense": 1.1
+  },
+  {
+    "stage": 1,
+    "wave": 5,
+    "hp_before": 1.0,
+    "hp_after": 1.2,
+    "offense": 1.1
+  },
+  {
+    "stage": 2,
+    "wave": 1,
+    "hp_before": 1.0,
+    "hp_after": 1.15,
+    "offense": 1.15
+  },
+  {
+    "stage": 2,
+    "wave": 2,
+    "hp_before": 1.0,
+    "hp_after": 1.15,
+    "offense": 1.15
+  },
+  {
+    "stage": 2,
+    "wave": 3,
+    "hp_before": 1.0,
+    "hp_after": 1.15,
+    "offense": 1.15
+  },
+  {
+    "stage": 2,
+    "wave": 4,
+    "hp_before": 1.0,
+    "hp_after": 1.15,
+    "offense": 1.15
+  },
+  {
+    "stage": 2,
+    "wave": 5,
+    "hp_before": 1.0,
+    "hp_after": 1.2,
+    "offense": 1.15
+  },
+  {
+    "stage": 3,
+    "wave": 1,
+    "hp_before": 1.0,
+    "hp_after": 1.2,
+    "offense": 1.2
+  },
+  {
+    "stage": 3,
+    "wave": 2,
+    "hp_before": 1.0,
+    "hp_after": 1.2,
+    "offense": 1.2
+  },
+  {
+    "stage": 3,
+    "wave": 3,
+    "hp_before": 0.8,
+    "hp_after": 0.95,
+    "offense": 1.2
+  },
+  {
+    "stage": 3,
+    "wave": 4,
+    "hp_before": 1.0,
+    "hp_after": 1.2,
+    "offense": 1.2
+  },
+  {
+    "stage": 4,
+    "wave": 1,
+    "hp_before": 1.0,
+    "hp_after": 1.2,
+    "offense": 1.2
+  },
+  {
+    "stage": 4,
+    "wave": 2,
+    "hp_before": 1.0,
+    "hp_after": 1.2,
+    "offense": 1.2
+  },
+  {
+    "stage": 4,
+    "wave": 3,
+    "hp_before": 0.65,
+    "hp_after": 0.8,
+    "offense": 1.2
+  },
+  {
+    "stage": 4,
+    "wave": 4,
+    "hp_before": 1.0,
+    "hp_after": 1.2,
+    "offense": 1.2
+  },
+  {
+    "stage": 5,
+    "wave": 1,
+    "hp_before": 1.0,
+    "hp_after": 1.2,
+    "offense": 1.2
+  },
+  {
+    "stage": 5,
+    "wave": 2,
+    "hp_before": 1.0,
+    "hp_after": 1.2,
+    "offense": 1.2
+  },
+  {
+    "stage": 5,
+    "wave": 3,
+    "hp_before": 1.0,
+    "hp_after": 1.2,
+    "offense": 1.2
+  },
+  {
+    "stage": 5,
+    "wave": 4,
+    "hp_before": 0.55,
+    "hp_after": 0.7,
+    "offense": 1.2
+  },
+  {
+    "stage": 5,
+    "wave": 5,
+    "hp_before": 1.0,
+    "hp_after": 1.2,
+    "offense": 1.2
+  }
+]

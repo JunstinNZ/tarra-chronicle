@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WaveDefinition" format=3 uid="uid://dh030tc3u7bbu"]
+
+[ext_resource type="Resource" uid="uid://ce4kd23fa6rq0" path="res://data/units/enemies/new_roster/goblin_bow.tres" id="crowd2"]
+[ext_resource type="Resource" uid="uid://c05ke7pgnvkbr" path="res://data/units/enemies/new_roster/goblin_sword.tres" id="crowd3"]
+[ext_resource type="Resource" uid="uid://6psmm1jqqwj7" path="res://data/units/enemies/new_roster/goblin_axe.tres" id="crowd4"]
+[ext_resource type="Resource" uid="uid://bhsbgffiump7s" path="res://data/units/enemies/campaign/goblin_rally_caller.tres" id="e0"]
+[ext_resource type="Resource" uid="uid://d16y6bj215ku4" path="res://data/units/enemies/campaign/goblin_war_drummer.tres" id="e1"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="u"]
+[ext_resource type="Script" uid="uid://dh24iihetndhj" path="res://scripts/content/wave_definition.gd" id="w"]
+
+[resource]
+script = ExtResource("w")
+enemy_level = 6
+reward_xp = 130
+wave_key = &"stage_004_wave_03"
+title = "The Rallying Horde"
+enemies = Array[ExtResource("u")]([ExtResource("e0"), ExtResource("e1"), ExtResource("crowd2"), ExtResource("crowd3"), ExtResource("crowd4"), ExtResource("crowd2"), ExtResource("crowd3"), ExtResource("crowd4")])
+positions = Array[Vector2i]([Vector2i(0, 0), Vector2i(2, 0), Vector2i(4, 0), Vector2i(1, 2), Vector2i(3, 2), Vector2i(5, 2), Vector2i(1, 4), Vector2i(4, 4)])
+random_spawn_patterns = 31
+action_intervals = Array[int]([0, 0, 0, 3, 3, 3, 3, 3])
+hp_multiplier = 0.8
+offense_multiplier = 1.2

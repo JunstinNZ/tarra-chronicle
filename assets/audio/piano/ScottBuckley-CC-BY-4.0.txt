@@ -1,0 +1,13 @@
+Historical retained candidate; not assigned to battle playback as of 2026-10-22.
+Active battle credits: assets/audio/tactical/LICENSE.txt.
+
+Normal battle music — updated 2026-10-20
+'In This Moment' by Scott Buckley — released under CC-BY 4.0.
+www.scottbuckley.com.au
+Track: https://www.scottbuckley.com.au/library/in-this-moment/
+Source MP3: https://www.scottbuckley.com.au/library/wp-content/uploads/2026/08/InThisMoment.mp3
+License: https://creativecommons.org/licenses/by/4.0/
+Author usage guide: https://www.scottbuckley.com.au/library/using-this-music/
+Original recording unmodified. Godot import enables repeat playback at offset 0.
+In-game credit appears in Pause > Help. Required attribution must also accompany promotional video descriptions using this track, per the author's guide.
+Not an original composition by this project. Earlier Mystical Piano and Pursuit are unassigned.

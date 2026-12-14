@@ -1,0 +1,318 @@
+[gd_scene format=3 uid="uid://df5kdjwuq5ci6"]
+
+[ext_resource type="Resource" uid="uid://cobarvyqhl58p" path="res://data/units/enemies/argon.tres" id="argon"]
+[ext_resource type="PackedScene" path="res://scenes/effects/attacker_link_cuts.tscn" id="attacker_link_cuts"]
+[ext_resource type="Script" uid="uid://7kv6fd1ugrdd" path="res://scripts/ui/battle_audio.gd" id="audio_script"]
+[ext_resource type="Script" uid="uid://03eoonyiv0qk" path="res://scripts/ui/battle_layout.gd" id="battle_layout"]
+[ext_resource type="PackedScene" path="res://scenes/board/board.tscn" id="board"]
+[ext_resource type="AudioStream" uid="uid://brc1amk7mo6sb" path="res://assets/audio/tactical/signal_to_noise.ogg" id="boss_music"]
+[ext_resource type="Resource" path="res://data/campaigns/main_campaign.tres" id="campaign"]
+[ext_resource type="Resource" uid="uid://dijt7fh20m8qr" path="res://data/catalogs/game_content.tres" id="content_catalog"]
+[ext_resource type="Script" uid="uid://bgrsn3cr0ofbd" path="res://scripts/battle/battle_controller.gd" id="controller"]
+[ext_resource type="PackedScene" path="res://scenes/effects/skill_cutin.tscn" id="cutin"]
+[ext_resource type="PackedScene" path="res://scenes/ui/unit_details.tscn" id="details"]
+[ext_resource type="PackedScene" path="res://scenes/effects/combat_effect.tscn" id="effect"]
+[ext_resource type="Script" uid="uid://b5xqtgq1jb1jm" path="res://scripts/effects/effects_layer.gd" id="effects"]
+[ext_resource type="Script" uid="uid://i70o518bu36s" path="res://scripts/battle/systems/encounter_director.gd" id="encounter_director"]
+[ext_resource type="Script" uid="uid://bwpht8kw8dseq" path="res://scripts/battle/systems/enemy_ai.gd" id="enemy_ai"]
+[ext_resource type="Resource" uid="uid://w86fpjajmuct" path="res://data/units/allies/erin.tres" id="erin"]
+[ext_resource type="PackedScene" path="res://scenes/effects/fire_screen_effect.tscn" id="fire_screen"]
+[ext_resource type="Resource" uid="uid://b8y164a3qhqt3" path="res://data/units/enemies/goblin.tres" id="goblin"]
+[ext_resource type="Resource" uid="uid://6ra2kruv5ggt" path="res://data/units/allies/guard.tres" id="guard"]
+[ext_resource type="PackedScene" path="res://scenes/ui/battle_hud.tscn" id="hud"]
+[ext_resource type="Resource" uid="uid://b6b2dv1xrgwal" path="res://data/units/allies/kain.tres" id="kain"]
+[ext_resource type="Texture2D" uid="uid://c5r4j0rocu470" path="res://assets/art/backgrounds/alpine_valley_v1.png" id="landscape"]
+[ext_resource type="Shader" uid="uid://ddbll30l7a43o" path="res://assets/shaders/battle_landscape.gdshader" id="landscape_shader"]
+[ext_resource type="Resource" uid="uid://vuw8k7pte3cv" path="res://data/units/allies/lena.tres" id="lena"]
+[ext_resource type="Resource" uid="uid://cydgh7ba7abhw" path="res://data/units/allies/lucian.tres" id="lucian"]
+[ext_resource type="AudioStream" uid="uid://bobbuprw6crdp" path="res://assets/audio/tactical/chasing_daylight.ogg" id="music"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="Script" uid="uid://dkln37f0krxhj" path="res://scripts/progression/campaign_progress.gd" id="progress"]
+[ext_resource type="PackedScene" path="res://scenes/board/range_preview.tscn" id="range_preview"]
+[ext_resource type="Script" uid="uid://cav8dyhmmjmxr" path="res://scripts/battle/systems/battle_recorder.gd" id="recorder"]
+[ext_resource type="PackedScene" path="res://scenes/ui/battle_rewards.tscn" id="rewards"]
+[ext_resource type="Resource" uid="uid://c6m45351853yy" path="res://data/units/allies/sera.tres" id="sera"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx_v3/arrow_release.tres" id="sfx_arrow_release"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx_v3/axe_impact.tres" id="sfx_axe_impact"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx_v3/fire_burst.tres" id="sfx_fire_burst"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx_v3/holy_heal.tres" id="sfx_holy_heal"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx_v3/lightning_crack.tres" id="sfx_lightning_crack"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx_v3/link_activate.tres" id="sfx_link_activate"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx_v3/sword_slash.tres" id="sfx_sword_slash"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx_v3/ui_cancel.tres" id="sfx_ui_cancel"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx_v3/ui_confirm.tres" id="sfx_ui_confirm"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx_v3/unit_pickup.tres" id="sfx_unit_pickup"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx_v3/unit_place.tres" id="sfx_unit_place"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx_v3/water_pulse.tres" id="sfx_water_pulse"]
+[ext_resource type="Resource" uid="uid://dt7bhxymv2o0s" path="res://data/units/enemies/skeleton.tres" id="skeleton"]
+[ext_resource type="Script" uid="uid://d168wrf0xq8ut" path="res://scripts/battle/systems/tutorial_director.gd" id="tutorial"]
+[ext_resource type="Script" uid="uid://checp8h4m4dey" path="res://scripts/battle/tutorial_markers.gd" id="tutorial_markers"]
+[ext_resource type="PackedScene" path="res://scenes/ui/tutorial_overlay.tscn" id="tutorial_overlay"]
+[ext_resource type="PackedScene" path="res://scenes/units/unit.tscn" id="unit"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="unit_type"]
+[ext_resource type="Script" uid="uid://cj5m6eg7pr0ca" path="res://scripts/battle/systems/wave_controller.gd" id="wave_controller"]
+
+[ext_resource type="Texture2D" path="res://assets/ui/frames/board_frame.png" id="fr_board"]
+[ext_resource type="Texture2D" path="res://assets/ui/frames/board_crest.png" id="fr_crest"]
+[sub_resource type="ShaderMaterial" id="landscape_material"]
+resource_local_to_scene = true
+shader = ExtResource("landscape_shader")
+shader_parameter/board_rect = Vector4(0.036111113, 0.19375, 0.92777777, 0.6958333)
+shader_parameter/outside_brightness = 0.32
+shader_parameter/battlefield_brightness = 0.94
+
+[node name="Battle" type="Node2D" unique_id=1182001717]
+script = ExtResource("controller")
+unit_scene = ExtResource("unit")
+unit_catalog = Array[ExtResource("unit_type")]([ExtResource("kain"), ExtResource("lena"), ExtResource("sera"), ExtResource("lucian"), ExtResource("erin"), ExtResource("guard"), ExtResource("goblin"), ExtResource("skeleton"), ExtResource("argon")])
+content_catalog = ExtResource("content_catalog")
+campaign = ExtResource("campaign")
+resume_campaign = false
+
+[node name="Background" type="TextureRect" parent="." unique_id=202563682]
+material = SubResource("landscape_material")
+offset_right = 720.0
+offset_bottom = 1280.0
+mouse_filter = 2
+texture = ExtResource("landscape")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Battlefield" type="Node2D" parent="." unique_id=1344957298]
+position = Vector2(26, 248)
+scale = Vector2(1.3577236, 1.3577236)
+
+[node name="Board" parent="Battlefield" unique_id=789970433 instance=ExtResource("board")]
+
+[node name="BoardFrame" type="NinePatchRect" parent="Battlefield"]
+offset_left = -14.0
+offset_top = -14.0
+offset_right = 734.0
+offset_bottom = 974.0
+mouse_filter = 2
+texture = ExtResource("fr_board")
+patch_margin_left = 44
+patch_margin_top = 44
+patch_margin_right = 44
+patch_margin_bottom = 44
+
+[node name="TopCrest" type="TextureRect" parent="Battlefield/BoardFrame"]
+offset_right = 128.0
+offset_bottom = 48.0
+mouse_filter = 2
+texture = ExtResource("fr_crest")
+
+[node name="BottomCrest" type="TextureRect" parent="Battlefield/BoardFrame"]
+offset_right = 128.0
+offset_bottom = 48.0
+mouse_filter = 2
+texture = ExtResource("fr_crest")
+
+[node name="RangePreview" parent="Battlefield" unique_id=2108583804 instance=ExtResource("range_preview")]
+
+[node name="Units" type="Node2D" parent="Battlefield" unique_id=1297481636]
+
+[node name="Party" type="Node2D" parent="Battlefield/Units" unique_id=770583982]
+
+[node name="Kain" parent="Battlefield/Units/Party" unique_id=1522039572 instance=ExtResource("unit")]
+position = Vector2(82, 410)
+grid_position = Vector2i(1, 5)
+contact_shadow_opacity = 0.24
+
+[node name="Lena" parent="Battlefield/Units/Party" unique_id=739787861 instance=ExtResource("unit")]
+position = Vector2(328, 410)
+unit_id = 1
+grid_position = Vector2i(4, 5)
+definition = ExtResource("lena")
+contact_shadow_opacity = 0.24
+
+[node name="Sera" parent="Battlefield/Units/Party" unique_id=1418822133 instance=ExtResource("unit")]
+position = Vector2(0, 574)
+unit_id = 2
+grid_position = Vector2i(0, 7)
+definition = ExtResource("sera")
+contact_shadow_opacity = 0.24
+
+[node name="Lucian" parent="Battlefield/Units/Party" unique_id=1063019572 instance=ExtResource("unit")]
+position = Vector2(410, 574)
+unit_id = 3
+grid_position = Vector2i(5, 7)
+definition = ExtResource("lucian")
+contact_shadow_opacity = 0.24
+
+[node name="Erin" parent="Battlefield/Units/Party" unique_id=830684079 instance=ExtResource("unit")]
+position = Vector2(164, 574)
+unit_id = 4
+grid_position = Vector2i(2, 7)
+definition = ExtResource("erin")
+contact_shadow_opacity = 0.24
+
+[node name="Guard" parent="Battlefield/Units/Party" unique_id=164097156 instance=ExtResource("unit")]
+position = Vector2(246, 492)
+unit_id = 5
+grid_position = Vector2i(3, 6)
+definition = ExtResource("guard")
+contact_shadow_opacity = 0.24
+
+[node name="Enemies" type="Node2D" parent="Battlefield/Units" unique_id=2013550793]
+
+[node name="Goblin" parent="Battlefield/Units/Enemies" unique_id=1055889860 instance=ExtResource("unit")]
+position = Vector2(82, 164)
+unit_id = 100
+grid_position = Vector2i(1, 2)
+definition = ExtResource("goblin")
+enemy = true
+contact_shadow_opacity = 0.24
+
+[node name="Skeleton" parent="Battlefield/Units/Enemies" unique_id=2015801113 instance=ExtResource("unit")]
+position = Vector2(328, 164)
+unit_id = 101
+grid_position = Vector2i(4, 2)
+definition = ExtResource("skeleton")
+enemy = true
+contact_shadow_opacity = 0.24
+
+[node name="Effects" type="Node2D" parent="Battlefield" unique_id=1608336806]
+script = ExtResource("effects")
+effect_scene = ExtResource("effect")
+
+[node name="Flash" type="ColorRect" parent="Battlefield" unique_id=1460761556]
+modulate = Color(1, 1, 1, 0)
+offset_right = 492.0
+offset_bottom = 656.0
+mouse_filter = 2
+color = Color(1, 0.85, 0.55, 1)
+
+[node name="AttackerLinkCuts" parent="Battlefield" unique_id=1514290772 instance=ExtResource("attacker_link_cuts")]
+
+[node name="TutorialMarkers" type="Node2D" parent="Battlefield" unique_id=1866068475]
+z_index = 8
+script = ExtResource("tutorial_markers")
+
+[node name="BattleHUD" parent="." unique_id=1210197698 instance=ExtResource("hud")]
+
+[node name="SkillCutin" parent="." unique_id=978977451 instance=ExtResource("cutin")]
+visible = false
+
+[node name="Audio" type="Node" parent="." unique_id=152444963]
+process_mode = 3
+script = ExtResource("audio_script")
+boss_music = ExtResource("boss_music")
+
+[node name="Music" type="AudioStreamPlayer" parent="Audio" unique_id=990728530]
+stream = ExtResource("music")
+
+[node name="HitSound" type="AudioStreamPlayer" parent="Audio" unique_id=948570079]
+process_mode = 1
+stream = ExtResource("sfx_axe_impact")
+volume_db = -10.0
+
+[node name="Effects" type="Node" parent="Audio" unique_id=949027159]
+process_mode = 1
+
+[node name="arrow_release" type="AudioStreamPlayer" parent="Audio/Effects" unique_id=2009339565]
+process_mode = 1
+stream = ExtResource("sfx_arrow_release")
+volume_db = -3.0
+max_polyphony = 3
+
+[node name="axe_impact" type="AudioStreamPlayer" parent="Audio/Effects" unique_id=1899538759]
+process_mode = 1
+stream = ExtResource("sfx_axe_impact")
+volume_db = -3.0
+max_polyphony = 3
+
+[node name="fire_burst" type="AudioStreamPlayer" parent="Audio/Effects" unique_id=1966377510]
+process_mode = 1
+stream = ExtResource("sfx_fire_burst")
+volume_db = -5.0
+max_polyphony = 3
+
+[node name="holy_heal" type="AudioStreamPlayer" parent="Audio/Effects" unique_id=593319587]
+process_mode = 1
+stream = ExtResource("sfx_holy_heal")
+volume_db = -6.0
+max_polyphony = 3
+
+[node name="lightning_crack" type="AudioStreamPlayer" parent="Audio/Effects" unique_id=1497617484]
+process_mode = 1
+stream = ExtResource("sfx_lightning_crack")
+volume_db = -3.0
+max_polyphony = 3
+
+[node name="link_activate" type="AudioStreamPlayer" parent="Audio/Effects" unique_id=349754509]
+process_mode = 1
+stream = ExtResource("sfx_link_activate")
+volume_db = -6.0
+max_polyphony = 3
+
+[node name="sword_slash" type="AudioStreamPlayer" parent="Audio/Effects" unique_id=1285220573]
+process_mode = 1
+stream = ExtResource("sfx_sword_slash")
+volume_db = -3.0
+max_polyphony = 3
+
+[node name="ui_cancel" type="AudioStreamPlayer" parent="Audio/Effects" unique_id=1578544769]
+process_mode = 3
+stream = ExtResource("sfx_ui_cancel")
+volume_db = -8.0
+max_polyphony = 3
+
+[node name="ui_confirm" type="AudioStreamPlayer" parent="Audio/Effects" unique_id=1970632570]
+process_mode = 3
+stream = ExtResource("sfx_ui_confirm")
+volume_db = -8.0
+max_polyphony = 3
+
+[node name="unit_pickup" type="AudioStreamPlayer" parent="Audio/Effects" unique_id=425668208]
+process_mode = 1
+stream = ExtResource("sfx_unit_pickup")
+volume_db = -8.0
+max_polyphony = 3
+
+[node name="unit_place" type="AudioStreamPlayer" parent="Audio/Effects" unique_id=1146280910]
+process_mode = 1
+stream = ExtResource("sfx_unit_place")
+volume_db = -7.0
+max_polyphony = 3
+
+[node name="water_pulse" type="AudioStreamPlayer" parent="Audio/Effects" unique_id=623521267]
+process_mode = 1
+stream = ExtResource("sfx_water_pulse")
+volume_db = -4.0
+max_polyphony = 3
+
+[node name="UnitDetails" parent="." unique_id=1614430452 instance=ExtResource("details")]
+visible = false
+
+[node name="Systems" type="Node" parent="." unique_id=303943339]
+
+[node name="WaveController" type="Node" parent="Systems" unique_id=1734184104]
+script = ExtResource("wave_controller")
+
+[node name="EnemyAI" type="Node" parent="Systems" unique_id=1062881029]
+script = ExtResource("enemy_ai")
+
+[node name="BattleRecorder" type="Node" parent="Systems" unique_id=69557426]
+script = ExtResource("recorder")
+
+[node name="CampaignProgress" type="Node" parent="Systems" unique_id=511093769]
+script = ExtResource("progress")
+
+[node name="EncounterDirector" type="Node" parent="Systems" unique_id=624816761]
+script = ExtResource("encounter_director")
+
+[node name="TutorialDirector" type="Node" parent="Systems" unique_id=35991193]
+script = ExtResource("tutorial")
+
+[node name="BattleLayout" type="Node" parent="." unique_id=1466917199]
+script = ExtResource("battle_layout")
+board_side_margin = 14.0
+
+[node name="PauseMenu" parent="." unique_id=134544471 instance=ExtResource("pause")]
+
+[node name="TutorialOverlay" parent="." unique_id=38280026 instance=ExtResource("tutorial_overlay")]
+
+[node name="FireScreenEffect" parent="." unique_id=424013030 instance=ExtResource("fire_screen")]
+
+[node name="BattleRewards" parent="." unique_id=909672453 instance=ExtResource("rewards")]

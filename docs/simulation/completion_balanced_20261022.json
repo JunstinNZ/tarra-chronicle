@@ -1,0 +1,1655 @@
+{
+	"attempts": [
+		{
+			"battle": 1,
+			"clear": true,
+			"cleared_count": 1,
+			"drag_steps": 209,
+			"fragments": 0,
+			"gold_earned": 574,
+			"levels": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			],
+			"stage": 1,
+			"turns": 36,
+			"wait_seconds_1x": 162.825
+		},
+		{
+			"battle": 2,
+			"clear": false,
+			"cleared_count": 1,
+			"drag_steps": 159,
+			"fragments": 3,
+			"gold_earned": 300,
+			"levels": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			],
+			"stage": 2,
+			"turns": 39,
+			"wait_seconds_1x": 178.715000000003
+		},
+		{
+			"battle": 3,
+			"clear": false,
+			"cleared_count": 1,
+			"drag_steps": 216,
+			"fragments": 3,
+			"gold_earned": 224,
+			"levels": [
+				2,
+				2,
+				2,
+				1,
+				1,
+				1
+			],
+			"stage": 1,
+			"turns": 57,
+			"wait_seconds_1x": 288.305000000003
+		},
+		{
+			"battle": 4,
+			"clear": true,
+			"cleared_count": 2,
+			"drag_steps": 171,
+			"fragments": 3,
+			"gold_earned": 740,
+			"levels": [
+				2,
+				2,
+				2,
+				2,
+				2,
+				1
+			],
+			"stage": 2,
+			"turns": 35,
+			"wait_seconds_1x": 162.129999999994
+		},
+		{
+			"battle": 5,
+			"clear": false,
+			"cleared_count": 2,
+			"drag_steps": 156,
+			"fragments": 3,
+			"gold_earned": 282,
+			"levels": [
+				3,
+				3,
+				3,
+				3,
+				3,
+				2
+			],
+			"stage": 3,
+			"turns": 34,
+			"wait_seconds_1x": 173.844999999995
+		},
+		{
+			"battle": 6,
+			"clear": true,
+			"cleared_count": 2,
+			"drag_steps": 138,
+			"fragments": 3,
+			"gold_earned": 600,
+			"levels": [
+				4,
+				3,
+				3,
+				3,
+				3,
+				3
+			],
+			"stage": 2,
+			"turns": 30,
+			"wait_seconds_1x": 135.904999999989
+		},
+		{
+			"battle": 7,
+			"clear": false,
+			"cleared_count": 2,
+			"drag_steps": 175,
+			"fragments": 3,
+			"gold_earned": 282,
+			"levels": [
+				4,
+				4,
+				4,
+				4,
+				4,
+				3
+			],
+			"stage": 3,
+			"turns": 41,
+			"wait_seconds_1x": 173.599999999984
+		},
+		{
+			"battle": 8,
+			"clear": true,
+			"cleared_count": 2,
+			"drag_steps": 166,
+			"fragments": 3,
+			"gold_earned": 600,
+			"levels": [
+				4,
+				4,
+				4,
+				4,
+				4,
+				4
+			],
+			"stage": 2,
+			"turns": 34,
+			"wait_seconds_1x": 136.374999999984
+		},
+		{
+			"battle": 9,
+			"clear": true,
+			"cleared_count": 3,
+			"drag_steps": 148,
+			"fragments": 3,
+			"gold_earned": 812,
+			"levels": [
+				5,
+				5,
+				4,
+				4,
+				4,
+				4
+			],
+			"stage": 3,
+			"turns": 28,
+			"wait_seconds_1x": 143.464999999984
+		},
+		{
+			"battle": 10,
+			"clear": false,
+			"cleared_count": 3,
+			"drag_steps": 143,
+			"fragments": 3,
+			"gold_earned": 376,
+			"levels": [
+				5,
+				5,
+				5,
+				5,
+				4,
+				4
+			],
+			"stage": 4,
+			"turns": 26,
+			"wait_seconds_1x": 141.459999999986
+		},
+		{
+			"battle": 11,
+			"clear": true,
+			"cleared_count": 3,
+			"drag_steps": 174,
+			"fragments": 3,
+			"gold_earned": 652,
+			"levels": [
+				5,
+				5,
+				5,
+				5,
+				5,
+				4
+			],
+			"stage": 3,
+			"turns": 40,
+			"wait_seconds_1x": 180.694999999981
+		},
+		{
+			"battle": 12,
+			"clear": false,
+			"cleared_count": 3,
+			"drag_steps": 177,
+			"fragments": 3,
+			"gold_earned": 376,
+			"levels": [
+				5,
+				5,
+				5,
+				5,
+				5,
+				5
+			],
+			"stage": 4,
+			"turns": 41,
+			"wait_seconds_1x": 187.569999999982
+		},
+		{
+			"battle": 13,
+			"clear": false,
+			"cleared_count": 3,
+			"drag_steps": 159,
+			"fragments": 3,
+			"gold_earned": 282,
+			"levels": [
+				6,
+				5,
+				5,
+				5,
+				5,
+				5
+			],
+			"stage": 3,
+			"turns": 32,
+			"wait_seconds_1x": 146.550000000032
+		},
+		{
+			"battle": 14,
+			"clear": false,
+			"cleared_count": 3,
+			"drag_steps": 165,
+			"fragments": 3,
+			"gold_earned": 376,
+			"levels": [
+				6,
+				6,
+				5,
+				5,
+				5,
+				5
+			],
+			"stage": 4,
+			"turns": 35,
+			"wait_seconds_1x": 176.135000000043
+		},
+		{
+			"battle": 15,
+			"clear": true,
+			"cleared_count": 3,
+			"drag_steps": 164,
+			"fragments": 3,
+			"gold_earned": 652,
+			"levels": [
+				6,
+				6,
+				5,
+				5,
+				5,
+				5
+			],
+			"stage": 3,
+			"turns": 31,
+			"wait_seconds_1x": 165.435000000045
+		},
+		{
+			"battle": 16,
+			"clear": false,
+			"cleared_count": 3,
+			"drag_steps": 136,
+			"fragments": 3,
+			"gold_earned": 376,
+			"levels": [
+				6,
+				6,
+				6,
+				5,
+				5,
+				5
+			],
+			"stage": 4,
+			"turns": 32,
+			"wait_seconds_1x": 163.100000000036
+		},
+		{
+			"battle": 17,
+			"clear": true,
+			"cleared_count": 3,
+			"drag_steps": 156,
+			"fragments": 3,
+			"gold_earned": 652,
+			"levels": [
+				6,
+				6,
+				6,
+				6,
+				5,
+				5
+			],
+			"stage": 3,
+			"turns": 31,
+			"wait_seconds_1x": 149.650000000041
+		},
+		{
+			"battle": 18,
+			"clear": false,
+			"cleared_count": 3,
+			"drag_steps": 182,
+			"fragments": 3,
+			"gold_earned": 376,
+			"levels": [
+				6,
+				6,
+				6,
+				6,
+				6,
+				5
+			],
+			"stage": 4,
+			"turns": 38,
+			"wait_seconds_1x": 154.900000000033
+		},
+		{
+			"battle": 19,
+			"clear": true,
+			"cleared_count": 3,
+			"drag_steps": 159,
+			"fragments": 3,
+			"gold_earned": 652,
+			"levels": [
+				6,
+				6,
+				6,
+				6,
+				6,
+				6
+			],
+			"stage": 3,
+			"turns": 35,
+			"wait_seconds_1x": 140.200000000033
+		},
+		{
+			"battle": 20,
+			"clear": false,
+			"cleared_count": 3,
+			"drag_steps": 215,
+			"fragments": 3,
+			"gold_earned": 376,
+			"levels": [
+				7,
+				6,
+				6,
+				6,
+				6,
+				6
+			],
+			"stage": 4,
+			"turns": 41,
+			"wait_seconds_1x": 165.980000000031
+		},
+		{
+			"battle": 21,
+			"clear": true,
+			"cleared_count": 3,
+			"drag_steps": 141,
+			"fragments": 3,
+			"gold_earned": 652,
+			"levels": [
+				7,
+				6,
+				6,
+				6,
+				6,
+				6
+			],
+			"stage": 3,
+			"turns": 33,
+			"wait_seconds_1x": 146.380000000032
+		},
+		{
+			"battle": 22,
+			"clear": false,
+			"cleared_count": 3,
+			"drag_steps": 151,
+			"fragments": 3,
+			"gold_earned": 376,
+			"levels": [
+				7,
+				7,
+				6,
+				6,
+				6,
+				6
+			],
+			"stage": 4,
+			"turns": 39,
+			"wait_seconds_1x": 180.465000000022
+		},
+		{
+			"battle": 23,
+			"clear": true,
+			"cleared_count": 3,
+			"drag_steps": 154,
+			"fragments": 3,
+			"gold_earned": 652,
+			"levels": [
+				7,
+				7,
+				7,
+				6,
+				6,
+				6
+			],
+			"stage": 3,
+			"turns": 34,
+			"wait_seconds_1x": 170.990000000045
+		},
+		{
+			"battle": 24,
+			"clear": false,
+			"cleared_count": 3,
+			"drag_steps": 178,
+			"fragments": 3,
+			"gold_earned": 376,
+			"levels": [
+				7,
+				7,
+				7,
+				7,
+				6,
+				6
+			],
+			"stage": 4,
+			"turns": 41,
+			"wait_seconds_1x": 185.350000000033
+		},
+		{
+			"battle": 25,
+			"clear": true,
+			"cleared_count": 3,
+			"drag_steps": 141,
+			"fragments": 3,
+			"gold_earned": 652,
+			"levels": [
+				7,
+				7,
+				7,
+				7,
+				6,
+				6
+			],
+			"stage": 3,
+			"turns": 28,
+			"wait_seconds_1x": 142.210000000027
+		},
+		{
+			"battle": 26,
+			"clear": false,
+			"cleared_count": 3,
+			"drag_steps": 174,
+			"fragments": 3,
+			"gold_earned": 496,
+			"levels": [
+				7,
+				7,
+				7,
+				7,
+				7,
+				6
+			],
+			"stage": 4,
+			"turns": 44,
+			"wait_seconds_1x": 185.669999999993
+		},
+		{
+			"battle": 27,
+			"clear": true,
+			"cleared_count": 3,
+			"drag_steps": 142,
+			"fragments": 3,
+			"gold_earned": 652,
+			"levels": [
+				7,
+				7,
+				7,
+				7,
+				7,
+				7
+			],
+			"stage": 3,
+			"turns": 34,
+			"wait_seconds_1x": 120.275000000001
+		},
+		{
+			"battle": 28,
+			"clear": false,
+			"cleared_count": 3,
+			"drag_steps": 204,
+			"fragments": 3,
+			"gold_earned": 376,
+			"levels": [
+				8,
+				7,
+				7,
+				7,
+				7,
+				7
+			],
+			"stage": 4,
+			"turns": 50,
+			"wait_seconds_1x": 229.935000000003
+		},
+		{
+			"battle": 29,
+			"clear": true,
+			"cleared_count": 3,
+			"drag_steps": 187,
+			"fragments": 3,
+			"gold_earned": 652,
+			"levels": [
+				8,
+				7,
+				7,
+				7,
+				7,
+				7
+			],
+			"stage": 3,
+			"turns": 40,
+			"wait_seconds_1x": 140.235000000003
+		},
+		{
+			"battle": 30,
+			"clear": false,
+			"cleared_count": 3,
+			"drag_steps": 213,
+			"fragments": 3,
+			"gold_earned": 376,
+			"levels": [
+				8,
+				8,
+				7,
+				7,
+				7,
+				7
+			],
+			"stage": 4,
+			"turns": 38,
+			"wait_seconds_1x": 186.019999999995
+		},
+		{
+			"battle": 31,
+			"clear": true,
+			"cleared_count": 3,
+			"drag_steps": 145,
+			"fragments": 3,
+			"gold_earned": 652,
+			"levels": [
+				8,
+				8,
+				8,
+				7,
+				7,
+				7
+			],
+			"stage": 3,
+			"turns": 33,
+			"wait_seconds_1x": 136.964999999998
+		},
+		{
+			"battle": 32,
+			"clear": true,
+			"cleared_count": 4,
+			"drag_steps": 168,
+			"fragments": 3,
+			"gold_earned": 996,
+			"levels": [
+				8,
+				8,
+				8,
+				7,
+				7,
+				7
+			],
+			"stage": 4,
+			"turns": 34,
+			"wait_seconds_1x": 156.075000000001
+		},
+		{
+			"battle": 33,
+			"clear": false,
+			"cleared_count": 4,
+			"drag_steps": 219,
+			"fragments": 3,
+			"gold_earned": 616,
+			"levels": [
+				8,
+				8,
+				8,
+				8,
+				8,
+				7
+			],
+			"stage": 5,
+			"turns": 45,
+			"wait_seconds_1x": 210.385000000003
+		},
+		{
+			"battle": 34,
+			"clear": false,
+			"cleared_count": 4,
+			"drag_steps": 200,
+			"fragments": 3,
+			"gold_earned": 376,
+			"levels": [
+				8,
+				8,
+				8,
+				8,
+				8,
+				8
+			],
+			"stage": 4,
+			"turns": 46,
+			"wait_seconds_1x": 181.769999999985
+		},
+		{
+			"battle": 35,
+			"clear": false,
+			"cleared_count": 4,
+			"drag_steps": 243,
+			"fragments": 3,
+			"gold_earned": 616,
+			"levels": [
+				8,
+				8,
+				8,
+				8,
+				8,
+				8
+			],
+			"stage": 5,
+			"turns": 54,
+			"wait_seconds_1x": 237.639999999996
+		},
+		{
+			"battle": 36,
+			"clear": false,
+			"cleared_count": 4,
+			"drag_steps": 176,
+			"fragments": 3,
+			"gold_earned": 376,
+			"levels": [
+				8,
+				8,
+				8,
+				8,
+				8,
+				8
+			],
+			"stage": 4,
+			"turns": 42,
+			"wait_seconds_1x": 151.599999999979
+		},
+		{
+			"battle": 37,
+			"clear": false,
+			"cleared_count": 4,
+			"drag_steps": 233,
+			"fragments": 3,
+			"gold_earned": 616,
+			"levels": [
+				9,
+				8,
+				8,
+				8,
+				8,
+				8
+			],
+			"stage": 5,
+			"turns": 46,
+			"wait_seconds_1x": 202.394999999999
+		},
+		{
+			"battle": 38,
+			"clear": true,
+			"cleared_count": 4,
+			"drag_steps": 201,
+			"fragments": 3,
+			"gold_earned": 816,
+			"levels": [
+				9,
+				8,
+				8,
+				8,
+				8,
+				8
+			],
+			"stage": 4,
+			"turns": 41,
+			"wait_seconds_1x": 179.229999999987
+		},
+		{
+			"battle": 39,
+			"clear": false,
+			"cleared_count": 4,
+			"drag_steps": 192,
+			"fragments": 3,
+			"gold_earned": 616,
+			"levels": [
+				9,
+				9,
+				8,
+				8,
+				8,
+				8
+			],
+			"stage": 5,
+			"turns": 52,
+			"wait_seconds_1x": 258.635000000014
+		},
+		{
+			"battle": 40,
+			"clear": false,
+			"cleared_count": 4,
+			"drag_steps": 169,
+			"fragments": 3,
+			"gold_earned": 376,
+			"levels": [
+				9,
+				9,
+				9,
+				8,
+				8,
+				8
+			],
+			"stage": 4,
+			"turns": 38,
+			"wait_seconds_1x": 168.089999999992
+		},
+		{
+			"battle": 41,
+			"clear": true,
+			"cleared_count": 5,
+			"drag_steps": 238,
+			"fragments": 3,
+			"gold_earned": 1326,
+			"levels": [
+				9,
+				9,
+				9,
+				8,
+				8,
+				8
+			],
+			"stage": 5,
+			"turns": 46,
+			"wait_seconds_1x": 207.325000000002
+		},
+		{
+			"battle": 42,
+			"clear": false,
+			"cleared_count": 5,
+			"drag_steps": 347,
+			"fragments": 8,
+			"gold_earned": 616,
+			"levels": [
+				9,
+				9,
+				9,
+				8,
+				8,
+				8
+			],
+			"stage": 5,
+			"turns": 71,
+			"wait_seconds_1x": 296.274999999996
+		},
+		{
+			"battle": 43,
+			"clear": true,
+			"cleared_count": 5,
+			"drag_steps": 215,
+			"fragments": 11,
+			"gold_earned": 1126,
+			"levels": [
+				9,
+				9,
+				9,
+				8,
+				8,
+				8
+			],
+			"stage": 5,
+			"turns": 43,
+			"wait_seconds_1x": 207.334999999996
+		},
+		{
+			"battle": 44,
+			"clear": true,
+			"cleared_count": 5,
+			"drag_steps": 259,
+			"fragments": 15,
+			"gold_earned": 1126,
+			"levels": [
+				9,
+				9,
+				9,
+				8,
+				8,
+				8
+			],
+			"stage": 5,
+			"turns": 48,
+			"wait_seconds_1x": 214.829999999995
+		},
+		{
+			"battle": 45,
+			"clear": false,
+			"cleared_count": 5,
+			"drag_steps": 270,
+			"fragments": 19,
+			"gold_earned": 756,
+			"levels": [
+				9,
+				9,
+				9,
+				8,
+				8,
+				8
+			],
+			"stage": 5,
+			"turns": 60,
+			"wait_seconds_1x": 229.679999999998
+		},
+		{
+			"battle": 46,
+			"clear": true,
+			"cleared_count": 5,
+			"drag_steps": 237,
+			"fragments": 20,
+			"gold_earned": 1126,
+			"levels": [
+				9,
+				9,
+				9,
+				8,
+				8,
+				8
+			],
+			"stage": 5,
+			"turns": 54,
+			"wait_seconds_1x": 226.579999999954
+		},
+		{
+			"battle": 47,
+			"clear": false,
+			"cleared_count": 5,
+			"drag_steps": 341,
+			"fragments": 23,
+			"gold_earned": 616,
+			"levels": [
+				9,
+				9,
+				9,
+				8,
+				8,
+				8
+			],
+			"stage": 5,
+			"turns": 71,
+			"wait_seconds_1x": 284.110000000059
+		},
+		{
+			"battle": 48,
+			"clear": false,
+			"cleared_count": 5,
+			"drag_steps": 282,
+			"fragments": 25,
+			"gold_earned": 616,
+			"levels": [
+				9,
+				9,
+				9,
+				8,
+				8,
+				8
+			],
+			"stage": 5,
+			"turns": 57,
+			"wait_seconds_1x": 230.450000000028
+		},
+		{
+			"battle": 49,
+			"clear": false,
+			"cleared_count": 5,
+			"drag_steps": 286,
+			"fragments": 26,
+			"gold_earned": 616,
+			"levels": [
+				9,
+				9,
+				9,
+				8,
+				8,
+				8
+			],
+			"stage": 5,
+			"turns": 63,
+			"wait_seconds_1x": 289.920000000026
+		},
+		{
+			"battle": 50,
+			"clear": false,
+			"cleared_count": 5,
+			"drag_steps": 290,
+			"fragments": 28,
+			"gold_earned": 616,
+			"levels": [
+				9,
+				9,
+				9,
+				8,
+				8,
+				8
+			],
+			"stage": 5,
+			"turns": 57,
+			"wait_seconds_1x": 243.289999999983
+		},
+		{
+			"battle": 51,
+			"clear": true,
+			"cleared_count": 5,
+			"drag_steps": 246,
+			"fragments": 29,
+			"gold_earned": 1126,
+			"levels": [
+				9,
+				9,
+				9,
+				8,
+				8,
+				8
+			],
+			"stage": 5,
+			"turns": 50,
+			"wait_seconds_1x": 226.369999999906
+		}
+	],
+	"complete": true,
+	"final_levels": [
+		9,
+		9,
+		9,
+		8,
+		8,
+		8
+	],
+	"final_save": {
+		"cleared": [
+			"stage_001",
+			"stage_002",
+			"stage_003",
+			"stage_004",
+			"stage_005"
+		],
+		"economy_version": 1.0,
+		"gold": 837.0,
+		"skill_fragments": {
+			"erin/role_bow_2": 3.0,
+			"erin/role_bow_3": 3.0,
+			"guard/role_mage_2": 3.0,
+			"kain/role_sword_2": 3.0,
+			"kain/role_sword_3": 3.0,
+			"lena/role_axe_2": 3.0,
+			"lena/role_axe_3": 3.0,
+			"lucian/role_mage_2": 3.0,
+			"sera/role_holy_2": 3.0,
+			"sera/role_holy_3": 3.0
+		},
+		"tutorial_completed": false,
+		"unit_xp": {
+			"erin": 1400.0,
+			"guard": 1400.0,
+			"kain": 1800.0,
+			"lena": 1800.0,
+			"lucian": 1500.0,
+			"sera": 1800.0
+		},
+		"version": 1.0
+	},
+	"limitations": "Greedy legal moves; no healing optimization; tutorial/story/loading/cut-ins excluded; wait seconds are configured production waits at 1x, animations bypassed.",
+	"policy": "balanced",
+	"purchases": [
+		{
+			"cost": 120,
+			"slot": 1,
+			"unit": "kain"
+		},
+		{
+			"cost": 180,
+			"slot": 1,
+			"unit": "kain"
+		},
+		{
+			"cost": 240,
+			"slot": 1,
+			"unit": "kain"
+		},
+		{
+			"cost": 100,
+			"slot": -1,
+			"unit": "kain"
+		},
+		{
+			"cost": 100,
+			"slot": -1,
+			"unit": "lena"
+		},
+		{
+			"cost": 100,
+			"slot": -1,
+			"unit": "sera"
+		},
+		{
+			"cost": 100,
+			"slot": -1,
+			"unit": "lucian"
+		},
+		{
+			"cost": 100,
+			"slot": -1,
+			"unit": "erin"
+		},
+		{
+			"cost": 100,
+			"slot": -1,
+			"unit": "guard"
+		},
+		{
+			"cost": 125,
+			"slot": -1,
+			"unit": "kain"
+		},
+		{
+			"cost": 125,
+			"slot": -1,
+			"unit": "lena"
+		},
+		{
+			"cost": 125,
+			"slot": -1,
+			"unit": "sera"
+		},
+		{
+			"cost": 125,
+			"slot": -1,
+			"unit": "lucian"
+		},
+		{
+			"cost": 125,
+			"slot": -1,
+			"unit": "erin"
+		},
+		{
+			"cost": 125,
+			"slot": -1,
+			"unit": "guard"
+		},
+		{
+			"cost": 150,
+			"slot": -1,
+			"unit": "kain"
+		},
+		{
+			"cost": 150,
+			"slot": -1,
+			"unit": "lena"
+		},
+		{
+			"cost": 150,
+			"slot": -1,
+			"unit": "sera"
+		},
+		{
+			"cost": 150,
+			"slot": -1,
+			"unit": "lucian"
+		},
+		{
+			"cost": 150,
+			"slot": -1,
+			"unit": "erin"
+		},
+		{
+			"cost": 150,
+			"slot": -1,
+			"unit": "guard"
+		},
+		{
+			"cost": 175,
+			"slot": -1,
+			"unit": "kain"
+		},
+		{
+			"cost": 175,
+			"slot": -1,
+			"unit": "kain"
+		},
+		{
+			"cost": 175,
+			"slot": -1,
+			"unit": "lena"
+		},
+		{
+			"cost": 175,
+			"slot": -1,
+			"unit": "lena"
+		},
+		{
+			"cost": 175,
+			"slot": -1,
+			"unit": "sera"
+		},
+		{
+			"cost": 175,
+			"slot": -1,
+			"unit": "sera"
+		},
+		{
+			"cost": 175,
+			"slot": -1,
+			"unit": "lucian"
+		},
+		{
+			"cost": 175,
+			"slot": -1,
+			"unit": "lucian"
+		},
+		{
+			"cost": 175,
+			"slot": -1,
+			"unit": "erin"
+		},
+		{
+			"cost": 175,
+			"slot": -1,
+			"unit": "erin"
+		},
+		{
+			"cost": 175,
+			"slot": -1,
+			"unit": "guard"
+		},
+		{
+			"cost": 175,
+			"slot": -1,
+			"unit": "guard"
+		},
+		{
+			"cost": 200,
+			"slot": -1,
+			"unit": "kain"
+		},
+		{
+			"cost": 200,
+			"slot": -1,
+			"unit": "kain"
+		},
+		{
+			"cost": 200,
+			"slot": -1,
+			"unit": "kain"
+		},
+		{
+			"cost": 200,
+			"slot": -1,
+			"unit": "lena"
+		},
+		{
+			"cost": 200,
+			"slot": -1,
+			"unit": "lena"
+		},
+		{
+			"cost": 200,
+			"slot": -1,
+			"unit": "lena"
+		},
+		{
+			"cost": 200,
+			"slot": -1,
+			"unit": "sera"
+		},
+		{
+			"cost": 200,
+			"slot": -1,
+			"unit": "sera"
+		},
+		{
+			"cost": 200,
+			"slot": -1,
+			"unit": "sera"
+		},
+		{
+			"cost": 200,
+			"slot": -1,
+			"unit": "lucian"
+		},
+		{
+			"cost": 200,
+			"slot": -1,
+			"unit": "lucian"
+		},
+		{
+			"cost": 200,
+			"slot": -1,
+			"unit": "lucian"
+		},
+		{
+			"cost": 200,
+			"slot": -1,
+			"unit": "erin"
+		},
+		{
+			"cost": 200,
+			"slot": -1,
+			"unit": "erin"
+		},
+		{
+			"cost": 200,
+			"slot": -1,
+			"unit": "erin"
+		},
+		{
+			"cost": 200,
+			"slot": -1,
+			"unit": "guard"
+		},
+		{
+			"cost": 200,
+			"slot": -1,
+			"unit": "guard"
+		},
+		{
+			"cost": 200,
+			"slot": -1,
+			"unit": "guard"
+		},
+		{
+			"cost": 225,
+			"slot": -1,
+			"unit": "kain"
+		},
+		{
+			"cost": 225,
+			"slot": -1,
+			"unit": "kain"
+		},
+		{
+			"cost": 225,
+			"slot": -1,
+			"unit": "kain"
+		},
+		{
+			"cost": 225,
+			"slot": -1,
+			"unit": "lena"
+		},
+		{
+			"cost": 225,
+			"slot": -1,
+			"unit": "lena"
+		},
+		{
+			"cost": 225,
+			"slot": -1,
+			"unit": "lena"
+		},
+		{
+			"cost": 225,
+			"slot": -1,
+			"unit": "sera"
+		},
+		{
+			"cost": 225,
+			"slot": -1,
+			"unit": "sera"
+		},
+		{
+			"cost": 225,
+			"slot": -1,
+			"unit": "sera"
+		},
+		{
+			"cost": 225,
+			"slot": -1,
+			"unit": "lucian"
+		},
+		{
+			"cost": 225,
+			"slot": -1,
+			"unit": "lucian"
+		},
+		{
+			"cost": 225,
+			"slot": -1,
+			"unit": "lucian"
+		},
+		{
+			"cost": 225,
+			"slot": -1,
+			"unit": "erin"
+		},
+		{
+			"cost": 225,
+			"slot": -1,
+			"unit": "erin"
+		},
+		{
+			"cost": 225,
+			"slot": -1,
+			"unit": "erin"
+		},
+		{
+			"cost": 225,
+			"slot": -1,
+			"unit": "guard"
+		},
+		{
+			"cost": 225,
+			"slot": -1,
+			"unit": "guard"
+		},
+		{
+			"cost": 225,
+			"slot": -1,
+			"unit": "guard"
+		},
+		{
+			"cost": 250,
+			"slot": -1,
+			"unit": "kain"
+		},
+		{
+			"cost": 250,
+			"slot": -1,
+			"unit": "kain"
+		},
+		{
+			"cost": 250,
+			"slot": -1,
+			"unit": "kain"
+		},
+		{
+			"cost": 250,
+			"slot": -1,
+			"unit": "lena"
+		},
+		{
+			"cost": 250,
+			"slot": -1,
+			"unit": "lena"
+		},
+		{
+			"cost": 250,
+			"slot": -1,
+			"unit": "lena"
+		},
+		{
+			"cost": 250,
+			"slot": -1,
+			"unit": "sera"
+		},
+		{
+			"cost": 250,
+			"slot": -1,
+			"unit": "sera"
+		},
+		{
+			"cost": 250,
+			"slot": -1,
+			"unit": "sera"
+		},
+		{
+			"cost": 250,
+			"slot": -1,
+			"unit": "lucian"
+		},
+		{
+			"cost": 250,
+			"slot": -1,
+			"unit": "lucian"
+		},
+		{
+			"cost": 250,
+			"slot": -1,
+			"unit": "lucian"
+		},
+		{
+			"cost": 250,
+			"slot": -1,
+			"unit": "erin"
+		},
+		{
+			"cost": 250,
+			"slot": -1,
+			"unit": "erin"
+		},
+		{
+			"cost": 250,
+			"slot": -1,
+			"unit": "erin"
+		},
+		{
+			"cost": 250,
+			"slot": -1,
+			"unit": "guard"
+		},
+		{
+			"cost": 250,
+			"slot": -1,
+			"unit": "guard"
+		},
+		{
+			"cost": 250,
+			"slot": -1,
+			"unit": "guard"
+		},
+		{
+			"cost": 275,
+			"slot": -1,
+			"unit": "kain"
+		},
+		{
+			"cost": 275,
+			"slot": -1,
+			"unit": "kain"
+		},
+		{
+			"cost": 275,
+			"slot": -1,
+			"unit": "kain"
+		},
+		{
+			"cost": 275,
+			"slot": -1,
+			"unit": "kain"
+		},
+		{
+			"cost": 275,
+			"slot": -1,
+			"unit": "lena"
+		},
+		{
+			"cost": 275,
+			"slot": -1,
+			"unit": "lena"
+		},
+		{
+			"cost": 275,
+			"slot": -1,
+			"unit": "lena"
+		},
+		{
+			"cost": 275,
+			"slot": -1,
+			"unit": "lena"
+		},
+		{
+			"cost": 275,
+			"slot": -1,
+			"unit": "sera"
+		},
+		{
+			"cost": 275,
+			"slot": -1,
+			"unit": "sera"
+		},
+		{
+			"cost": 275,
+			"slot": -1,
+			"unit": "sera"
+		},
+		{
+			"cost": 275,
+			"slot": -1,
+			"unit": "sera"
+		},
+		{
+			"cost": 275,
+			"slot": -1,
+			"unit": "lucian"
+		},
+		{
+			"cost": 210,
+			"slot": 1,
+			"unit": "lucian"
+		},
+		{
+			"cost": 270,
+			"slot": 1,
+			"unit": "lucian"
+		},
+		{
+			"cost": 330,
+			"slot": 1,
+			"unit": "lucian"
+		},
+		{
+			"cost": 210,
+			"slot": 1,
+			"unit": "erin"
+		},
+		{
+			"cost": 270,
+			"slot": 1,
+			"unit": "erin"
+		},
+		{
+			"cost": 330,
+			"slot": 1,
+			"unit": "erin"
+		},
+		{
+			"cost": 210,
+			"slot": 1,
+			"unit": "guard"
+		},
+		{
+			"cost": 270,
+			"slot": 1,
+			"unit": "guard"
+		},
+		{
+			"cost": 330,
+			"slot": 1,
+			"unit": "guard"
+		},
+		{
+			"cost": 220,
+			"slot": 1,
+			"unit": "lena"
+		},
+		{
+			"cost": 280,
+			"slot": 1,
+			"unit": "lena"
+		},
+		{
+			"cost": 340,
+			"slot": 1,
+			"unit": "lena"
+		},
+		{
+			"cost": 220,
+			"slot": 1,
+			"unit": "sera"
+		},
+		{
+			"cost": 280,
+			"slot": 1,
+			"unit": "sera"
+		},
+		{
+			"cost": 340,
+			"slot": 1,
+			"unit": "sera"
+		},
+		{
+			"cost": 310,
+			"slot": 2,
+			"unit": "erin"
+		},
+		{
+			"cost": 400,
+			"slot": 2,
+			"unit": "erin"
+		},
+		{
+			"cost": 490,
+			"slot": 2,
+			"unit": "erin"
+		},
+		{
+			"cost": 330,
+			"slot": 2,
+			"unit": "kain"
+		},
+		{
+			"cost": 420,
+			"slot": 2,
+			"unit": "kain"
+		},
+		{
+			"cost": 510,
+			"slot": 2,
+			"unit": "kain"
+		},
+		{
+			"cost": 330,
+			"slot": 2,
+			"unit": "lena"
+		},
+		{
+			"cost": 420,
+			"slot": 2,
+			"unit": "lena"
+		},
+		{
+			"cost": 510,
+			"slot": 2,
+			"unit": "lena"
+		},
+		{
+			"cost": 330,
+			"slot": 2,
+			"unit": "sera"
+		},
+		{
+			"cost": 420,
+			"slot": 2,
+			"unit": "sera"
+		},
+		{
+			"cost": 510,
+			"slot": 2,
+			"unit": "sera"
+		}
+	],
+	"seed": 1000
+}

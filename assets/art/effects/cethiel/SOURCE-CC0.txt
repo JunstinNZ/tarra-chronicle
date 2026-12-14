@@ -1,0 +1,11 @@
+Weapon Slash - Effect by Cethiel
+Source: https://opengameart.org/content/weapon-slash-effect
+Archive: https://opengameart.org/sites/default/files/Classic.zip
+License: CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Downloaded 2026-10-21. Original PNGs unchanged.
+Classic variant 1 (frames 01-06): sword sweep.
+Classic variant 2 (frames 07-12): axe sweep plus runtime impact ripple.
+Classic variant 5 (frames 25-30): bow piercing streak, rotated/moved at runtime.
+These are effect animations, not new unit/weapon artwork.
+Exact hashes: docs/art/link_weapons_20261021_manifest.json

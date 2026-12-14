@@ -1,0 +1,18 @@
+Fire01.png by Soluna Software
+Source page: https://opengameart.org/content/lots-of-game-effects
+Original file: https://opengameart.org/sites/default/files/Fire01.png
+License: CC0 1.0 Universal
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Author states that attribution is not required. Courtesy credit retained here.
+Downloaded 2026-10-21, original PNG unchanged.
+SHA256: CEE47A14971D54AB3A1F8EA1806E6F807FF9AAE1DD62E6A6C7EDE61EFD92C8C0
+Layout: 1024x1024 RGBA, eight columns by four rows, 128x256 pixels per frame.
+Runtime uses 32 row-major frames, scaled and faded without source image editing.
+
+Effect47.png (water splash) and Effect95.png (healing ring), Soluna Software.
+Source: https://opengameart.org/content/explosion-effects-and-more
+Original files: https://opengameart.org/sites/default/files/Effect47.png and https://opengameart.org/sites/default/files/Effect95.png
+CC0 selected from the page's offered licenses; author explicitly changed to CC0 in a dated comment. No attribution required; courtesy credit retained.
+Downloaded 2026-10-21; both original sheets unchanged, 512x512 RGBA, 4x4 frames of 128x128.
+Hashes: docs/art/link_magic_20261021_manifest.json
+

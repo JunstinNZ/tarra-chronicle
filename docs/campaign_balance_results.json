@@ -1,0 +1,57 @@
+[
+  {
+    "boss_hp": 538,
+    "expected_clear_level": 3,
+    "optimized_pincers": [
+      6,
+      6,
+      6
+    ],
+    "party_level": 2,
+    "stage": 1
+  },
+  {
+    "boss_hp": 979,
+    "expected_clear_level": 6,
+    "optimized_pincers": [
+      5,
+      5,
+      5
+    ],
+    "party_level": 4,
+    "stage": 2
+  },
+  {
+    "boss_hp": 1248,
+    "expected_clear_level": 7,
+    "optimized_pincers": [
+      6,
+      6,
+      6
+    ],
+    "party_level": 6,
+    "stage": 3
+  },
+  {
+    "boss_hp": 1582,
+    "expected_clear_level": 9,
+    "optimized_pincers": [
+      6,
+      7,
+      6
+    ],
+    "party_level": 8,
+    "stage": 4
+  },
+  {
+    "boss_hp": 1997,
+    "expected_clear_level": 11,
+    "optimized_pincers": [
+      8,
+      8,
+      7
+    ],
+    "party_level": 10,
+    "stage": 5
+  }
+]

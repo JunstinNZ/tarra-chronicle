@@ -1,0 +1,231 @@
+[gd_scene format=3 uid="uid://cm546ty4w4n63"]
+
+[ext_resource type="Texture2D" uid="uid://dg2tmrvwm7i2k" path="res://assets/art/title_20261206/party_title_v3.png" id="background"]
+[ext_resource type="FontVariation" uid="uid://c02s1jwo48wkb" path="res://assets/ui/themes/body_font.tres" id="body_font"]
+[ext_resource type="FontVariation" uid="uid://dmdmk14fd5cr5" path="res://assets/ui/themes/heading_font.tres" id="heading"]
+[ext_resource type="AudioStream" uid="uid://ctduihiq22x2t" path="res://assets/audio/piano/forget_me_not.ogg" id="piano_music"]
+[ext_resource type="Script" uid="uid://cyusk7vvc5x0s" path="res://scripts/flow/title_screen.gd" id="script"]
+
+[sub_resource type="StyleBoxFlat" id="Hover"]
+bg_color = Color(0.17, 0.27, 0.28, 0.98)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.94, 0.83, 0.56, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="Button"]
+bg_color = Color(0.045, 0.085, 0.09, 0.92)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.73, 0.62, 0.4, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="Theme" id="FlowTheme"]
+default_font = ExtResource("body_font")
+default_font_size = 24
+Button/colors/font_color = Color(0.96, 0.92, 0.82, 1)
+Button/styles/focus = SubResource("Hover")
+Button/styles/hover = SubResource("Hover")
+Button/styles/normal = SubResource("Button")
+Button/styles/pressed = SubResource("Hover")
+Label/colors/font_color = Color(0.96, 0.92, 0.82, 1)
+
+[sub_resource type="StyleBoxFlat" id="ConfirmPanel"]
+content_margin_left = 28.0
+content_margin_top = 28.0
+content_margin_right = 28.0
+content_margin_bottom = 28.0
+bg_color = Color(0.035, 0.065, 0.075, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.73, 0.62, 0.4, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="TitleScreen" type="Control" unique_id=2030222704]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("FlowTheme")
+script = ExtResource("script")
+
+[node name="Backdrop" type="ColorRect" parent="." unique_id=201727013]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.025, 0.04, 0.04, 1)
+
+[node name="Background" type="TextureRect" parent="." unique_id=801671148]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("background")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Shade" type="ColorRect" parent="." unique_id=1603370121]
+layout_mode = 1
+mouse_filter = 2
+color = Color(0.012, 0.028, 0.04, 0.78)
+
+[node name="Margin" type="Control" parent="." unique_id=1221948438]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Center" type="Control" parent="Margin" unique_id=1063056959]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Menu" type="Control" parent="Margin/Center" unique_id=1543417158]
+anchors_preset = 0
+size_flags_horizontal = 3
+
+[node name="Title" type="Label" parent="Margin/Center/Menu" unique_id=375571534]
+visible = false
+layout_mode = 0
+theme_override_fonts/font = ExtResource("heading")
+theme_override_font_sizes/font_size = 46
+text = "TARRA
+CHRONICLE"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="Margin/Center/Menu" unique_id=1568436451]
+visible = false
+layout_mode = 0
+theme_override_font_sizes/font_size = 20
+text = "Echoes of the Broken Seal"
+horizontal_alignment = 1
+
+[node name="Progress" type="Label" parent="Margin/Center/Menu" unique_id=1058516671]
+layout_mode = 0
+theme_override_font_sizes/font_size = 18
+text = "A new journey awaits."
+horizontal_alignment = 1
+
+[node name="Continue" type="Button" parent="Margin/Center/Menu" unique_id=296306827]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 0
+text = "Continue"
+
+[node name="NewGame" type="Button" parent="Margin/Center/Menu" unique_id=381096351]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 0
+text = "New Game"
+
+[node name="Tutorial" type="Button" parent="Margin/Center/Menu" unique_id=1762774396]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 0
+text = "Tutorial"
+
+[node name="Language" type="Button" parent="Margin/Center/Menu" unique_id=410431297]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 0
+text = "Language · English"
+
+[node name="Quit" type="Button" parent="Margin/Center/Menu" unique_id=1015966070]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 0
+text = "Quit"
+
+[node name="Confirm" type="Control" parent="." unique_id=2034411796]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="Confirm" unique_id=333738275]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.005, 0.015, 0.02, 0.82)
+
+[node name="Center" type="CenterContainer" parent="Confirm" unique_id=206899097]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Panel" type="PanelContainer" parent="Confirm/Center" unique_id=2042725754]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("ConfirmPanel")
+
+[node name="Body" type="VBoxContainer" parent="Confirm/Center/Panel" unique_id=576898733]
+layout_mode = 2
+theme_override_constants/separation = 22
+
+[node name="Title" type="Label" parent="Confirm/Center/Panel/Body" unique_id=1127626049]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "New Game"
+horizontal_alignment = 1
+
+[node name="Message" type="Label" parent="Confirm/Center/Panel/Body" unique_id=1879268464]
+layout_mode = 2
+theme_override_constants/line_spacing = 5
+theme_override_font_sizes/font_size = 26
+text = "Start a new journey? This replaces saved levels and stage progress."
+autowrap_mode = 3
+
+[node name="Start" type="Button" parent="Confirm/Center/Panel/Body" unique_id=260891279]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+focus_next = NodePath("../Cancel")
+focus_previous = NodePath("../Cancel")
+theme_override_font_sizes/font_size = 28
+text = "Start New Journey"
+
+[node name="Cancel" type="Button" parent="Confirm/Center/Panel/Body" unique_id=2026862109]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+focus_next = NodePath("../Start")
+focus_previous = NodePath("../Start")
+theme_override_font_sizes/font_size = 28
+text = "Cancel"
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1765639794]
+stream = ExtResource("piano_music")
+bus = &"Music"

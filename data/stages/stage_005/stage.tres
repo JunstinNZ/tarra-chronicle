@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="StageDefinition" format=3]
+[ext_resource type="Texture2D" path="res://assets/art/campaign_20261019/hexroot_sanctum.png" id="background"]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="s"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/stages/stage_005/waves/wave_01.tres" id="w0"]
+[ext_resource type="Resource" path="res://data/stages/stage_005/waves/wave_02.tres" id="w1"]
+[ext_resource type="Resource" path="res://data/stages/stage_005/waves/wave_03.tres" id="w2"]
+[ext_resource type="Resource" path="res://data/stages/stage_005/waves/wave_04.tres" id="w3"]
+[ext_resource type="Resource" path="res://data/stages/stage_005/waves/wave_05.tres" id="w4"]
+[resource]
+script = ExtResource("s")
+stage_key = &"stage_005"
+stage_number = 5
+display_name = "Hexroot Sanctum"
+recommended_level = 9
+victory_title = "Stage 5 Clear"
+victory_message = "The Goblin Mage King has fallen!"
+waves = Array[ExtResource("w")]([ExtResource("w0"), ExtResource("w1"), ExtResource("w2"), ExtResource("w3"), ExtResource("w4")])
+
+background = ExtResource("background")
+
+story_pages = PackedStringArray("The Goblin Mage King's command reached for the six travelers. Their resonance held: each voice answering freely, none drowning out another.\n\nKain: \"We fight together because we choose to.\"\n\nThe stolen seal slipped from the mage's hands.", "Walter tended the fallen goblins while Garr quieted the seal. The mage, freed from its whisper, could only watch the people he had tried to save.\n\nGarr: \"A bond shares a burden. It does not become a chain.\"", "By dawn, the valley bell had fallen silent. Five roads were safe again, but faint cracks still crossed the seal's heart.\n\nThat night, black thorns split the soil beyond the eastern woods. Far away, the bell rang once more.\n\nGarr: \"The crack did not close. It is spreading. We follow it.\"")

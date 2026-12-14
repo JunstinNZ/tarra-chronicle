@@ -1,0 +1,1452 @@
+# Tarra Chronicle. English lookup keys remain unchanged.
+msgid ""
+msgstr ""
+"Language: pt_BR\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "PAUSED"
+msgstr "PAUSADO"
+
+msgid "Battle Log"
+msgstr "Registro de batalha"
+
+msgid "Options"
+msgstr "Opções"
+
+msgid "Audio"
+msgstr "Áudio"
+
+msgid "Help"
+msgstr "Ajuda"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Music Volume"
+msgstr "Volume da música"
+
+msgid "Sound Effects Volume"
+msgstr "Volume dos efeitos"
+
+msgid "Changes apply immediately and save automatically."
+msgstr "As alterações são aplicadas na hora e salvas automaticamente."
+
+msgid "Language, audio settings and battle logs save automatically."
+msgstr "O idioma, o áudio e os registros são salvos automaticamente."
+
+msgid "Copy Battle Log"
+msgstr "Copiar registro"
+
+msgid "Restart Battle"
+msgstr "Reiniciar batalha"
+
+msgid "Resume / Esc"
+msgstr "Continuar / Esc"
+
+msgid "Pause / Escape"
+msgstr "Pausar / Escape"
+
+msgid "Combat speed: 1x / 2x (movement time stays 6 seconds)"
+msgstr "Velocidade: 1x / 2x (o movimento continua durando 6 segundos)"
+
+msgid "MOVE"
+msgstr "MOVER"
+
+msgid "PINCER / LINK"
+msgstr "PINÇA / ELO"
+
+msgid "ROLE BASIC ACTIONS"
+msgstr "AÇÕES BÁSICAS POR CLASSE"
+
+msgid "AFFINITIES"
+msgstr "AFINIDADES"
+
+msgid "Use the top-right 1x/2x button to change combat playback speed; movement still lasts 6 seconds. While dragging, cyan cells show basic attack range, green cells healing range, and green arrows Linker connections. Enemy actions show red range cells before landing. Drag an ally to reposition your party. Moving through allies swaps their positions. The 6-second timer starts on the first move. Release to finish."
+msgstr "Use o botão 1x/2x no canto superior direito para mudar a velocidade; o movimento dura 6 segundos. Ao arrastar, casas ciano indicam ataques básicos, verdes indicam cura e setas verdes indicam conexões de elo. Os inimigos avisam com casas vermelhas antes de atacar. Arraste um aliado para reorganizar o grupo. Passar por outro aliado troca suas posições. O tempo começa no primeiro movimento; solte para terminar."
+
+msgid "Place two allies on opposite sides of an enemy to attack. Allies in a straight line from either attacker can join the chain, even across empty cells. Enemies block links. Count Linkers separately for each Attacker; exclude both Attackers and the opposite side. A Linker uses its owning Attacker's count. 1 extra link unlocks skill 1; 2 unlock skills 1 and 2; 3+ unlock all three. Unlocks are cumulative, and existing skill conditions still apply. Without extra links, no active link skill is used. Equipped role skill 1 is centered on the caster's assigned Attacker, using caster stats. Holy heals the Attacker and its adjacent cross, plus a separate cross around the caster; overlapping zones heal twice."
+msgstr "Coloque dois aliados em lados opostos do inimigo para atacar em pinça. Aliados alinhados com cada atacante podem formar elos mesmo através de casas vazias; inimigos bloqueiam a conexão. Conte os vinculadores de cada atacante separadamente, sem incluir os dois atacantes nem o lado oposto. Cada vinculador usa a contagem de seu atacante. Um elo extra libera a habilidade 1; dois, as habilidades 1 e 2; três ou mais, as três. As liberações são cumulativas e mantêm seus requisitos. Sem elos extras, habilidades de elo ativas não são usadas. A habilidade de classe 1 se centra no atacante designado e usa os atributos do conjurador. Sagrado cura o atacante e sua cruz adjacente, além de uma cruz ao redor do conjurador; áreas sobrepostas curam duas vezes."
+
+msgid "Basic actions are centered on each unit, not the pincered enemy. Sword: up/down 2 each. Axe: left/right 2 each. Bow: four directions 1 each. Fire: up/down 2 each (magic). Water: left/right 2 each (magic). Lightning: four directions 1 each (magic). Holy: four directions 2 each (healing, MATK x1.0, no self-heal). Only units within these patterns are affected. Only allied Attackers (the two direct pincer units) use basic actions; Linkers use link skills only. Enemy attackers act independently on their countdown, without a pincer partner or Linker. No link slot is used."
+msgstr "As ações básicas se centram em cada unidade, não no inimigo cercado. Espada: 2 casas acima e abaixo. Machado: 2 à esquerda e à direita. Arco: 1 nas quatro direções. Fogo: 2 acima e abaixo (magia). Água: 2 à esquerda e à direita (magia). Raio: 1 nas quatro direções (magia). Sagrado: cura 2 nas quatro direções (MATK x1.0, sem autocura). Só afeta unidades dentro do padrão. Apenas os dois atacantes aliados usam ações básicas; vinculadores usam apenas habilidades de elo. Os inimigos agem sozinhos conforme sua contagem, sem parceiro nem vinculador. Não ocupa espaço de habilidade."
+
+msgid "Follow the arrows for x1.5 damage. Reverse the arrows for x0.5 damage. Other matchups are neutral (x1.0). Holy and healing are excluded."
+msgstr "Siga as setas para causar x1.5 de dano; no sentido inverso, x0.5. Outras combinações são neutras (x1.0). Sagrado e cura ficam de fora."
+
+msgid "ARROW: STRONG x1.5  |  REVERSE: WEAK x0.5"
+msgstr "SETA: FORTE x1.5 | INVERSO: FRACO x0.5"
+
+msgid "Holy: neutral"
+msgstr "Sagrado: neutro"
+
+msgid "WEAPONS"
+msgstr "ARMAS"
+
+msgid "MAGIC"
+msgstr "MAGIA"
+
+msgid "Sword"
+msgstr "Espada"
+
+msgid "Axe"
+msgstr "Machado"
+
+msgid "Bow"
+msgstr "Arco"
+
+msgid "Fire"
+msgstr "Fogo"
+
+msgid "Water"
+msgstr "Água"
+
+msgid "Lightning"
+msgstr "Raio"
+
+msgid "Holy"
+msgstr "Sagrado"
+
+msgid "None"
+msgstr "Nenhum"
+
+msgid "Unknown"
+msgstr "Desconhecido"
+
+msgid "WAVE %02d"
+msgstr "ONDA %02d"
+
+msgid "TURN %02d /"
+msgstr "TURNO %02d /"
+
+msgid "DONE"
+msgstr "PRONTO"
+
+msgid "WAIT"
+msgstr "AGUARDE"
+
+msgid "%.1fs"
+msgstr "%.1fs"
+
+msgid "Incoming: %s"
+msgstr "Iminente: %s"
+
+msgid "DEFEAT"
+msgstr "DERROTA"
+
+msgid "VICTORY"
+msgstr "VITÓRIA"
+
+msgid "Ashen Ruins"
+msgstr "Ruínas das Cinzas"
+
+msgid "Fallen Halls"
+msgstr "Salões Caídos"
+
+msgid "Gate of the Dead"
+msgstr "Portão dos Mortos"
+
+msgid "Dragon's Lair"
+msgstr "Covil do Dragão"
+
+msgid "Argon, the Ember Dragon"
+msgstr "Argon, o Dragão das Brasas"
+
+msgid "Kain"
+msgstr "Kain"
+
+msgid "Lena"
+msgstr "Lena"
+
+msgid "Walter"
+msgstr "Walter"
+
+msgid "Lucian"
+msgstr "Lucian"
+
+msgid "Erin"
+msgstr "Erin"
+
+msgid "Garr"
+msgstr "Garr"
+
+msgid "Ashen Soldier"
+msgstr "Soldado das Cinzas"
+
+msgid "Undead Sentinel"
+msgstr "Sentinela morto-vivo"
+
+msgid "Ruins Archer"
+msgstr "Arqueiro das Ruínas"
+
+msgid "Flash Slash"
+msgstr "Corte relâmpago"
+
+msgid "Axe Cleave"
+msgstr "Fenda do machado"
+
+msgid "Wind Arrow"
+msgstr "Flecha do vento"
+
+msgid "Flame Burst"
+msgstr "Explosão flamejante"
+
+msgid "Water Pulse"
+msgstr "Pulso aquático"
+
+msgid "Thunderbolt"
+msgstr "Relâmpago"
+
+msgid "Healing Prayer"
+msgstr "Prece de cura"
+
+msgid "Extend Chain"
+msgstr "Estender elo"
+
+msgid "Fire Burst"
+msgstr "Explosão de fogo"
+
+msgid "Fire Wave"
+msgstr "Onda de fogo"
+
+msgid "Water Wave"
+msgstr "Onda de água"
+
+msgid "Water Burst"
+msgstr "Explosão de água"
+
+msgid "Lightning Burst"
+msgstr "Explosão elétrica"
+
+msgid "Lightning Wave"
+msgstr "Onda elétrica"
+
+msgid "Holy Restore"
+msgstr "Restauração sagrada"
+
+msgid "Heal All"
+msgstr "Curar todos"
+
+msgid "Focused Strike"
+msgstr "Golpe concentrado"
+
+msgid "Sweeping Strike"
+msgstr "Golpe de varredura"
+
+msgid "Shield Bash"
+msgstr "Golpe de escudo"
+
+msgid "Piercing Spear"
+msgstr "Lança perfurante"
+
+msgid "Rend"
+msgstr "Dilacerar"
+
+msgid "Reaper's Strike"
+msgstr "Golpe do ceifador"
+
+msgid "Ember Flame"
+msgstr "Chama das brasas"
+
+msgid "U N I T   D E T A I L S"
+msgstr "DETALHES DA UNIDADE"
+
+msgid "STATS"
+msgstr "ATRIBUTOS"
+
+msgid "SKILLS  /  SELECT TO INSPECT"
+msgstr "HABILIDADES / SELECIONE"
+
+msgid "HP"
+msgstr "HP"
+
+msgid "ATK"
+msgstr "ATK"
+
+msgid "DEF"
+msgstr "DEF"
+
+msgid "MATK"
+msgstr "MATK"
+
+msgid "MDEF"
+msgstr "MDEF"
+
+msgid "Back to Battle"
+msgstr "Voltar à batalha"
+
+msgid "ALLY"
+msgstr "ALIADO"
+
+msgid "ENEMY"
+msgstr "INIMIGO"
+
+msgid "1 tile"
+msgstr "1 casa"
+
+msgid "%d × %d tiles"
+msgstr "%d × %d casas"
+
+msgid "Knocked out"
+msgstr "Fora de combate"
+
+msgid "Weapon: %s · Element: %s"
+msgstr "Arma: %s · Elemento: %s"
+
+msgid "Link Skill %d (%d+ extra links)\n"
+msgstr "Habilidade de elo %d (%d+ elos extras)\n"
+
+msgid "No equipped skills."
+msgstr "Sem habilidades equipadas."
+
+msgid "Skill Details"
+msgstr "Detalhes da habilidade"
+
+msgid "Select a skill above to see its effect and activation conditions."
+msgstr "Selecione uma habilidade para ver seu efeito e requisitos."
+
+msgid "Stored skill: enemy activation is not enabled.\n\n"
+msgstr "Habilidade armazenada: a ativação inimiga não está habilitada.\n\n"
+
+msgid "No skill assigned to this slot. Never activates and has no effect."
+msgstr "Este espaço não tem habilidade. Nunca ativa nem produz efeitos."
+
+msgid "%s\nEmpty slot"
+msgstr "%s\nEspaço vazio"
+
+msgid "No skill assigned; never activates"
+msgstr "Sem habilidade; nunca ativa"
+
+msgid "Passive"
+msgstr "Passiva"
+
+msgid "Pincer"
+msgstr "Pinça"
+
+msgid "Chain"
+msgstr "Elo"
+
+msgid "Equip"
+msgstr "Equipar"
+
+msgid "View skill details"
+msgstr "Ver detalhes da habilidade"
+
+msgid "%d LINK"
+msgstr "%d ELOS"
+
+msgid "up/down"
+msgstr "acima/abaixo"
+
+msgid "left/right"
+msgstr "esquerda/direita"
+
+msgid "up/down/left/right"
+msgstr "acima/abaixo/esquerda/direita"
+
+msgid "targets %s %d tile(s) each from the linked Attacker"
+msgstr "afeta %s, %d casa(s) por direção a partir do atacante vinculado"
+
+msgid ", including that Attacker"
+msgstr ", incluindo esse atacante"
+
+msgid "; also allies up/down/left/right %d tile(s) each from the caster. Each zone applies separately, including overlap"
+msgstr "; também aliados em cruz a %d casa(s) do conjurador. Cada área é aplicada separadamente, inclusive quando se sobrepõe"
+
+msgid ". Range is centered on the assigned Attacker; power uses the caster's stats"
+msgstr ". A área se centra no atacante designado; o poder usa os atributos do conjurador"
+
+msgid "pincered enemies"
+msgstr "inimigos presos na pinça"
+
+msgid "members of this chain"
+msgstr "membros deste elo"
+
+msgid "all living allies"
+msgstr "todos os aliados vivos"
+
+msgid "all enemies"
+msgstr "todos os inimigos"
+
+msgid "the caster"
+msgstr "o conjurador"
+
+msgid "pincered enemies and nearby enemies"
+msgstr "inimigos presos e próximos"
+
+msgid "pincered rows and the rows beside them"
+msgstr "linhas da pinça e linhas adjacentes"
+
+msgid "pincered columns and the columns beside them"
+msgstr "colunas da pinça e colunas adjacentes"
+
+msgid "Pincer only: activates when this unit directly pincers an enemy."
+msgstr "Somente pinça: ativa quando esta unidade participa diretamente da pinça."
+
+msgid "Chain: can activate while pincering or joining a chain."
+msgstr "Elo: pode ativar ao atacar em pinça ou participar de um elo."
+
+msgid "Equip: always active while this unit is alive."
+msgstr "Equipamento: sempre ativo enquanto esta unidade estiver viva."
+
+msgid " Activation chance: %d%%."
+msgstr " Chance de ativação: %d%%."
+
+msgid " Requires at least %d participants (including pincer leaders)."
+msgstr " Requer pelo menos %d participantes, incluindo os atacantes."
+
+msgid " Caster HP: %.0f%% to %.0f%%."
+msgstr " HP do conjurador: de %.0f%% a %.0f%%."
+
+msgid " Allies only."
+msgstr " Somente aliados."
+
+msgid "Deal ×%.1f physical damage to %s. Uses ATK against DEF."
+msgstr "Causa ×%.1f de dano físico a %s. Usa ATK contra DEF."
+
+msgid "Deal ×%.1f magic damage to %s. Uses MATK against MDEF."
+msgstr "Causa ×%.1f de dano mágico a %s. Usa MATK contra MDEF."
+
+msgid "Restore HP to %s. Healing scales with MATK (×%.1f), up to %d HP per target."
+msgstr "Restaura HP de %s com base em MATK (×%.1f), até %d HP por alvo."
+
+msgid "Extend this side of the chain through the holder and later participants. Enemies and obstacles still block links."
+msgstr "Estende este lado do elo através do portador e dos participantes seguintes. Inimigos e obstáculos continuam bloqueando a conexão."
+
+msgid " Element: %s."
+msgstr " Elemento: %s."
+
+msgid "caster's weapon"
+msgstr "a arma do conjurador"
+
+msgid " Weapon: %s. Advantage ×1.5; disadvantage ×0.5."
+msgstr " Arma: %s. Vantagem ×1.5; desvantagem ×0.5."
+
+msgid " Elemental advantage ×1.5; disadvantage ×0.5. Holy is neutral."
+msgstr " Vantagem elemental ×1.5; desvantagem ×0.5. Sagrado é neutro."
+
+msgid " Passive chain extension is evaluated while building links, before active slot gates."
+msgstr " A extensão passiva é avaliada ao formar elos, antes de liberar os espaços ativos."
+
+msgid "\n\nSlot gates count only Linkers assigned to this Attacker: 1 unlocks slot 1; 2 unlock slots 1-2; 3+ unlock all three. Attackers and the opposite side are excluded. A Linker uses its owning Attacker's count. Existing conditions still apply."
+msgstr "\n\nSó contam os vinculadores designados a este atacante: um libera o espaço 1; dois, os espaços 1-2; três ou mais, os três. Atacantes e o lado oposto ficam de fora. Cada vinculador usa a contagem de seu atacante. Os demais requisitos continuam valendo."
+
+msgid "Basic Action (No Slot)"
+msgstr "Ação básica (sem espaço)"
+
+msgid "Action Countdown"
+msgstr "Contagem de ação"
+
+msgid "Stored Link Skills"
+msgstr "Habilidades de elo armazenadas"
+
+msgid "Acts in %d enemy phase(s), then repeats every %d phase(s)."
+msgstr "Age em %d fase(s) inimiga(s) e depois a cada %d fase(s)."
+
+msgid "Three skill slots are editable in the content library. Enemy skill activation is not enabled; this enemy still uses its ordinary attack only."
+msgstr "Os três espaços são editáveis na biblioteca. Habilidades inimigas ainda não estão habilitadas; este inimigo usa apenas seu ataque normal."
+
+msgid "Flame · 2 Columns"
+msgstr "Chama · 2 colunas"
+
+msgid "Flame · 2 Rows"
+msgstr "Chama · 2 linhas"
+
+msgid "Meteor · Entire Board"
+msgstr "Meteoro · Todo o tabuleiro"
+
+msgid "On odd-numbered turns, deals %d base damage before elemental affinity to allies in the two columns occupied by this boss. The highlighted cells show the next attack."
+msgstr "Em turnos ímpares, causa %d de dano base antes das afinidades aos aliados nas duas colunas que ocupa. As casas destacadas mostram o próximo ataque."
+
+msgid "On even-numbered turns, deals %d base damage before elemental affinity to allies in the two rows occupied by this boss. Attacks before moving."
+msgstr "Em turnos pares, causa %d de dano base antes das afinidades aos aliados nas duas linhas que ocupa. Ataca antes de se mover."
+
+msgid "Below half HP, every third turn deals %d base damage before elemental affinity to all allies on the board. Next attack: %s."
+msgstr "Com menos da metade do HP, a cada terceiro turno causa %d de dano base antes das afinidades a todos os aliados. Próximo ataque: %s."
+
+msgid "up/down 2 tiles each"
+msgstr "2 casas acima e abaixo"
+
+msgid "left/right 2 tiles each"
+msgstr "2 casas à esquerda e à direita"
+
+msgid "up/down/left/right 1 tile each"
+msgstr "1 casa nas quatro direções"
+
+msgid "up/down/left/right 2 tiles each"
+msgstr "2 casas nas quatro direções"
+
+msgid "Physical damage: ATK against DEF."
+msgstr "Dano físico: ATK contra DEF."
+
+msgid "%s magic damage: MATK against MDEF."
+msgstr "Dano mágico de %s: MATK contra MDEF."
+
+msgid "Restore nearby allies by MATK x1.0 (no self-heal)."
+msgstr "Cura aliados próximos com MATK x1.0 (sem autocura)."
+
+msgid "Centered on this unit: %s. %s Uses no link skill slot. Only allied Attackers (the two direct pincer units) use basic actions; Linkers use link skills only. Enemy attackers act independently on their countdown and need neither a pincer partner nor a Linker. Targets outside this pattern are not hit, even if pincered. Each target is affected once per action; units do not block the area."
+msgstr "Centrada nesta unidade: %s. %s Não ocupa espaço de elo. Apenas os dois atacantes aliados usam ações básicas; vinculadores usam apenas habilidades de elo. Os inimigos agem sozinhos conforme sua contagem, sem parceiro nem vinculador. Alvos fora do padrão não são atingidos, mesmo presos na pinça. Cada alvo é afetado uma vez por ação; unidades não bloqueiam a área."
+
+msgid "Damage and healing show HP before -> after."
+msgstr "Dano e cura mostram o HP antes e depois."
+
+msgid "STAGE %02d / WAVE %02d / TURN %02d"
+msgstr "FASE %02d / ONDA %02d / TURNO %02d"
+
+msgid "[Undone] "
+msgstr "[Desfeito] "
+
+msgid "Battle restarted."
+msgstr "Batalha reiniciada."
+
+msgid " Boss practice."
+msgstr " Treino de chefe."
+
+msgid "Wave begins: %s."
+msgstr "A onda começa: %s."
+
+msgid "\nYOUR ATTACKS"
+msgstr "\nSEUS ATAQUES"
+
+msgid "\nENEMY ACTIONS"
+msgstr "\nAÇÕES INIMIGAS"
+
+msgid "%s uses %s (%d %s)."
+msgstr "%s usa %s (%d %s)."
+
+msgid "Linker"
+msgstr "vinculador"
+
+msgid "Linkers"
+msgstr "vinculadores"
+
+msgid "%s: %s did not activate."
+msgstr "%s: %s não ativou."
+
+msgid "%s -> %s: %d damage [%s]\n  HP %d -> %d%s"
+msgstr "%s → %s: %d de dano [%s]\n  HP %d → %d%s"
+
+msgid " — defeated"
+msgstr " — derrotado"
+
+msgid "%s -> %s: +%d HP [%s]\n  HP %d -> %d%s"
+msgstr "%s → %s: +%d HP [%s]\n  HP %d → %d%s"
+
+msgid " (already full)"
+msgstr " (já cheio)"
+
+msgid "%s recovers %d HP between waves. HP %d -> %d"
+msgstr "%s recupera %d HP entre ondas. HP %d → %d"
+
+msgid "%s waits: acts next turn."
+msgstr "%s aguarda: age no próximo turno."
+
+msgid "%s waits: acts in %d turns."
+msgstr "%s aguarda: age em %d turnos."
+
+msgid "%s acts."
+msgstr "%s age."
+
+msgid "Undo: returned to the saved position. Actions marked [Undone] were reversed."
+msgstr "Desfazer: voltou à posição salva. As ações [Desfeito] foram revertidas."
+
+msgid "Attack"
+msgstr "Ataque"
+
+msgid "Healing"
+msgstr "Cura"
+
+msgid "Holy basic heal"
+msgstr "Cura básica sagrada"
+
+msgid "Sword basic"
+msgstr "Ataque básico de espada"
+
+msgid "Axe basic"
+msgstr "Ataque básico de machado"
+
+msgid "Bow basic"
+msgstr "Ataque básico de arco"
+
+msgid "Fire basic"
+msgstr "Ataque básico de fogo"
+
+msgid "Water basic"
+msgstr "Ataque básico de água"
+
+msgid "Lightning basic"
+msgstr "Ataque básico de raio"
+
+msgid "Holy basic"
+msgstr "Ação básica sagrada"
+
+msgid "Unit"
+msgstr "Unidade"
+
+msgid "Skill"
+msgstr "Habilidade"
+
+msgid "Target"
+msgstr "Alvo"
+
+msgid "Ally"
+msgstr "Aliado"
+
+msgid "Enemy"
+msgstr "Inimigo"
+
+msgid "Battle"
+msgstr "Batalha"
+
+msgid "Watch the attack warning and form a pincer."
+msgstr "Observe os avisos e forme uma pinça."
+
+msgid "Drag an ally to pincer an enemy."
+msgstr "Arraste um aliado para atacar em pinça."
+
+msgid "Pincer enemies. Allies in line join the chain."
+msgstr "Prenda o inimigo; aliados alinhados entram no elo."
+
+msgid "Resolving pincers..."
+msgstr "Resolvendo pinças..."
+
+msgid "Enemies are moving into attack positions."
+msgstr "Os inimigos estão se posicionando para atacar."
+
+msgid "Turn restored. Try a different route."
+msgstr "Turno restaurado. Tente outra rota."
+
+msgid "Use Undo Turn to try a different move."
+msgstr "Use Desfazer turno para tentar outra jogada."
+
+msgid "VICTORY · Dawn of the Ruins"
+msgstr "VITÓRIA · Amanhecer nas Ruínas"
+
+msgid "You defeated Argon, the Ember Dragon!"
+msgstr "Você derrotou Argon, o Dragão das Brasas!"
+
+msgid "Enemy phases until this unit acts"
+msgstr "Fases inimigas até esta unidade agir"
+
+msgid "View unit details"
+msgstr "Ver detalhes da unidade"
+
+msgid "Ready for battle"
+msgstr "Pronto para a batalha"
+
+msgid "Select a skill to view its effect."
+msgstr "Selecione uma habilidade para ver seu efeito."
+
+msgid "KO"
+msgstr "KO"
+
+msgid "Next Stage"
+msgstr "Próxima fase"
+
+msgid "Level %d"
+msgstr "Nível %d"
+
+msgid "Learn at level %d"
+msgstr "Aprende no nível %d"
+
+msgid "Requires level %d."
+msgstr "Requer nível %d."
+
+msgid " (entire line to both board edges)"
+msgstr " (linha inteira até as duas bordas)"
+
+msgid "Poison: %d turns"
+msgstr "Veneno: %d turnos"
+
+msgid "Poison"
+msgstr "Veneno"
+
+msgid "Summon"
+msgstr "Invocação"
+
+msgid "Language and audio settings save automatically."
+msgstr "O idioma e o áudio são salvos automaticamente."
+
+msgid "Verdant Blight"
+msgstr "Praga Verdejante"
+
+msgid "Sunken Sanctum"
+msgstr "Santuário Submerso"
+
+msgid "Storm Foundry"
+msgstr "Forja da Tempestade"
+
+msgid "Eclipse Citadel"
+msgstr "Cidadela do Eclipse"
+
+msgid "Thorn Stalker"
+msgstr "Espreitador dos espinhos"
+
+msgid "Tide Acolyte"
+msgstr "Acólito da maré"
+
+msgid "Storm Weaver"
+msgstr "Tecelão de tempestades"
+
+msgid "Iron Breaker"
+msgstr "Quebra-ferro"
+
+msgid "Veyra, the Thorn Matron"
+msgstr "Veyra, Matrona dos Espinhos"
+
+msgid "Neris, the Tidemaw"
+msgstr "Neris, Presa da Maré"
+
+msgid "Orun, the Storm Titan"
+msgstr "Orun, Titã da Tempestade"
+
+msgid "Nyx, the Eclipse Regent"
+msgstr "Nyx, Regente do Eclipse"
+
+msgid "Blade Horizon"
+msgstr "Horizonte de lâminas"
+
+msgid "Earth Splitter"
+msgstr "Racha-terra"
+
+msgid "Wind Compass"
+msgstr "Bússola do vento"
+
+msgid "Inferno Column"
+msgstr "Coluna infernal"
+
+msgid "Tidal Horizon"
+msgstr "Horizonte das marés"
+
+msgid "Thunder Cross"
+msgstr "Cruz do trovão"
+
+msgid "Sanctuary Cross"
+msgstr "Cruz do santuário"
+
+msgid "Venom Cross"
+msgstr "Cruz venenosa"
+
+msgid "Thorn Ring"
+msgstr "Anel de espinhos"
+
+msgid "Tidal Rows"
+msgstr "Linhas de maré"
+
+msgid "Tidal Columns"
+msgstr "Colunas de maré"
+
+msgid "Thunder Lanes"
+msgstr "Faixas do trovão"
+
+msgid "Storm Cross"
+msgstr "Cruz da tempestade"
+
+msgid "Eclipse Lanes"
+msgstr "Faixas do eclipse"
+
+msgid "Gravity Rows"
+msgstr "Linhas de gravidade"
+
+msgid "Spore Approach"
+msgstr "Trilha de esporos"
+
+msgid "Thorn Ambush"
+msgstr "Emboscada de espinhos"
+
+msgid "Venom Crossing"
+msgstr "Passagem venenosa"
+
+msgid "Blighted Grove"
+msgstr "Bosque devastado"
+
+msgid "Drowned Steps"
+msgstr "Escadaria submersa"
+
+msgid "Flooded Choir"
+msgstr "Coro inundado"
+
+msgid "Undertow Guard"
+msgstr "Guarda da correnteza"
+
+msgid "Iron Ascent"
+msgstr "Ascensão de ferro"
+
+msgid "Charged Engines"
+msgstr "Motores carregados"
+
+msgid "Thunder Bastion"
+msgstr "Bastião do trovão"
+
+msgid "Fallen Ramparts"
+msgstr "Muralhas caídas"
+
+msgid "Twilight Hunters"
+msgstr "Caçadores do crepúsculo"
+
+msgid "Regent Vanguard"
+msgstr "Vanguarda do regente"
+
+msgid "Black Sun Gate"
+msgstr "Portão do Sol Negro"
+
+msgid "Your party grows stronger. Continue to the next stage."
+msgstr "Seu grupo ficou mais forte. Continue para a próxima fase."
+
+msgid "The Eclipse Regent has fallen. The five-stage chronicle is complete."
+msgstr "O Regente do Eclipse caiu. A crônica de cinco fases chegou ao fim."
+
+msgid "Attacks the highlighted cells before moving. Push: %d tile(s). Poison: %d turns. Repositions after attacking."
+msgstr "Ataca as casas destacadas antes de se mover. Empurrão: %d casa(s). Veneno: %d turnos. Muda de posição após atacar."
+
+msgid "Summons %d unit(s) every %d actions, up to %d enemies on the board. New summons wait until a later enemy phase."
+msgstr "Invoca %d unidade(s) a cada %d ações, com no máximo %d inimigos. As invocações esperam até uma fase inimiga posterior."
+
+msgid "Stage 2 Clear"
+msgstr "Fase 2 concluída"
+
+msgid "Stage 3 Clear"
+msgstr "Fase 3 concluída"
+
+msgid "Stage 4 Clear"
+msgstr "Fase 4 concluída"
+
+msgid "Stage 5 Clear"
+msgstr "Fase 5 concluída"
+
+msgid "Boss Skill"
+msgstr "Habilidade de chefe"
+
+msgid "LEVELS AND LINK 2"
+msgstr "NÍVEIS E ELO 2"
+
+msgid "Defeating enemies and clearing waves awards EXP to the deployed party. Levels and EXP are saved even after defeat. Link skill 2 is learned at level 4 and still requires two Linkers on that Attacker side. It reaches both board edges in its vertical, horizontal or cross pattern. After a stage victory, use Next Stage. Boss warnings show the next attack before movement; avoid poison, pushing waves and summoned reinforcements. Committed EXP rewards cannot be undone."
+msgstr "Derrotar inimigos e concluir ondas dá EXP ao grupo em campo, mesmo após uma derrota. A habilidade de elo 2 é aprendida no nível 4 e requer dois vinculadores do mesmo atacante. Seu padrão vertical, horizontal ou em cruz chega às duas bordas. Após vencer, use Próxima fase. Chefes avisam antes de se mover; evite veneno, empurrões e reforços. Recompensas de EXP confirmadas não podem ser desfeitas."
+
+msgid "UNIT DETAILS"
+msgstr "DETALHES DA UNIDADE"
+
+msgid "Maximum level"
+msgstr "Nível máximo"
+
+msgid "Link Skill %d"
+msgstr "Habilidade de elo %d"
+
+msgid "%d+ Linkers"
+msgstr "%d+ vinculadores"
+
+msgid "Remaining health. At zero HP this unit is knocked out and cannot act."
+msgstr "Vida restante. Com zero HP, a unidade fica fora de combate e não pode agir."
+
+msgid "Physical attack. Increases sword, axe and bow damage against the target's physical defense."
+msgstr "Ataque físico. Aumenta o dano de espada, machado e arco contra a defesa física do alvo."
+
+msgid "Physical defense. Reduces damage received from physical attacks."
+msgstr "Defesa física. Reduz o dano recebido de ataques físicos."
+
+msgid "Magic attack. Increases elemental spell damage and the power of healing skills."
+msgstr "Ataque mágico. Aumenta o dano elemental e o poder das habilidades de cura."
+
+msgid "Magic defense. Reduces damage received from magical attacks."
+msgstr "Defesa mágica. Reduz o dano recebido de ataques mágicos."
+
+msgid "Mage"
+msgstr "Mago"
+
+msgid "Mage basic"
+msgstr "Ataque básico de mago"
+
+msgid "Allied basic actions reach one tile up, down, left and right from the acting unit. Sword, Axe and Bow deal physical damage; Mage deals magic damage; Holy heals adjacent allies (MATK x1.0, no self-heal). Mage is one class; learned skills and elemental affinity can differ. Only the two direct pincer Attackers use basic actions; Linkers use link skills only. Enemy attackers keep their own attack patterns and act on their countdown. No link slot is used."
+msgstr "As ações básicas aliadas alcançam uma casa nas quatro direções. Espada, machado e arco causam dano físico; mago, dano mágico; Sagrado cura aliados adjacentes (MATK x1.0, sem autocura). Mago é uma classe; habilidades e afinidades podem variar. Só os dois atacantes diretos usam ações básicas; vinculadores usam habilidades de elo. Os inimigos mantêm seus padrões e contagens. Não ocupa espaço de habilidade."
+
+msgid "Place two allies on opposite sides of an enemy to attack. Straight links remain visible, but all current non-boss link skill slots are None. Linkers do not perform basic attacks."
+msgstr "Coloque dois aliados em lados opostos para atacar em pinça. Os elos retos continuam visíveis, mas todos os espaços atuais de unidades que não são chefes estão vazios. Vinculadores não fazem ataques básicos."
+
+msgid "All non-boss allies and enemies attack one adjacent tile up, down, left and right. Sword, Axe and Bow deal physical damage using ATK against DEF. Mage and Holy deal magic damage using MATK against MDEF. Holy basic attacks do not heal. Only the two direct allied pincer Attackers use basics. Enemies act independently on their countdown. Ordinary enemies have no poison or push effects."
+msgstr "Todos os aliados e inimigos que não são chefes atacam uma casa nas quatro direções. Espada, machado e arco usam ATK contra DEF; mago e Sagrado usam MATK contra MDEF. O ataque básico sagrado não cura. Só os dois atacantes aliados diretos usam básicos. Inimigos agem sozinhos conforme sua contagem. Inimigos comuns não aplicam veneno nem empurrões."
+
+msgid "Defeating enemies and clearing waves awards EXP to the deployed party. Levels and EXP persist after defeat. All current non-boss skill slots are None; level 4 does not equip a skill. After victory, use Next Stage. Boss patterns, poison, pushing and summons remain active."
+msgstr "Derrotar inimigos e concluir ondas dá EXP ao grupo, mesmo após uma derrota. Os espaços atuais de unidades que não são chefes estão vazios; o nível 4 não equipa habilidades. Após vencer, use Próxima fase. Padrões de chefes, veneno, empurrões e invocações continuam ativos."
+
+msgid "Rising Slash"
+msgstr "Corte ascendente"
+
+msgid "Sword Mastery"
+msgstr "Domínio da espada"
+
+msgid "Blade Column"
+msgstr "Coluna de lâminas"
+
+msgid "Cleave"
+msgstr "Corte amplo"
+
+msgid "Axe Mastery"
+msgstr "Domínio do machado"
+
+msgid "Axe Horizon"
+msgstr "Horizonte do machado"
+
+msgid "Cross Shot"
+msgstr "Disparo em cruz"
+
+msgid "Bow Mastery"
+msgstr "Domínio do arco"
+
+msgid "Crossfire"
+msgstr "Fogo cruzado"
+
+msgid "Arcane Field"
+msgstr "Campo arcano"
+
+msgid "Arcane Mastery"
+msgstr "Domínio arcano"
+
+msgid "Cross Mend"
+msgstr "Cura em cruz"
+
+msgid "Renewal"
+msgstr "Renovação"
+
+msgid "Radiant Cross"
+msgstr "Cruz radiante"
+
+msgid "square"
+msgstr "quadrado"
+
+msgid "a %d x %d square centered on the linked Attacker"
+msgstr "um quadrado de %d x %d centrado no atacante vinculado"
+
+msgid "Increase the caster's ATK and MATK by %d%% for this pincer only, including its basic attack and damage link skills. Does not boost the owning Attacker or other Linkers."
+msgstr "Aumenta ATK e MATK do conjurador em %d%% apenas nesta pinça, incluindo seu básico e habilidades de elo ofensivas. Não fortalece seu atacante nem outros vinculadores."
+
+msgid "Convert this caster's link healing into %d recovery ticks with the same total healing. First tick is at the end of this player resolution; later ticks occur after later player resolutions. Independent applications stack. Basic attacks remain magic damage."
+msgstr "Converte a cura de elo do conjurador em %d pulsos com a mesma cura total. O primeiro ocorre no fim desta resolução aliada e os demais no fim das próximas. Aplicações independentes se acumulam. Básicos continuam causando dano mágico."
+
+msgid " Uses the caster's elemental affinity."
+msgstr " Usa a afinidade elemental do conjurador."
+
+msgid "Allied role links unlock cumulatively with 1 / 2 / 3 Linkers on the same Attacker side. All current role links are available at level 1. Slot 2 boosts only its caster for that pincer: Sword/Axe +10%, Bow/Mage +5%. Holy slot 2 converts link healing into three equal-total recovery ticks, starting at the end of this player resolution. Reapplications stack. Mage slot 3 is None. Enemies retain basic attacks only; bosses retain their patterns."
+msgstr "Elos de classe são liberados cumulativamente com 1/2/3 vinculadores do mesmo atacante, desde o nível 1. O espaço 2 fortalece só o conjurador nessa pinça: espada/machado +10%, arco/mago +5%. Sagrado 2 converte a cura de elo em três pulsos com o mesmo total, a partir do fim desta resolução; eles se acumulam. Mago 3 fica vazio. Inimigos mantêm básicos e chefes seus padrões."
+
+msgid "Defeating enemies and clearing waves awards EXP to the deployed party. Levels and EXP persist after defeat. Allied role skills unlock with Linker counts at level 1; level 4 has no separate skill unlock. After victory, use Next Stage. Boss patterns, poison, pushing and summons remain active."
+msgstr "Derrotar inimigos e concluir ondas dá EXP ao grupo, mesmo após uma derrota. Habilidades de classe são liberadas por vinculadores desde o nível 1; o nível 4 não tem outra liberação. Após vencer, use Próxima fase. Padrões de chefes, veneno, empurrões e invocações continuam ativos."
+
+msgid "LEVELS AND ROLE LINKS"
+msgstr "NÍVEIS E ELOS DE CLASSE"
+
+msgid "Blue Slime"
+msgstr "Slime azul"
+
+msgid "Green Slime"
+msgstr "Slime verde"
+
+msgid "Red Slime"
+msgstr "Slime vermelho"
+
+msgid "Skeleton Swordsman"
+msgstr "Espadachim esqueleto"
+
+msgid "Skeleton Axeman"
+msgstr "Machadeiro esqueleto"
+
+msgid "Skeleton Archer"
+msgstr "Arqueiro esqueleto"
+
+msgid "Skeleton Fire Mage"
+msgstr "Mago esqueleto de fogo"
+
+msgid "Goblin Swordsman"
+msgstr "Espadachim goblin"
+
+msgid "Goblin Axeman"
+msgstr "Machadeiro goblin"
+
+msgid "Goblin Archer"
+msgstr "Arqueiro goblin"
+
+msgid "Goblin Holy Shaman"
+msgstr "Xamã sagrado goblin"
+
+msgid "Burn"
+msgstr "Queimadura"
+
+msgid "Stun"
+msgstr "Atordoamento"
+
+msgid "Burn: %d turns"
+msgstr "Queimadura: %d turnos"
+
+msgid "Stun: %d turns"
+msgstr "Atordoamento: %d turnos"
+
+msgid "This unit is stunned and cannot be dragged this turn."
+msgstr "Esta unidade está atordoada e não pode ser arrastada neste turno."
+
+msgid "All allies are stunned. Passing this turn."
+msgstr "Todos os aliados estão atordoados. O turno será passado."
+
+msgid "Burn on Hit"
+msgstr "Queimadura ao acertar"
+
+msgid "Stun on Hit"
+msgstr "Atordoamento ao acertar"
+
+msgid "Each surviving target hit has a %.0f%% chance of Burn for %d turn(s), dealing %.0f%% of maximum HP per turn after the next player action. Reapplication refreshes the duration without stacking damage."
+msgstr "Cada alvo que sobreviver tem %.0f%% de chance de queimadura por %d turno(s), causando %.0f%% do HP máximo por turno após a próxima ação aliada. Reaplicar renova a duração sem acumular dano."
+
+msgid "Each surviving target hit has a %.0f%% chance of Stun for %d player turn(s). Stunned allies cannot be dragged directly, but can swap positions and participate in pincers and links."
+msgstr "Cada alvo que sobreviver tem %.0f%% de chance de atordoamento por %d turno(s) aliados. Atordoados não podem ser arrastados diretamente, mas podem trocar posições e participar de pinças e elos."
+
+msgid "Burn: %d turn(s) remaining, %d HP damage after each committed player action."
+msgstr "Queimadura: restam %d turno(s); perde %d HP após cada ação aliada confirmada."
+
+msgid "Stun: cannot be dragged for %d player turn(s). Pincer and link participation remain available."
+msgstr "Atordoamento: não pode ser arrastado por %d turno(s) aliados. Pode participar de pinças e elos."
+
+msgid "Allied basics reach one adjacent cell up/down/left/right. Sword, Axe and Bow use ATK against DEF; Mage and Holy use MATK against MDEF. Only the two direct allied pincer Attackers use basics. Slimes and armed goblins attack a one-cell cross; skeletons attack a two-cell cross. Fire skeletons have a 20% chance to inflict one-turn Burn for 4% maximum HP. Armed goblins have a 20% chance to inflict one-turn Stun, preventing direct dragging but allowing swaps and pincer/link participation. The Holy goblin staff user heals adjacent enemies instead of attacking. Enemies act independently on their countdown."
+msgstr "Os básicos aliados alcançam uma casa nas quatro direções. Espada, machado e arco usam ATK contra DEF; mago e Sagrado usam MATK contra MDEF. Só os dois atacantes diretos usam básicos. Slimes e goblins armados atacam uma cruz de uma casa; esqueletos, duas. Esqueletos de fogo têm 20% de chance de queimadura de um turno por 4% do HP máximo. Goblins armados têm 20% de chance de atordoar por um turno: impede arrastar, mas permite trocas, pinças e elos. O goblin sagrado com cajado cura inimigos adjacentes. Inimigos agem conforme sua contagem."
+
+msgid "Slime King"
+msgstr "Rei Slime"
+
+msgid "Skeleton King"
+msgstr "Rei Esqueleto"
+
+msgid "Royal Charge"
+msgstr "Carga real"
+
+msgid "Royal Summoning"
+msgstr "Invocação real"
+
+msgid "Royal Cleave"
+msgstr "Corte real"
+
+msgid "Royal Fireburst"
+msgstr "Explosão ígnea real"
+
+msgid "Royal Cleave + Royal Fireburst"
+msgstr "Corte real + Explosão ígnea real"
+
+msgid "The Slime King has fallen!"
+msgstr "O Rei Slime caiu!"
+
+msgid "The Skeleton King has fallen!"
+msgstr "O Rei Esqueleto caiu!"
+
+msgid "Every enemy phase, moves %d-%d cells in a random cardinal direction. Contacted allies take physical damage once per charge and have a %.0f%% chance of one-turn Stun. Allies are pushed ahead; if blocked, they move to the nearest empty cell so the boss can continue. Summoned enemies in the path relocate without damage."
+msgstr "A cada fase inimiga avança %d-%d casas em uma direção cardinal aleatória. Cada aliado tocado recebe dano físico uma vez por carga e tem %.0f%% de chance de atordoar por um turno. Empurra aliados; se bloqueados, eles vão para a casa livre mais próxima para que continue. Invocações no caminho mudam de lugar sem dano."
+
+msgid "Every %d boss turns, summons %s in random empty cells. New summons cannot act immediately. Limited only by the configured enemy cap and available space."
+msgstr "A cada %d turnos de chefe, invoca %s em casas livres aleatórias. Não agem imediatamente. Só os limitam o máximo de inimigos e o espaço disponível."
+
+msgid "Every %d boss turns, alternates full-length vertical two-column and horizontal two-row physical strikes. Surviving targets always receive one-turn Stun. The boss stays in place."
+msgstr "A cada %d turnos de chefe alterna golpes físicos verticais de duas colunas e horizontais de duas linhas completas. Sobreviventes ficam atordoados por um turno. O chefe não se move."
+
+msgid "Every boss turn, marks a random living ally and deals fire magic damage in a 3 x 3 square centered on that ally. All surviving targets receive one-turn Burn for %.0f%% maximum HP. The mark follows its target; magic resolves before the physical strike."
+msgstr "A cada turno marca um aliado vivo aleatório e causa magia de fogo em seu quadrado de 3 x 3. Sobreviventes recebem queimadura de um turno por %.0f%% do HP máximo. A marca acompanha o alvo; a magia é resolvida antes do golpe físico."
+
+msgid "Dewdrop Marsh"
+msgstr "Pântano do Orvalho"
+
+msgid "Crownless Crypt"
+msgstr "Cripta sem Coroa"
+
+msgid "Ripples of Charge"
+msgstr "Ondas de carga"
+
+msgid "The Budding Colony"
+msgstr "A colônia que brota"
+
+msgid "Colony in Motion"
+msgstr "Colônia em movimento"
+
+msgid "Crypt Threshold"
+msgstr "Limiar da cripta"
+
+msgid "Crossed Blades"
+msgstr "Lâminas cruzadas"
+
+msgid "Embers of the Crypt"
+msgstr "Brasas da cripta"
+
+msgid "The Royal Guard"
+msgstr "A guarda real"
+
+msgid "Charging Blue Slime"
+msgstr "Slime azul de investida"
+
+msgid "Budding Green Slime"
+msgstr "Slime verde brotante"
+
+msgid "Short Charge"
+msgstr "Carga curta"
+
+msgid "Slime Budding"
+msgstr "Broto de slime"
+
+msgid "Marked Fireburst"
+msgstr "Explosão ígnea marcada"
+
+msgid "Vertical Strike"
+msgstr "Golpe vertical"
+
+msgid "Horizontal Strike"
+msgstr "Golpe horizontal"
+
+msgid "Every %d enemy phases, charges one cell in the highlighted direction. Contact deals physical damage once and has a %.0f%% chance of one-turn Stun. Blocked allies relocate to the nearest empty cell, exactly as with the Slime King."
+msgstr "A cada %d fases inimigas avança uma casa na direção destacada. O contato causa dano físico uma vez e tem %.0f%% de chance de atordoar por um turno. Aliados bloqueados vão para a casa livre mais próxima, como no Rei Slime."
+
+msgid "Every %d enemy phases, attacks nearby enemies and summons one Blue Slime in a random empty cell. The new slime cannot act immediately. Maximum %d enemies on the board."
+msgstr "A cada %d fases inimigas ataca inimigos próximos e invoca um slime azul em uma casa livre aleatória. O novo slime não age imediatamente. Máximo de %d inimigos."
+
+msgid "Every %d enemy phases, strikes the marked ally and its surrounding 3 x 3 square with fire magic. The mark follows that ally. Surviving targets receive one-turn Burn for %.0f%% maximum HP after the next player action."
+msgstr "A cada %d fases inimigas atinge com fogo o aliado marcado e seu quadrado de 3 x 3. A marca o acompanha. Sobreviventes recebem queimadura de um turno por %.0f%% do HP máximo após a próxima ação aliada."
+
+msgid "Three skill slots are editable in the content library. Enemy link skill activation is not enabled; authored enemy techniques are separate from these slots."
+msgstr "Os três espaços são editáveis na biblioteca. Elos inimigos ainda não estão habilitados; suas técnicas são gerenciadas separadamente."
+
+msgid "Cinder Ossuary"
+msgstr "Ossuário de Cinzas"
+
+msgid "Ironfang Stockade"
+msgstr "Paliçada Presa de Ferro"
+
+msgid "Hexroot Sanctum"
+msgstr "Santuário da Raiz Maldita"
+
+msgid "Skeleton Flame Warden"
+msgstr "Guardião esqueleto das chamas"
+
+msgid "Skeleton Bone Caller"
+msgstr "Invoca-ossos esqueleto"
+
+msgid "Goblin Brute"
+msgstr "Brutamontes goblin"
+
+msgid "Goblin War Drummer"
+msgstr "Tamborileiro de guerra goblin"
+
+msgid "Goblin Rally Caller"
+msgstr "Arauto goblin"
+
+msgid "Goblin Self-Mender"
+msgstr "Curandeiro goblin"
+
+msgid "Goblin Hexbinder"
+msgstr "Enfeitiçador goblin"
+
+msgid "Goblin Formation Breaker"
+msgstr "Quebra-formações goblin"
+
+msgid "Goblin Caster Guard"
+msgstr "Guarda conjurador goblin"
+
+msgid "Skeleton Mage King"
+msgstr "Rei Mago Esqueleto"
+
+msgid "Goblin King"
+msgstr "Rei Goblin"
+
+msgid "Goblin Mage King"
+msgstr "Rei Mago Goblin"
+
+msgid "Ashen Spellcasters"
+msgstr "Conjuradores de cinzas"
+
+msgid "The Burning Lanes"
+msgstr "Os corredores ardentes"
+
+msgid "Call of the Ossuary"
+msgstr "Chamado do ossuário"
+
+msgid "The Training Yard"
+msgstr "O campo de treinamento"
+
+msgid "Drums of Fear"
+msgstr "Tambores do medo"
+
+msgid "The Rallying Horde"
+msgstr "A horda se reúne"
+
+msgid "Healing Rituals"
+msgstr "Rituais de cura"
+
+msgid "Chains of the Mind"
+msgstr "Correntes da mente"
+
+msgid "Broken Formation"
+msgstr "Formação rompida"
+
+msgid "The Inner Circle"
+msgstr "O círculo interno"
+
+msgid "Flame Lanes"
+msgstr "Corredores de chamas"
+
+msgid "Call Reinforcements"
+msgstr "Chamar reforços"
+
+msgid "Heavy Smash"
+msgstr "Golpe esmagador"
+
+msgid "War Cry"
+msgstr "Grito de guerra"
+
+msgid "Domination"
+msgstr "Dominação"
+
+msgid "Self-Mend"
+msgstr "Autocura"
+
+msgid "Formation Break"
+msgstr "Romper formação"
+
+msgid "Arcane Bolt"
+msgstr "Projétil arcano"
+
+msgid "Fear"
+msgstr "Medo"
+
+msgid "Fear Mark"
+msgstr "Marca de medo"
+
+msgid "Domination Mark"
+msgstr "Marca de dominação"
+
+msgid "Control Immunity"
+msgstr "Imunidade a controle"
+
+msgid "Chain Broken"
+msgstr "Corrente rompida"
+
+msgid "Preparing"
+msgstr "Preparando"
+
+msgid "The Skeleton Mage King has fallen!"
+msgstr "O Rei Mago Esqueleto caiu!"
+
+msgid "The Goblin King has fallen!"
+msgstr "O Rei Goblin caiu!"
+
+msgid "The Goblin Mage King has fallen!"
+msgstr "O Rei Mago Goblin caiu!"
+
+msgid "This unit cannot be controlled this turn."
+msgstr "Esta unidade não pode ser controlada neste turno."
+
+msgid "Tracked 3 x 3 fire magic and one-turn Burn."
+msgstr "Magia de fogo rastreadora de 3 x 3 e queimadura de um turno."
+
+msgid "Full-length fire lanes and one-turn Burn."
+msgstr "Corredores de fogo completos e queimadura de um turno."
+
+msgid "Summon familiar guards at warned empty cells; newborns wait."
+msgstr "Invoca guardas conhecidos em casas livres marcadas; os recém-chegados esperam."
+
+msgid "Physical damage to the warned adjacent cross."
+msgstr "Dano físico na cruz adjacente marcada."
+
+msgid "One-turn Fear: no direct dragging; one random free step before enemy attacks. Two-turn control immunity after release."
+msgstr "Medo de um turno: impede arrastar e dá um passo livre aleatório antes do ataque inimigo. Ao se libertar, ganha imunidade a controle por dois turnos."
+
+msgid "One-turn Domination: no allied pincer or link participation. Damaging the caster breaks the chain. At least two uncontrolled allies remain."
+msgstr "Dominação de um turno: impede participar de pinças e elos aliados. Ferir o conjurador rompe o vínculo. Sempre restam pelo menos dois aliados sem controle."
+
+msgid "Recover a percentage of own maximum HP. No revival."
+msgstr "Recupera uma porcentagem do próprio HP máximo. Não revive."
+
+msgid "Physical cross hit and one-cell shove. Blocked allies relocate to the nearest empty cell."
+msgstr "Golpe físico em cruz e empurrão de uma casa. Aliados bloqueados vão para a casa livre mais próxima."
+
+msgid "Magic damage to one marked ally."
+msgstr "Dano mágico a um aliado marcado."
+
+msgid "First phase %d; repeats every %d enemy phases. Power %.2f; targets %d; heal %.0f%%. %s"
+msgstr "Primeira fase %d; repete a cada %d fases inimigas. Poder %.2f; alvos %d; cura %.0f%%. %s"
+
+msgid "%s: %d turn(s) remaining."
+msgstr "%s: restam %d turno(s)."
+
+msgid "Attack the controlling caster to release this ally before its forced basic attack."
+msgstr "Ataque o controlador para libertar o aliado antes de seu ataque básico forçado."
+
+msgid "First acts after %d enemy phase(s), then every %d phase(s). %s"
+msgstr "Age pela primeira vez após %d fase(s) inimiga(s) e depois a cada %d fase(s). %s"
+
+msgid "Restores %.0f%% of maximum HP."
+msgstr "Restaura %.0f%% do HP máximo."
+
+msgid "Summons %d %s; at most %d ordinary enemies."
+msgstr "Invoca %d %s; no máximo %d inimigos comuns."
+
+msgid "Up to %d marked allies."
+msgstr "Até %d aliados marcados."
+
+msgid "Damage multiplier: %.2f."
+msgstr "Multiplicador de dano: %.2f."
+
+msgid "Affected lanes: %d."
+msgstr "Faixas afetadas: %d."
+
+msgid "Burn: %.0f%% maximum HP after the next player action."
+msgstr "Queimadura: %.0f%% do HP máximo após a próxima ação aliada."
+
+msgid "Cast Interrupted"
+msgstr "Conjuração interrompida"
+
+msgid "At the marsh border, Garr raised his staff. Six pale lights answered: one from each traveler.\n\nGarr: \"Resonance is a promise. Two people hold the line; the others lend their strength.\""
+msgstr "Na margem do pântano, Garr ergueu seu cajado. Seis luzes pálidas responderam: uma de cada viajante.\n\nGarr: “A ressonância é uma promessa. Dois seguram a linha; os outros emprestam sua força.”"
+
+msgid "A distant bell rang beneath the water. The slimes along the road turned toward it as one.\n\nKain: \"Something is calling them.\"\nWalter: \"Then let us find who is asking for help.\""
+msgstr "Um sino distante soou sob a água. Os slimes da estrada se viraram juntos em sua direção.\n\nKain: “Algo está chamando por eles.”\nWalter: “Vamos descobrir quem está pedindo ajuda.”"
+
+msgid "The Slime King dissolved into clear water. Beneath it lay a black shard, pulsing to the rhythm of the distant bell.\n\nErin: \"The little ones gathered around it. They were frightened, too.\""
+msgstr "O Rei Slime se dissolveu em água cristalina. Debaixo dele havia um fragmento negro que pulsava no ritmo do sino distante.\n\nErin: “Os pequenos se juntavam ao redor dele. Eles também estavam com medo.”"
+
+msgid "Garr recognized a broken wardstone: part of the seal that once sheltered the valley. Its call now pulled living creatures together without their consent.\n\nBeyond the reeds, the same black light flickered in an abandoned ossuary."
+msgstr "Garr reconheceu uma pedra de proteção partida, parte do selo que um dia abrigou o vale. Agora seu chamado reunia os seres vivos contra a própria vontade.\n\nAlém dos juncos, a mesma luz negra tremeluzia em um ossuário abandonado."
+
+msgid "The Skeleton King lowered its broken blade. For a moment, the burning light in its eyes became a human gaze.\n\nWalter: \"They were guardians. Even death did not release them from their orders.\""
+msgstr "O Rei Esqueleto abaixou a espada partida. Por um instante, o fogo em seus olhos se tornou um olhar humano.\n\nWalter: “Eles eram guardiões. Nem a morte os libertou de suas ordens.”"
+
+msgid "Lena broke the iron chain around the throne. Behind it, a scorched inscription named the keeper of the eastern furnace.\n\nLucian: \"These flames are being fed from somewhere else. We stop the furnace, or the dead will rise again.\""
+msgstr "Lena rompeu a corrente de ferro ao redor do trono. Atrás dela, uma inscrição chamuscada nomeava o guardião da fornalha oriental.\n\nLucian: “Essas chamas vêm de outro lugar. Paramos a fornalha ou os mortos vão se erguer de novo.”"
+
+msgid "As the three walls of fire faded, the Skeleton Mage King touched an empty socket in its staff.\n\nGarr: \"The seal was not destroyed here. Its heart was taken.\"\n\nThe freed bones settled at last. No new flames followed."
+msgstr "Quando as três paredes de fogo se apagaram, o Rei Mago Esqueleto tocou um encaixe vazio no cajado.\n\nGarr: “O selo não foi destruído aqui. Levaram seu coração.”\n\nOs ossos libertos enfim descansaram. Nenhuma nova chama surgiu."
+
+msgid "Small footprints led from the furnace toward the goblin stockade. Along the trail lay medicine bottles and hurriedly wrapped bandages.\n\nErin: \"A thief carrying medicine? There is more to this than an invasion.\""
+msgstr "Pequenas pegadas levavam da fornalha à paliçada goblin. Pelo caminho havia frascos de remédio e bandagens embrulhadas às pressas.\n\nErin: “Um ladrão carregando remédios? Isso é mais do que uma invasão.”"
+
+msgid "The Goblin King fell to one knee. Without its roar, the drums fell silent. Frightened goblins finally stopped fighting.\n\nLena: \"They were obeying because they were afraid. That is no army.\""
+msgstr "O Rei Goblin caiu de joelhos. Sem seu rugido, os tambores silenciaram. Os goblins assustados enfim pararam de lutar.\n\nLena: “Eles obedeciam por medo. Isso não é um exército.”"
+
+msgid "The king pointed toward the healing shrine. Their mage had stolen the seal to save a dying tribe. Now his voice spoke inside every goblin's head.\n\nWalter: \"Healing cannot begin by taking away the right to say no.\""
+msgstr "O rei apontou para o santuário de cura. Seu mago roubara o selo para salvar uma tribo à beira da morte. Agora sua voz falava dentro da mente de cada goblin.\n\nWalter: “A cura não pode começar tirando o direito de dizer não.”"
+
+msgid "The Goblin Mage King's command reached for the six travelers. Their resonance held: each voice answering freely, none drowning out another.\n\nKain: \"We fight together because we choose to.\"\n\nThe stolen seal slipped from the mage's hands."
+msgstr "A ordem do Rei Mago Goblin alcançou os seis viajantes. A ressonância resistiu: cada voz respondia livremente, sem abafar as outras.\n\nKain: “Lutamos juntos porque escolhemos lutar.”\n\nO selo roubado escapou das mãos do mago."
+
+msgid "Walter tended the fallen goblins while Garr quieted the seal. The mage, freed from its whisper, could only watch the people he had tried to save.\n\nGarr: \"A bond shares a burden. It does not become a chain.\""
+msgstr "Walter cuidava dos goblins caídos enquanto Garr acalmava o selo. O mago, livre do sussurro, só podia observar o povo que tentara salvar.\n\nGarr: “Um vínculo divide o fardo. Não se torna uma corrente.”"
+
+msgid "By dawn, the valley bell had fallen silent. Five roads were safe again, but faint cracks still crossed the seal's heart.\n\nThe six travelers set out together. This valley was saved. Their journey had only begun.\n\nTo be continued."
+msgstr "Ao amanhecer, o sino do vale silenciou. Cinco estradas estavam seguras de novo, mas ainda havia pequenas rachaduras no coração do selo.\n\nOs seis viajantes partiram juntos. O vale estava salvo. A jornada deles estava apenas começando.\n\nContinua."
+
+msgid "Echoes of the Broken Seal"
+msgstr "Ecos do Selo Partido"
+
+msgid "First Resonance"
+msgstr "Primeira ressonância"
+
+msgid "Training Echo"
+msgstr "Eco de treinamento"
+
+msgid "Prologue"
+msgstr "Prólogo"
+
+msgid "Chapter %d"
+msgstr "Capítulo %d"
+
+msgid "New Game"
+msgstr "Novo jogo"
+
+msgid "Continue"
+msgstr "Continuar"
+
+msgid "Tutorial"
+msgstr "Tutorial"
+
+msgid "Title Screen"
+msgstr "Tela de título"
+
+msgid "Quit"
+msgstr "Sair"
+
+msgid "Next"
+msgstr "Próximo"
+
+msgid "Return to Title"
+msgstr "Voltar ao título"
+
+msgid "Continue Journey"
+msgstr "Continuar jornada"
+
+msgid "Next Lesson"
+msgstr "Próxima lição"
+
+msgid "Retry Lesson"
+msgstr "Repetir lição"
+
+msgid "Begin Adventure"
+msgstr "Iniciar aventura"
+
+msgid "A new journey awaits."
+msgstr "Uma nova jornada espera por você."
+
+msgid "Stages cleared: %d / 5"
+msgstr "Fases concluídas: %d / 5"
+
+msgid "Start a new journey? This replaces saved levels and stage progress."
+msgstr "Iniciar uma nova jornada? Os níveis e o progresso salvos serão substituídos."
+
+msgid "Well done! Continue when you are ready."
+msgstr "Muito bem! Continue quando estiver pronto."
+
+msgid "Movement"
+msgstr "Movimento"
+
+msgid "Two Attackers"
+msgstr "Dois atacantes"
+
+msgid "Drag Kain onto the green tile. Hold and move smoothly; release to finish. Dragging through an ally swaps your positions."
+msgstr "Arraste Kain até a casa verde. Segure e mova suavemente; solte para terminar. Passar por um aliado troca suas posições."
+
+msgid "Drag Lena onto the green tile, to the right of the echo. Kain and Lena surround it on opposite sides and attack together."
+msgstr "Arraste Lena até a casa verde à direita do eco. Kain e Lena o cercam por lados opostos e atacam juntos."
+
+msgid "Drag Garr onto the green tile below Kain. An unobstructed straight line links Garr to Kain. His link magic attacks around Kain; Garr does not make a basic attack."
+msgstr "Arraste Garr até a casa verde abaixo de Kain. Uma linha reta livre conecta os dois. Sua magia de elo ataca ao redor de Kain; Garr não faz um ataque básico."
+
+msgid "Centered on this unit: %s. %s Acts independently when its countdown reaches zero. Units do not block the area."
+msgstr "Centrada nesta unidade: %s. %s Age sozinha quando a contagem chega a zero. Unidades não bloqueiam a área."
+
+msgid "Acts in %d phase(s)"
+msgstr "Age em %d fase(s)"
+
+msgid "Basic Attack"
+msgstr "Ataque básico"
+
+msgid "Start New Journey"
+msgstr "Iniciar nova jornada"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Increase only the caster's MATK by %d%% for this pincer, including magic basic attacks and magic link damage. ATK is unchanged. Does not boost the owning Attacker or other Linkers."
+msgstr "Aumenta apenas a MATK do conjurador em %d%% nesta pinça, incluindo seus básicos mágicos e dano mágico de elo. ATK não muda. Não fortalece seu atacante nem outros vinculadores."
+
+msgid "Increase only the caster's ATK by %d%% for this pincer, including physical basic attacks and physical link damage. MATK is unchanged. Does not boost the owning Attacker or other Linkers."
+msgstr "Aumenta apenas o ATK do conjurador em %d%% nesta pinça, incluindo seus básicos físicos e dano físico de elo. MATK não muda. Não fortalece seu atacante nem outros vinculadores."
+
+msgid "Loading..."
+msgstr "Carregando..."
+
+msgid "Preparing adventure"
+msgstr "Preparando aventura"
+
+msgid "Loading campaign"
+msgstr "Carregando campanha"
+
+msgid "Loading battlefield"
+msgstr "Carregando campo de batalha"
+
+msgid "Entering battlefield"
+msgstr "Entrando no campo de batalha"
+
+msgid "Could not load the adventure. Please try again."
+msgstr "Não foi possível carregar a aventura. Tente novamente."
+
+msgid "Music Credits\n'In This Moment' by Scott Buckley — released under CC-BY 4.0.\nwww.scottbuckley.com.au\nhttps://creativecommons.org/licenses/by/4.0/\nUsed unmodified as the ordinary battle theme."
+msgstr "Créditos musicais\n'In This Moment' by Scott Buckley — released under CC-BY 4.0.\nwww.scottbuckley.com.au\nhttps://creativecommons.org/licenses/by/4.0/\nUsada sem modificações como tema de batalha comum."

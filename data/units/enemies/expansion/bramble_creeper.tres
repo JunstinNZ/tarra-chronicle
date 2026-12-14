@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="UnitDefinition" format=3]
+[ext_resource type="Script" path="res://scripts/content/unit_definition.gd" id="u"]
+[ext_resource type="Texture2D" path="res://assets/art/expansion_20261210/bramble_creeper.png" id="art"]
+[ext_resource type="Resource" path="res://data/skills/none.tres" id="none"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_bramble_burst.tres" id="a0"]
+
+[sub_resource type="AtlasTexture" id="Portrait"]
+atlas = ExtResource("art")
+region = Rect2(40, 560, 420, 420)
+filter_clip = true
+
+[resource]
+script = ExtResource("u")
+role = -1
+allegiance = 1
+unit_key = &"bramble_creeper"
+display_name = "Bramble Creeper"
+max_hp = 170
+attack = 18
+defense = 28
+magic_attack = 16
+magic_defense = 26
+footprint = 1
+link_skill_1 = ExtResource("none")
+link_skill_2 = ExtResource("none")
+link_skill_3 = ExtResource("none")
+portrait = SubResource("Portrait")
+full_body = ExtResource("art")
+xp_reward = 5
+hp_growth = 0.08
+allowed_stages = Array[int]([8, 9, 10, 12, 18, 20])
+encounter_actions = Array[Resource]([ExtResource("a0")])

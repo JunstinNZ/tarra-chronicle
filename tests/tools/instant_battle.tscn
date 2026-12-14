@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://scenes/battle/battle.tscn" id="battle"]
+[ext_resource type="Script" path="res://tests/tools/instant_battle.gd" id="instant"]
+[node name="Battle" instance=ExtResource("battle")]
+script = ExtResource("instant")
+progression_enabled = false
+resume_campaign = false
+cutins_enabled = false

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="WaveDefinition" format=3 uid="uid://dfec01fqqxkv5"]
+
+[ext_resource type="Resource" uid="uid://cwsv1xlbwieqh" path="res://data/units/enemies/campaign/goblin_king.tres" id="e0"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="u"]
+[ext_resource type="Script" uid="uid://dh24iihetndhj" path="res://scripts/content/wave_definition.gd" id="w"]
+
+[resource]
+script = ExtResource("w")
+enemy_level = 7
+reward_xp = 260
+wave_key = &"stage_004_wave_04"
+title = "Goblin King"
+enemies = Array[ExtResource("u")]([ExtResource("e0")])
+positions = Array[Vector2i]([Vector2i(2, 1)])
+random_spawn_patterns = 31
+hp_multiplier = 1.2
+offense_multiplier = 1.2

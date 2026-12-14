@@ -1,0 +1,9 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://scripts/effects/attacker_link_cuts.gd" id="script"]
+[ext_resource type="PackedScene" path="res://scenes/effects/attacker_link_panel.tscn" id="panel"]
+[node name="AttackerLinkCuts" type="Node2D"]
+z_index = 40
+script = ExtResource("script")
+[node name="AttackerOne" parent="." instance=ExtResource("panel")]
+[node name="AttackerTwo" parent="." instance=ExtResource("panel")]
+

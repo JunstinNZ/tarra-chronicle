@@ -1,0 +1,23 @@
+[
+	{
+		"milliseconds": 1914.199,
+		"path": "res://data/campaigns/main_campaign.tres",
+		"resources": 226.0,
+		"static_bytes": 83621633,
+		"texture_bytes": 268440246.0
+	},
+	{
+		"milliseconds": 1183.622,
+		"path": "res://data/catalogs/game_content.tres",
+		"resources": 320.0,
+		"static_bytes": 84003045,
+		"texture_bytes": 419430586.0
+	},
+	{
+		"milliseconds": 233.33,
+		"path": "res://scenes/battle/battle.tscn",
+		"resources": 392.0,
+		"static_bytes": 110786234,
+		"texture_bytes": 432450392.0
+	}
+]

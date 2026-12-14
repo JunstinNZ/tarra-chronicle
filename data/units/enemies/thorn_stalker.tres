@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="UnitDefinition" format=3 uid="uid://c05v2v00c51pn"]
+
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="1_2km1m"]
+[ext_resource type="Texture2D" uid="uid://r5xw3260dw21" path="res://assets/art/characters_v2/thorn_stalker.png" id="art_new"]
+[ext_resource type="Resource" uid="uid://dwjfru8a07tef" path="res://data/skills/none.tres" id="basic_empty_slot"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="u"]
+
+[ext_resource type="Resource" path="res://data/encounter_actions/x_venom_bite.tres" id="xa0"]
+[sub_resource type="AtlasTexture" id="Portrait"]
+atlas = ExtResource("art_new")
+region = Rect2(175, 105, 430, 430)
+filter_clip = true
+
+[resource]
+script = ExtResource("u")
+role = 1
+allegiance = 1
+weapon = 3
+action_interval = 2
+unit_key = &"thorn_stalker"
+display_name = "Thorn Stalker"
+max_hp = 150
+attack = 20
+magic_attack = 10
+link_skill_1 = ExtResource("basic_empty_slot")
+link_skill_2 = ExtResource("basic_empty_slot")
+link_skill_3 = ExtResource("basic_empty_slot")
+portrait = SubResource("Portrait")
+full_body = ExtResource("art_new")
+tactic = 1
+defense = 26
+magic_defense = 24
+hp_growth = 0.08
+allowed_stages = Array[int]([6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 20])
+encounter_actions = Array[Resource]([ExtResource("xa0")])

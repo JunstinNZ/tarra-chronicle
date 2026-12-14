@@ -1,0 +1,90 @@
+[gd_scene load_steps=6 format=3]
+[ext_resource type="FontVariation" path="res://assets/ui/themes/heading_font.tres" id="heading_font"]
+[ext_resource type="Script" path="res://scripts/effects/skill_cutin.gd" id="1"]
+[ext_resource type="Resource" path="res://data/units/allies/kain.tres" id="2"]
+[sub_resource type="Animation" id="Burst"]
+resource_name = "burst"
+length = 1.4
+tracks/0/type = "value"
+tracks/0/path = NodePath("Panel:modulate")
+tracks/0/interp = 1
+tracks/0/keys = {"times": PackedFloat32Array(0, 0.06, 1.22, 1.4), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 0, "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Panel/Portrait:position")
+tracks/1/interp = 1
+tracks/1/keys = {"times": PackedFloat32Array(0, 0.12, 1.22, 1.4), "transitions": PackedFloat32Array(0.4, 1, 1, 1), "update": 0, "values": [Vector2(-200, -40), Vector2(38, -40), Vector2(38, -40), Vector2(140, -40)]}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Panel/Flash:modulate")
+tracks/2/interp = 1
+tracks/2/keys = {"times": PackedFloat32Array(0, 0.025, 0.10, 1.4), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 0, "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.75), Color(1, 1, 1, 0), Color(1, 1, 1, 0)]}
+[sub_resource type="Animation" id="Reset"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/path = NodePath("Panel:modulate")
+tracks/0/keys = {"times": PackedFloat32Array(0), "transitions": PackedFloat32Array(1), "update": 0, "values": [Color(1, 1, 1, 1)]}
+[sub_resource type="AnimationLibrary" id="Library"]
+_data = {"RESET": SubResource("Reset"), "burst": SubResource("Burst")}
+
+[node name="SkillCutin" type="CanvasLayer"]
+layer = 3
+script = ExtResource("1")
+preview_definition = ExtResource("2")
+[node name="Panel" type="Control" parent="."]
+offset_top = 420.0
+offset_right = 720.0
+offset_bottom = 620.0
+mouse_filter = 2
+[node name="Backdrop" type="ColorRect" parent="Panel"]
+offset_right = 720.0
+offset_bottom = 200.0
+mouse_filter = 2
+color = Color(0.015, 0.025, 0.03, 0.94)
+[node name="Accent" type="ColorRect" parent="Panel"]
+offset_right = 720.0
+offset_bottom = 3.0
+mouse_filter = 2
+color = Color(0.54, 0.80, 0.83, 1)
+[node name="Portrait" type="TextureRect" parent="Panel"]
+offset_left = 38.0
+offset_top = -170.0
+offset_right = 318.0
+offset_bottom = 350.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+[node name="Name" type="Label" parent="Panel"]
+theme_override_fonts/font = ExtResource("heading_font")
+offset_left = 350.0
+offset_top = 25.0
+offset_right = 690.0
+offset_bottom = 65.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 24
+text = "Kain"
+[node name="Skill" type="Label" parent="Panel"]
+theme_override_fonts/font = ExtResource("heading_font")
+offset_left = 350.0
+offset_top = 67.0
+offset_right = 700.0
+offset_bottom = 118.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 36
+text = "Flash Slash"
+[node name="Links" type="Label" parent="Panel"]
+offset_left = 353.0
+offset_top = 130.0
+offset_right = 690.0
+offset_bottom = 162.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.54, 0.80, 0.83, 1)
+text = "4 LINK"
+[node name="Flash" type="ColorRect" parent="Panel"]
+modulate = Color(1, 1, 1, 0)
+offset_right = 720.0
+offset_bottom = 200.0
+mouse_filter = 2
+color = Color(1, 0.90, 0.70, 1)
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {&"": SubResource("Library")}
+

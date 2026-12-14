@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="StageDefinition" format=3]
+[ext_resource type="Texture2D" path="res://assets/art/backgrounds/thorn_forest_v1.png" id="background"]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="s"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/stages/stage_008/waves/wave_01.tres" id="w0"]
+[ext_resource type="Resource" path="res://data/stages/stage_008/waves/wave_02.tres" id="w1"]
+[ext_resource type="Resource" path="res://data/stages/stage_008/waves/wave_03.tres" id="w2"]
+[ext_resource type="Resource" path="res://data/stages/stage_008/waves/wave_04.tres" id="w3"]
+
+[resource]
+script = ExtResource("s")
+stage_key = &"stage_008"
+stage_number = 8
+display_name = "Bramble Hollow"
+recommended_level = 11
+victory_title = "Stage 8 Clear"
+victory_message = "The Bramble Heart has fallen!"
+waves = Array[ExtResource("w")]([ExtResource("w0"), ExtResource("w1"), ExtResource("w2"), ExtResource("w3")])
+background = ExtResource("background")
+story_pages = PackedStringArray("The Bramble Heart split open. Inside lay another shard of the wardstone, wrapped in roots as if the forest had tried to swallow its pain.\n\nWalter: \"It was protecting itself. Badly, but it was trying.\"", "Garr wrapped the shard in cloth. At once the grove ahead darkened, and a heavy roar shook the old roots.\n\nLena: \"That voice again. The Goblin King, but wrong.\"")

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="SkillDefinition" format=3 uid="uid://c3eabex8iwsdi"]
+
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="script"]
+
+[resource]
+script = ExtResource("script")
+skill_key = &"water"
+element = 2
+display_name = "Water Pulse"
+effect = 1
+target = 7
+area_pattern = 1
+allies_only = true
+minimum_participants = 3

@@ -1,0 +1,368 @@
+[
+  {
+    "growth": {
+      "atk": 0.1,
+      "def": 0.08,
+      "hp": 0.13,
+      "matk": 0.03,
+      "mdef": 0.05
+    },
+    "key": "kain",
+    "levels": [
+      {
+        "atk": 28,
+        "def": 32,
+        "hp": 145,
+        "level": 1,
+        "matk": 6,
+        "mdef": 20
+      },
+      {
+        "atk": 31,
+        "def": 35,
+        "hp": 164,
+        "level": 2,
+        "matk": 6,
+        "mdef": 21
+      },
+      {
+        "atk": 39,
+        "def": 42,
+        "hp": 220,
+        "level": 5,
+        "matk": 7,
+        "mdef": 24
+      },
+      {
+        "atk": 53,
+        "def": 55,
+        "hp": 315,
+        "level": 10,
+        "matk": 8,
+        "mdef": 29
+      },
+      {
+        "atk": 81,
+        "def": 81,
+        "hp": 503,
+        "level": 20,
+        "matk": 9,
+        "mdef": 39
+      },
+      {
+        "atk": 109,
+        "def": 106,
+        "hp": 692,
+        "level": 30,
+        "matk": 11,
+        "mdef": 49
+      }
+    ],
+    "name": "Kain"
+  },
+  {
+    "growth": {
+      "atk": 0.11,
+      "def": 0.07,
+      "hp": 0.15,
+      "matk": 0.02,
+      "mdef": 0.04
+    },
+    "key": "lena",
+    "levels": [
+      {
+        "atk": 32,
+        "def": 30,
+        "hp": 160,
+        "level": 1,
+        "matk": 4,
+        "mdef": 16
+      },
+      {
+        "atk": 36,
+        "def": 32,
+        "hp": 184,
+        "level": 2,
+        "matk": 4,
+        "mdef": 17
+      },
+      {
+        "atk": 46,
+        "def": 38,
+        "hp": 256,
+        "level": 5,
+        "matk": 4,
+        "mdef": 19
+      },
+      {
+        "atk": 64,
+        "def": 49,
+        "hp": 376,
+        "level": 10,
+        "matk": 5,
+        "mdef": 22
+      },
+      {
+        "atk": 99,
+        "def": 70,
+        "hp": 616,
+        "level": 20,
+        "matk": 6,
+        "mdef": 28
+      },
+      {
+        "atk": 134,
+        "def": 91,
+        "hp": 856,
+        "level": 30,
+        "matk": 6,
+        "mdef": 35
+      }
+    ],
+    "name": "Lena"
+  },
+  {
+    "growth": {
+      "atk": 0.1,
+      "def": 0.05,
+      "hp": 0.1,
+      "matk": 0.04,
+      "mdef": 0.05
+    },
+    "key": "erin",
+    "levels": [
+      {
+        "atk": 26,
+        "def": 20,
+        "hp": 120,
+        "level": 1,
+        "matk": 8,
+        "mdef": 20
+      },
+      {
+        "atk": 29,
+        "def": 21,
+        "hp": 132,
+        "level": 2,
+        "matk": 8,
+        "mdef": 21
+      },
+      {
+        "atk": 36,
+        "def": 24,
+        "hp": 168,
+        "level": 5,
+        "matk": 9,
+        "mdef": 24
+      },
+      {
+        "atk": 49,
+        "def": 29,
+        "hp": 228,
+        "level": 10,
+        "matk": 11,
+        "mdef": 29
+      },
+      {
+        "atk": 75,
+        "def": 39,
+        "hp": 348,
+        "level": 20,
+        "matk": 14,
+        "mdef": 39
+      },
+      {
+        "atk": 101,
+        "def": 49,
+        "hp": 468,
+        "level": 30,
+        "matk": 17,
+        "mdef": 49
+      }
+    ],
+    "name": "Erin"
+  },
+  {
+    "growth": {
+      "atk": 0.03,
+      "def": 0.04,
+      "hp": 0.1,
+      "matk": 0.11,
+      "mdef": 0.08
+    },
+    "key": "guard",
+    "levels": [
+      {
+        "atk": 6,
+        "def": 16,
+        "hp": 115,
+        "level": 1,
+        "matk": 28,
+        "mdef": 30
+      },
+      {
+        "atk": 6,
+        "def": 17,
+        "hp": 127,
+        "level": 2,
+        "matk": 31,
+        "mdef": 32
+      },
+      {
+        "atk": 7,
+        "def": 19,
+        "hp": 161,
+        "level": 5,
+        "matk": 40,
+        "mdef": 40
+      },
+      {
+        "atk": 8,
+        "def": 22,
+        "hp": 219,
+        "level": 10,
+        "matk": 56,
+        "mdef": 52
+      },
+      {
+        "atk": 9,
+        "def": 28,
+        "hp": 334,
+        "level": 20,
+        "matk": 87,
+        "mdef": 76
+      },
+      {
+        "atk": 11,
+        "def": 35,
+        "hp": 449,
+        "level": 30,
+        "matk": 117,
+        "mdef": 100
+      }
+    ],
+    "name": "Garr"
+  },
+  {
+    "growth": {
+      "atk": 0.02,
+      "def": 0.03,
+      "hp": 0.09,
+      "matk": 0.12,
+      "mdef": 0.07
+    },
+    "key": "lucian",
+    "levels": [
+      {
+        "atk": 5,
+        "def": 14,
+        "hp": 110,
+        "level": 1,
+        "matk": 30,
+        "mdef": 28
+      },
+      {
+        "atk": 5,
+        "def": 14,
+        "hp": 120,
+        "level": 2,
+        "matk": 34,
+        "mdef": 30
+      },
+      {
+        "atk": 5,
+        "def": 16,
+        "hp": 150,
+        "level": 5,
+        "matk": 44,
+        "mdef": 36
+      },
+      {
+        "atk": 6,
+        "def": 18,
+        "hp": 199,
+        "level": 10,
+        "matk": 62,
+        "mdef": 46
+      },
+      {
+        "atk": 7,
+        "def": 22,
+        "hp": 298,
+        "level": 20,
+        "matk": 98,
+        "mdef": 65
+      },
+      {
+        "atk": 8,
+        "def": 26,
+        "hp": 397,
+        "level": 30,
+        "matk": 134,
+        "mdef": 85
+      }
+    ],
+    "name": "Lucian"
+  },
+  {
+    "growth": {
+      "atk": 0.03,
+      "def": 0.05,
+      "hp": 0.12,
+      "matk": 0.1,
+      "mdef": 0.09
+    },
+    "key": "sera",
+    "levels": [
+      {
+        "atk": 8,
+        "def": 20,
+        "hp": 130,
+        "level": 1,
+        "matk": 24,
+        "mdef": 32
+      },
+      {
+        "atk": 8,
+        "def": 21,
+        "hp": 146,
+        "level": 2,
+        "matk": 26,
+        "mdef": 35
+      },
+      {
+        "atk": 9,
+        "def": 24,
+        "hp": 192,
+        "level": 5,
+        "matk": 34,
+        "mdef": 44
+      },
+      {
+        "atk": 10,
+        "def": 29,
+        "hp": 270,
+        "level": 10,
+        "matk": 46,
+        "mdef": 58
+      },
+      {
+        "atk": 13,
+        "def": 39,
+        "hp": 426,
+        "level": 20,
+        "matk": 70,
+        "mdef": 87
+      },
+      {
+        "atk": 15,
+        "def": 49,
+        "hp": 582,
+        "level": 30,
+        "matk": 94,
+        "mdef": 116
+      }
+    ],
+    "name": "Walter"
+  }
+]

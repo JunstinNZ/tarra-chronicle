@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="CampaignDefinition" format=3]
+[ext_resource type="Script" path="res://scripts/content/campaign_definition.gd" id="campaign_type"]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="stage_type"]
+[ext_resource type="Resource" path="res://data/stages/stage_001/stage.tres" id="stage1"]
+[ext_resource type="Resource" path="res://data/stages/stage_002/stage.tres" id="stage2"]
+[ext_resource type="Resource" path="res://data/stages/stage_003/stage.tres" id="stage3"]
+[ext_resource type="Resource" path="res://data/stages/stage_004/stage.tres" id="stage4"]
+[ext_resource type="Resource" path="res://data/stages/stage_005/stage.tres" id="stage5"]
+[ext_resource type="Resource" path="res://data/stages/stage_006/stage.tres" id="stage6"]
+[ext_resource type="Resource" path="res://data/stages/stage_007/stage.tres" id="stage7"]
+[ext_resource type="Resource" path="res://data/stages/stage_008/stage.tres" id="stage8"]
+[ext_resource type="Resource" path="res://data/stages/stage_009/stage.tres" id="stage9"]
+[ext_resource type="Resource" path="res://data/stages/stage_010/stage.tres" id="stage10"]
+[ext_resource type="Resource" path="res://data/stages/stage_011/stage.tres" id="stage11"]
+[ext_resource type="Resource" path="res://data/stages/stage_012/stage.tres" id="stage12"]
+[ext_resource type="Resource" path="res://data/stages/stage_013/stage.tres" id="stage13"]
+[ext_resource type="Resource" path="res://data/stages/stage_014/stage.tres" id="stage14"]
+[ext_resource type="Resource" path="res://data/stages/stage_015/stage.tres" id="stage15"]
+[ext_resource type="Resource" path="res://data/stages/stage_016/stage.tres" id="stage16"]
+[ext_resource type="Resource" path="res://data/stages/stage_017/stage.tres" id="stage17"]
+[ext_resource type="Resource" path="res://data/stages/stage_018/stage.tres" id="stage18"]
+[ext_resource type="Resource" path="res://data/stages/stage_019/stage.tres" id="stage19"]
+[ext_resource type="Resource" path="res://data/stages/stage_020/stage.tres" id="stage20"]
+[ext_resource type="Resource" path="res://data/stages/stage_000/stage.tres" id="tutorial"]
+[resource]
+tutorial_stage = ExtResource("tutorial")
+script = ExtResource("campaign_type")
+tutorial_stage = ExtResource("tutorial")
+campaign_key = &"main_campaign"
+target_stage_count = 30
+stages = Array[ExtResource("stage_type")]([ExtResource("stage1"), ExtResource("stage2"), ExtResource("stage3"), ExtResource("stage4"), ExtResource("stage5"), ExtResource("stage6"), ExtResource("stage7"), ExtResource("stage8"), ExtResource("stage9"), ExtResource("stage10"), ExtResource("stage11"), ExtResource("stage12"), ExtResource("stage13"), ExtResource("stage14"), ExtResource("stage15"), ExtResource("stage16"), ExtResource("stage17"), ExtResource("stage18"), ExtResource("stage19"), ExtResource("stage20")])
+

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="UnitDefinition" format=3 uid="uid://bticdark62pv7"]
+
+[ext_resource type="Script" path="res://scripts/data/unit_definition.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/portraits.png" id="2"]
+[ext_resource type="Script" path="res://scripts/data/skill_definition.gd" id="3_il8jy"]
+
+[sub_resource type="AtlasTexture" id="Portrait"]
+atlas = ExtResource("2")
+region = Rect2(0, 836, 418, 418)
+filter_clip = true
+
+[resource]
+script = ExtResource("1")
+display_name = "Ashen Soldier"
+max_hp = 40
+attack = 10
+skill_name = "Rend"
+portrait = SubResource("Portrait")
+

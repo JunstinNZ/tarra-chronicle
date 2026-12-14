@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SkillDefinition" format=3 uid="uid://yuwi7qptd8wn"]
+
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="type"]
+
+[resource]
+script = ExtResource("type")
+skill_key = &"holy_restore"
+element = 4
+display_name = "Holy Restore"
+effect = 2
+target = 3
+activation_chance = 50.0
+heal_multiplier = 4.0

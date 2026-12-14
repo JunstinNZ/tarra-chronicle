@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CampShopDefinition" format=3 uid="uid://xnrtoj7loao2"]
+
+[ext_resource type="Script" uid="uid://c5mnnyuiurio5" path="res://scripts/content/camp_shop_definition.gd" id="script"]
+
+[resource]
+script = ExtResource("script")
+training_cost_per_level = 15
+training_xp = 150
+ordinary_gold = 10
+ordinary_per_stage = 3
+boss_gold = 60
+boss_per_stage = 25
+wave_gold = 30
+wave_per_stage = 15
+clear_gold = 150
+clear_per_stage = 60

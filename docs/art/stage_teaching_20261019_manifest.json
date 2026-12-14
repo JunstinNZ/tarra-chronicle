@@ -1,0 +1,74 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-10-19",
+  "entries": [
+    {
+      "key": "slime_marsh",
+      "prompt": "Use case: stylized-concept. Original hand-painted Japanese fantasy tactical RPG environment background, portrait 2:3 composition for a six by eight tile board overlay. A luminous dewy meadow and shallow freshwater marsh, gentle turquoise pond, mossy wet soil and clover, reeds at edges, distant willow trees, soft morning mist. Open readable central ground occupying most of image, subtle broad path through marsh, no characters, no slimes, no grid, no interface, no text. Detailed fine ink and watercolor gouache illustration, atmospheric natural colors, bright enough battlefield, darker framing corners, no 3D render.",
+      "transparent_background": false,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-e35b3c83-9e8b-4bb6-a7b6-ccdd54803b3a.png",
+      "path": "assets/art/backgrounds/slime_marsh_v1.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "5cab1fe63eca6a762db2855d220ef1045bf20ff4b04792c2c4c2aac2a0398f64"
+    },
+    {
+      "key": "skeleton_crypt",
+      "prompt": "Use case: stylized-concept. Original hand-painted Japanese fantasy tactical RPG environment background, portrait 2:3 composition for six by eight tile board overlay. Ancient ruined burial crypt open courtyard, weathered pale stone floor through center, mossy tomb arches and broken burial niches at edges, distant shadowed mausoleum, cool slate blue moonlight with sparse warm fire braziers. Readable open middle across most image, modest perspective, eerie but clear lighting. Fine ink watercolor gouache illustration. No characters, no skeleton figures, no grid, no interface, no text, no 3D render.",
+      "transparent_background": false,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-dc5d3a19-56cc-453a-aad2-38190e0065d6.png",
+      "path": "assets/art/backgrounds/skeleton_crypt_v1.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "892a102f1016cdb006b30eb4295ce149d04a5276459fcc69212537ac128d3f7f"
+    },
+    {
+      "key": "slime_charger",
+      "prompt": "Use case: stylized-concept. Original fantasy RPG enemy full-body isolated on genuine transparent background. A SMALL BLUE CHARGING SLIME, translucent azure jelly creature flattened into a forward leaning teardrop, two unmistakable short ivory horn-like ridges and a pointed crest, tiny fierce eyes, energetic crouched charging pose. Readable distinct silhouette at tiny portrait size. Entire body visible with generous margins, single creature only, detailed expressive Japanese fantasy ink and watercolor gouache concept illustration, nuanced blue translucent jelly surface, not plastic 3D, no ground, no shadow rectangle, no scenery, no words, no UI. At least 1024 pixels per side.",
+      "transparent_background": true,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-8d913bb0-ebec-4081-93c0-1cc87cef34d3.png",
+      "path": "assets/art/enemies_20261019/slime_charger.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "05f1c62be4f03ffd376e19277c6af1864e263b98de29a936cd39af0340bdd583",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "portrait_crop": [
+        0,
+        0,
+        1254,
+        1254
+      ]
+    },
+    {
+      "key": "slime_splitter",
+      "prompt": "Use case: stylized-concept. Original fantasy RPG enemy full-body isolated on genuine transparent background. A SMALL GREEN SPLITTING SLIME, translucent emerald jelly with clearly visible budding rounded lobes on both shoulders and one smaller blue jelly bud suspended inside the central body, gentle menacing eyes, squat three-lobed silhouette. Readable at tiny portrait size, distinct from plain round slime and from charging blue slime. Entire body visible with generous margins, single creature only, detailed expressive Japanese fantasy ink and watercolor gouache concept illustration, nuanced translucent jelly, not plastic 3D, no ground, no shadow rectangle, no scenery, no words, no UI. At least 1024 pixels per side.",
+      "transparent_background": true,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-e2928ea6-1fa0-48ae-bb69-acec77a8d879.png",
+      "path": "assets/art/enemies_20261019/slime_splitter.png",
+      "size": [
+        1333,
+        1180
+      ],
+      "sha256": "fe785710320ee124f8aa2421aeeef98778f5075ef3fa799481e7477bd625e955",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "portrait_crop": [
+        76,
+        0,
+        1180,
+        1180
+      ]
+    }
+  ]
+}

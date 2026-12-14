@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="StageDefinition" format=3]
+[ext_resource type="Texture2D" path="res://assets/art/backgrounds/saltmarsh_shore_v1.png" id="background"]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="s"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/stages/stage_012/waves/wave_01.tres" id="w0"]
+[ext_resource type="Resource" path="res://data/stages/stage_012/waves/wave_02.tres" id="w1"]
+[ext_resource type="Resource" path="res://data/stages/stage_012/waves/wave_03.tres" id="w2"]
+[ext_resource type="Resource" path="res://data/stages/stage_012/waves/wave_04.tres" id="w3"]
+
+[resource]
+script = ExtResource("s")
+stage_key = &"stage_012"
+stage_number = 12
+display_name = "Drowned Causeway"
+recommended_level = 14
+victory_title = "Stage 12 Clear"
+victory_message = "The Brine King has fallen!"
+waves = Array[ExtResource("w")]([ExtResource("w0"), ExtResource("w1"), ExtResource("w2"), ExtResource("w3")])
+background = ExtResource("background")
+story_pages = PackedStringArray("The Brine King burst into a spray of seawater and left a crust of salt shaped like a crown.\n\nErin: \"Even as an echo, he kept the little ones close. Some habits are stronger than curses.\"", "Under the causeway, a grotto breathed in and out with the tide. Something enormous waited in the dark water.\n\nWalter: \"Stay together. The current in there will try to pull us apart.\"")

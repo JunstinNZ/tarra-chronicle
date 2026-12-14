@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SkillDefinition" format=3 uid="uid://qxkjruawrl5j"]
+
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="s"]
+
+[resource]
+script = ExtResource("s")
+skill_key = &"role_mage_2"
+display_name = "Arcane Mastery"
+effect = 5
+target = 3
+allies_only = true
+attack_stat = 1
+attack_bonus = 0.05

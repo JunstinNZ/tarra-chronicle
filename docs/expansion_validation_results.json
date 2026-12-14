@@ -1,0 +1,136 @@
+{
+  "date": "2026-10-16",
+  "godot": "4.7.2 standard",
+  "full_suite_count": 29,
+  "results": [
+    {
+      "Test": "advanced_ai_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "affinity_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "attacker_link_count_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "audio_routing_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "balance_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "basic_attack_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "battle_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "campaign_balance_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "content_library_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "content_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "drag_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "expansion_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "inspection_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "landscape_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "layout_reload_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "link_one_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "link_slot_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "localization_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "mobile_cards_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "party_roles_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "pause_log_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "progression_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "range_preview_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "readable_log_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "start_wave_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "target_pulse_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "telegraph_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "terra_rules_test.gd",
+      "Exit": 0
+    },
+    {
+      "Test": "unit_reload_test.gd",
+      "Exit": 0
+    }
+  ],
+  "followup": [
+    "content_test (headless)",
+    "localization_test (headless)",
+    "mobile_cards_test (headless)",
+    "audio_routing_test (graphics and actual output samples)"
+  ],
+  "previews": "Five stages/bosses, full-body cut-in and 18-unit roster rendered and inspected",
+  "limitations": [
+    "Controlled balance excludes enemy turns",
+    "Human difficulty playthrough remains unverified",
+    "Android device/APK validation remains unverified",
+    "Environment certificate-store startup message persists"
+  ]
+}

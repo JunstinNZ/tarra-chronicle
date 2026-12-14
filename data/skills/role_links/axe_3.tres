@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="SkillDefinition" format=3 uid="uid://blvb7o103qm2v"]
+
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="s"]
+
+[resource]
+script = ExtResource("s")
+skill_key = &"role_axe_3"
+weapon = 2
+display_name = "Axe Horizon"
+target = 7
+area_pattern = 1
+allies_only = true
+full_line = true
+line_width = 3

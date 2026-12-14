@@ -1,0 +1,108 @@
+[gd_resource type="Theme" format=3 uid="uid://bx0jl38kumknq"]
+
+[ext_resource type="FontVariation" uid="uid://c02s1jwo48wkb" path="res://assets/ui/themes/body_font.tres" id="body"]
+[ext_resource type="Texture2D" uid="uid://ckkda0ycmsmgm" path="res://assets/ui/frames/plaque_disabled.png" id="fr_disabled"]
+[ext_resource type="Texture2D" uid="uid://bu2xyd8cmuuem" path="res://assets/ui/frames/button_gold.png" id="fr_gold"]
+[ext_resource type="Texture2D" uid="uid://bct452xsp00jc" path="res://assets/ui/frames/button_gold_hover.png" id="fr_gold_hover"]
+[ext_resource type="Texture2D" uid="uid://cpgby5fhbt1e1" path="res://assets/ui/frames/button_gold_pressed.png" id="fr_gold_pressed"]
+[ext_resource type="Texture2D" uid="uid://c8bjtnyrt8yod" path="res://assets/ui/frames/plaque_hover.png" id="fr_hover"]
+[ext_resource type="Texture2D" uid="uid://4ri50fsoa7yi" path="res://assets/ui/frames/plaque.png" id="fr_plaque"]
+[ext_resource type="Texture2D" uid="uid://ch3vsorismf53" path="res://assets/ui/frames/plaque_pressed.png" id="fr_pressed"]
+
+[sub_resource type="StyleBoxTexture" id="ButtonDisabled"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+texture = ExtResource("fr_disabled")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="ButtonHover"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+texture = ExtResource("fr_hover")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="ButtonNormal"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+texture = ExtResource("fr_plaque")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="ButtonPressed"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+texture = ExtResource("fr_pressed")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="GoldHover"]
+content_margin_left = 36.0
+content_margin_top = 10.0
+content_margin_right = 36.0
+content_margin_bottom = 10.0
+texture = ExtResource("fr_gold_hover")
+texture_margin_left = 30.0
+texture_margin_top = 20.0
+texture_margin_right = 30.0
+texture_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxTexture" id="GoldNormal"]
+content_margin_left = 36.0
+content_margin_top = 10.0
+content_margin_right = 36.0
+content_margin_bottom = 10.0
+texture = ExtResource("fr_gold")
+texture_margin_left = 30.0
+texture_margin_top = 20.0
+texture_margin_right = 30.0
+texture_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxTexture" id="GoldPressed"]
+content_margin_left = 36.0
+content_margin_top = 10.0
+content_margin_right = 36.0
+content_margin_bottom = 10.0
+texture = ExtResource("fr_gold_pressed")
+texture_margin_left = 30.0
+texture_margin_top = 20.0
+texture_margin_right = 30.0
+texture_margin_bottom = 20.0
+
+[resource]
+default_font = ExtResource("body")
+default_font_size = 16
+Button/colors/font_color = Color(0.96, 0.92, 0.82, 1)
+Button/colors/font_disabled_color = Color(0.6, 0.6, 0.56, 1)
+Button/colors/font_hover_color = Color(1, 0.97, 0.88, 1)
+Button/colors/font_pressed_color = Color(0.9, 0.82, 0.6, 1)
+Button/styles/disabled = SubResource("ButtonDisabled")
+Button/styles/hover = SubResource("ButtonHover")
+Button/styles/normal = SubResource("ButtonNormal")
+Button/styles/pressed = SubResource("ButtonPressed")
+GoldButton/base_type = &"Button"
+GoldButton/colors/font_color = Color(0.17, 0.1, 0.03, 1)
+GoldButton/colors/font_focus_color = Color(0.17, 0.1, 0.03, 1)
+GoldButton/colors/font_hover_color = Color(0.12, 0.07, 0.02, 1)
+GoldButton/colors/font_pressed_color = Color(0.2, 0.12, 0.04, 1)
+GoldButton/styles/hover = SubResource("GoldHover")
+GoldButton/styles/normal = SubResource("GoldNormal")
+GoldButton/styles/pressed = SubResource("GoldPressed")
+Label/colors/font_color = Color(0.87, 0.86, 0.8, 1)

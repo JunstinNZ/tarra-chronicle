@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="WaveDefinition" format=3 uid="uid://bd2lx63elekd8"]
+
+[ext_resource type="Resource" uid="uid://d3xq1r2bhb2h3" path="res://data/units/enemies/new_roster/goblin_healer.tres" id="e0"]
+[ext_resource type="Resource" uid="uid://dg3ewtcck0k8r" path="res://data/units/enemies/campaign/goblin_self_mender.tres" id="e1"]
+[ext_resource type="Resource" uid="uid://gskqeu3rb56c" path="res://data/units/enemies/campaign/goblin_caster_guard.tres" id="e2"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="u"]
+[ext_resource type="Script" uid="uid://dh24iihetndhj" path="res://scripts/content/wave_definition.gd" id="w"]
+
+[resource]
+script = ExtResource("w")
+enemy_level = 7
+reward_xp = 140
+wave_key = &"stage_005_wave_01"
+title = "Healing Rituals"
+enemies = Array[ExtResource("u")]([ExtResource("e0"), ExtResource("e1"), ExtResource("e2")])
+positions = Array[Vector2i]([Vector2i(1, 2), Vector2i(4, 2), Vector2i(2, 0)])
+random_spawn_patterns = 31
+hp_multiplier = 1.2
+offense_multiplier = 1.2

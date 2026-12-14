@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="StageDefinition" format=3]
+[ext_resource type="Texture2D" path="res://assets/art/backgrounds/storm_cliffs_v1.png" id="background"]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="s"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/stages/stage_015/waves/wave_01.tres" id="w0"]
+[ext_resource type="Resource" path="res://data/stages/stage_015/waves/wave_02.tres" id="w1"]
+[ext_resource type="Resource" path="res://data/stages/stage_015/waves/wave_03.tres" id="w2"]
+[ext_resource type="Resource" path="res://data/stages/stage_015/waves/wave_04.tres" id="w3"]
+[ext_resource type="Resource" path="res://data/stages/stage_015/waves/wave_05.tres" id="w4"]
+
+[resource]
+script = ExtResource("s")
+stage_key = &"stage_015"
+stage_number = 15
+display_name = "Titan's Peak"
+recommended_level = 17
+victory_title = "Stage 15 Clear"
+victory_message = "Orun, the Storm Titan, lowers the sky!"
+waves = Array[ExtResource("w")]([ExtResource("w0"), ExtResource("w1"), ExtResource("w2"), ExtResource("w3"), ExtResource("w4")])
+background = ExtResource("background")
+story_pages = PackedStringArray("Orun lowered his arms. The storm thinned to rain, and the rain to mist.\n\nOrun: \"I held the sky so the crack would not reach it. I forgot why I was holding it.\"", "From the peak, the travelers saw where every crack led: an iron pass in the mountains, and beyond it, a tower with a bell.\n\nGarr: \"The seal's heart. That is where all of this began.\"")

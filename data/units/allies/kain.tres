@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="UnitDefinition" format=3 uid="uid://b6b2dv1xrgwal"]
+
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cc2j2wv6iwvwv" path="res://assets/art/party_20261020/kain.png" id="art_new"]
+[ext_resource type="Resource" path="res://data/skills/role_links/sword_1.tres" id="role_slot_1"]
+[ext_resource type="Resource" uid="uid://bg5q1xtmc12cx" path="res://data/skills/role_links/sword_2.tres" id="role_slot_2"]
+[ext_resource type="Resource" uid="uid://bo1udqdkav75q" path="res://data/skills/role_links/sword_3.tres" id="role_slot_3"]
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="skill_type"]
+
+[sub_resource type="AtlasTexture" id="Portrait"]
+atlas = ExtResource("art_new")
+region = Rect2(450, 0, 470, 470)
+filter_clip = true
+
+[resource]
+script = ExtResource("1")
+weapon = 1
+unit_key = &"kain"
+display_name = "Kain"
+max_hp = 145
+attack = 28
+defense = 32
+magic_attack = 6
+magic_defense = 20
+link_skill_1 = ExtResource("role_slot_1")
+link_skill_2 = ExtResource("role_slot_2")
+link_skill_3 = ExtResource("role_slot_3")
+skill_name = "Flash Slash"
+portrait = SubResource("Portrait")
+full_body = ExtResource("art_new")
+accent = Color(0.85, 0.8, 0.66, 1)
+hp_growth = 0.13
+individual_stat_growth = true
+physical_attack_growth = 0.1
+magical_attack_growth = 0.03
+physical_defense_growth = 0.08
+magical_defense_growth = 0.05

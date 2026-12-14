@@ -1,0 +1,87 @@
+{
+  "assets": [
+    {
+      "sha256": "16189B2070151B9CDCBD07E15989A9FB0DCE89E894134F67692EC9F4EEFE631D",
+      "path": "assets/art/effects/cethiel/1/Classic_01.png"
+    },
+    {
+      "sha256": "A3D2C6CD354CFAB75D1AB964D2B580C1F3144061D3C2361A2C46A504DF6B7DB9",
+      "path": "assets/art/effects/cethiel/1/Classic_02.png"
+    },
+    {
+      "sha256": "2CE1C82DA724C9DDB679D12E115315EFB20439D86B64BB71D458B2B1D0E29C83",
+      "path": "assets/art/effects/cethiel/1/Classic_03.png"
+    },
+    {
+      "sha256": "5152DF40DE39BC8747655E4B2C5FBD8FDE73D238E206DC3724AB01FFEB1C9DC6",
+      "path": "assets/art/effects/cethiel/1/Classic_04.png"
+    },
+    {
+      "sha256": "8CEFC4715621B0428E5A02797007B783AAD793BB7C0892F3F785AE369CEFCEC8",
+      "path": "assets/art/effects/cethiel/1/Classic_05.png"
+    },
+    {
+      "sha256": "4778452DA88178C77984ED07B6FBE3BF7DF7036C5FFD8C9EFFAFC6B9DA05AE74",
+      "path": "assets/art/effects/cethiel/1/Classic_06.png"
+    },
+    {
+      "sha256": "B6EC88EB7CBC400842B9BD0528E6BFF329173EF2B3C7A2E671B9E495AC5A0BDD",
+      "path": "assets/art/effects/cethiel/2/Classic_07.png"
+    },
+    {
+      "sha256": "8BBE139A3C642B69E71AE11C3E66615D94B60A5C7E0480739CA12610F574646F",
+      "path": "assets/art/effects/cethiel/2/Classic_08.png"
+    },
+    {
+      "sha256": "A3CB7DB598EDDB34DA2320FAE11A9A95BC7C1E95E2874A6FD61862231C5F0BB8",
+      "path": "assets/art/effects/cethiel/2/Classic_09.png"
+    },
+    {
+      "sha256": "F1178840C109311FD477F0555CA2DCD86E736407B47E64D66EA3A6A9C5DD78F5",
+      "path": "assets/art/effects/cethiel/2/Classic_10.png"
+    },
+    {
+      "sha256": "2E5F911344A2A6DD86897BDFCDEFEB2C008A0A21593A0811D1A886D579ED3F75",
+      "path": "assets/art/effects/cethiel/2/Classic_11.png"
+    },
+    {
+      "sha256": "149927ED3709517770BBD123BC47B83D47C14A4EE84CEDE60BFCAF7DBFF2157A",
+      "path": "assets/art/effects/cethiel/2/Classic_12.png"
+    },
+    {
+      "sha256": "908B3EE918BFBFEC41A23D3525845FC12B0AA5D0682EACAFBCD26B4324EEDB94",
+      "path": "assets/art/effects/cethiel/5/Classic_25.png"
+    },
+    {
+      "sha256": "18FA6213E71C7F65ACA0CCDEBC850559B4EF2DCE8E1F4DC8400DC0C2D7C3DBF9",
+      "path": "assets/art/effects/cethiel/5/Classic_26.png"
+    },
+    {
+      "sha256": "766E93D732E54CB552B577725398856A2D9AF377A49B7B5C93BF2EE69F37B409",
+      "path": "assets/art/effects/cethiel/5/Classic_27.png"
+    },
+    {
+      "sha256": "77DE82DF9B37A974984820952BDC6846D1740940003A5AA8E34019764080E1BD",
+      "path": "assets/art/effects/cethiel/5/Classic_28.png"
+    },
+    {
+      "sha256": "48296D9DCCB4B89010894012F348D1377BF9DF85B772F2388563EED4BFE5EC88",
+      "path": "assets/art/effects/cethiel/5/Classic_29.png"
+    },
+    {
+      "sha256": "21B0A3289783364A06AFB82563BA7687A367A791CEA4FA104F6CE6E0049E8B85",
+      "path": "assets/art/effects/cethiel/5/Classic_30.png"
+    }
+  ],
+  "license": "CC0-1.0",
+  "source_pixels_modified": false,
+  "archive": "https://opengameart.org/sites/default/files/Classic.zip",
+  "author": "Cethiel",
+  "date": "2026-10-21",
+  "source": "https://opengameart.org/content/weapon-slash-effect",
+  "variants": {
+    "axe": 2,
+    "sword": 1,
+    "bow": 5
+  }
+}

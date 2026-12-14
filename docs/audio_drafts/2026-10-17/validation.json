@@ -1,0 +1,69 @@
+{
+  "format": "44.1kHz stereo PCM16",
+  "files_checked": 15,
+  "all_passed": true,
+  "checks": [
+    {
+      "file": "bgm_glassbound_march_loop.wav",
+      "ok": true
+    },
+    {
+      "file": "bgm_listening_preview.wav",
+      "ok": true
+    },
+    {
+      "file": "sfx/ui_confirm.wav",
+      "ok": true
+    },
+    {
+      "file": "sfx/ui_cancel.wav",
+      "ok": true
+    },
+    {
+      "file": "sfx/unit_pickup.wav",
+      "ok": true
+    },
+    {
+      "file": "sfx/unit_place.wav",
+      "ok": true
+    },
+    {
+      "file": "sfx/sword_slash.wav",
+      "ok": true
+    },
+    {
+      "file": "sfx/axe_impact.wav",
+      "ok": true
+    },
+    {
+      "file": "sfx/arrow_release.wav",
+      "ok": true
+    },
+    {
+      "file": "sfx/fire_burst.wav",
+      "ok": true
+    },
+    {
+      "file": "sfx/water_pulse.wav",
+      "ok": true
+    },
+    {
+      "file": "sfx/lightning_crack.wav",
+      "ok": true
+    },
+    {
+      "file": "sfx/holy_heal.wav",
+      "ok": true
+    },
+    {
+      "file": "sfx/link_activate.wav",
+      "ok": true
+    },
+    {
+      "file": "sfx_listening_reel.wav",
+      "ok": true
+    }
+  ],
+  "loop_endpoint_jump": 0.0,
+  "manual_listening": "Not performed; audio input unavailable. User review required."
+}

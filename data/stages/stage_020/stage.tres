@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="StageDefinition" format=3]
+[ext_resource type="Texture2D" path="res://assets/art/backgrounds/bell_tower_v1.png" id="background"]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="s"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/stages/stage_020/waves/wave_01.tres" id="w0"]
+[ext_resource type="Resource" path="res://data/stages/stage_020/waves/wave_02.tres" id="w1"]
+[ext_resource type="Resource" path="res://data/stages/stage_020/waves/wave_03.tres" id="w2"]
+[ext_resource type="Resource" path="res://data/stages/stage_020/waves/wave_04.tres" id="w3"]
+[ext_resource type="Resource" path="res://data/stages/stage_020/waves/wave_05.tres" id="w4"]
+
+[resource]
+script = ExtResource("s")
+stage_key = &"stage_020"
+stage_number = 20
+display_name = "Seal's Heart"
+recommended_level = 21
+victory_title = "Stage 20 Clear"
+victory_message = "The bell rings once, and the seal is whole."
+waves = Array[ExtResource("w")]([ExtResource("w0"), ExtResource("w1"), ExtResource("w2"), ExtResource("w3"), ExtResource("w4")])
+background = ExtResource("background")
+story_pages = PackedStringArray("The Bell Caller fell silent. It had been born from the seal itself: the loneliness of something made to hold the valley together forever.\n\nBell Caller: \"I only wanted everyone close. I didn't know how to ask.\"", "Garr laid every shard into the bell's crack, and the six travelers placed their hands on the seal together. Their resonance flowed into it: six free voices, none drowning out another.\n\nThe bell rang once, softly, and the crack closed.", "Across the forest, the shore and the mountains, every creature woke free.\n\nErin: \"So, where to next?\"\nKain: \"Wherever we choose. Together.\"\n\nThe End.")

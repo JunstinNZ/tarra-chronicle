@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="WaveDefinition" format=3]
+[ext_resource type="Script" path="res://scripts/content/unit_definition.gd" id="u"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/units/enemies/campaign/goblin_hexbinder.tres" id="e0"]
+[ext_resource type="Resource" path="res://data/units/enemies/campaign/goblin_self_mender.tres" id="e1"]
+[ext_resource type="Resource" path="res://data/units/enemies/campaign/goblin_caster_guard.tres" id="e2"]
+[ext_resource type="Resource" path="res://data/units/enemies/new_roster/goblin_bow.tres" id="e3"]
+
+[resource]
+script = ExtResource("w")
+enemy_level = 18
+reward_xp = 256
+wave_key = &"stage_019_wave_02"
+title = "Voices in the Bell"
+enemies = Array[ExtResource("u")]([ExtResource("e0"), ExtResource("e1"), ExtResource("e2"), ExtResource("e3")])
+positions = Array[Vector2i]([Vector2i(0, 1), Vector2i(5, 1), Vector2i(2, 0), Vector2i(3, 3)])
+random_spawn_patterns = 31
+hp_multiplier = 1.35
+offense_multiplier = 1.35

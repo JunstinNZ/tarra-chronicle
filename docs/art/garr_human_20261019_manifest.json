@@ -1,0 +1,19 @@
+{
+  "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-3eb8c70a-2892-438e-ad39-dff82d880283.png",
+  "asset": "assets/art/characters_v3/garr_human.png",
+  "prompt": "Original hand-painted Japanese fantasy tactical RPG full-body ally illustration. Garr fully HUMAN adult male water mage about 35, athletic human, thoughtful handsome human face, warm light skin, long dark navy hair loosely tied, normal human ears no horns/scales/fins/animal. Weathered ivory/dark blue robes over light silver armor, sea-blue sash, antique staff, flowing water, ink watercolor/gouache, entire body/staff, genuine transparent, no scenery/UI/text.",
+  "portrait_crop": [
+    430,
+    40,
+    400,
+    400
+  ],
+  "generator": "OpenAI built-in imagegen",
+  "notes": "Original generated artwork; old guard image retained. Permanent unit key guard unchanged.",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "sha256": "7b507c07a0894ba5e36c544b6aa893efef778ce3fc8d94142e7527f92e16679b"
+}

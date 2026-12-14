@@ -1,0 +1,19 @@
+{
+	"method": "desktop headless actual Continue flow, cold then warm; not Android timing",
+	"samples": [
+		{
+			"attempt": 0,
+			"callback_ms": 0.194,
+			"elapsed_ms": 1602.986,
+			"frames_processed": 209,
+			"maximum_frame_ms": 13.108
+		},
+		{
+			"attempt": 1,
+			"callback_ms": 0.126,
+			"elapsed_ms": 57.189,
+			"frames_processed": 4,
+			"maximum_frame_ms": 8.64
+		}
+	]
+}

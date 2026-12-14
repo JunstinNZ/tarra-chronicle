@@ -1,0 +1,37 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://scripts/effects/link_callout.gd" id="script"]
+[ext_resource type="FontVariation" path="res://assets/ui/themes/body_font.tres" id="font"]
+[sub_resource type="StyleBoxFlat" id="plate"]
+bg_color = Color(0.025,0.06,0.075,0.82)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_left = 5
+corner_radius_bottom_right = 5
+[node name="LinkCallout" type="Node2D"]
+script = ExtResource("script")
+[node name="Plate" type="Panel" parent="."]
+offset_right = 228.0
+offset_bottom = 44.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("plate")
+[node name="Owner" type="Label" parent="."]
+offset_left = 8.0
+offset_top = 2.0
+offset_right = 220.0
+offset_bottom = 18.0
+mouse_filter = 2
+theme_override_fonts/font = ExtResource("font")
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(0.54,0.84,0.86,1)
+[node name="Skill" type="Label" parent="."]
+offset_left = 8.0
+offset_top = 18.0
+offset_right = 220.0
+offset_bottom = 42.0
+mouse_filter = 2
+theme_override_fonts/font = ExtResource("font")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(1,0.94,0.79,1)
+theme_override_constants/outline_size = 2
+theme_override_colors/font_outline_color = Color(0.02,0.04,0.05,1)
+text_overrun_behavior = 3

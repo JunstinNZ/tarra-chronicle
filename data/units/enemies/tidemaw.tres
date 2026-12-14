@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="UnitDefinition" format=3 uid="uid://bm28o5becdn6p"]
+
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="1_kudcj"]
+[ext_resource type="Texture2D" uid="uid://1jmietew7oug" path="res://assets/art/characters_v2/tidemaw.png" id="art_new"]
+[ext_resource type="Resource" uid="uid://c05ke7pgnvkbr" path="res://data/units/enemies/new_roster/goblin_sword.tres" id="summon"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="u"]
+
+[ext_resource type="Resource" path="res://data/encounter_actions/x_tidemaw_1.tres" id="xa0"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_tidemaw_2.tres" id="xa1"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_tidemaw_3.tres" id="xa2"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_tidemaw_4.tres" id="xa3"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_tidemaw_5.tres" id="xa4"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_tidemaw_6.tres" id="xa5"]
+[sub_resource type="AtlasTexture" id="Portrait"]
+atlas = ExtResource("art_new")
+region = Rect2(420, 20, 540, 540)
+filter_clip = true
+
+[resource]
+script = ExtResource("u")
+role = -1
+allegiance = 1
+element = 2
+unit_key = &"tidemaw"
+display_name = "Neris, the Tidemaw"
+max_hp = 833
+attack = 33
+defense = 44
+magic_attack = 33
+magic_defense = 44
+footprint = 2
+is_boss = true
+portrait = SubResource("Portrait")
+full_body = ExtResource("art_new")
+accent = Color(0.3, 0.81, 0.89, 1)
+xp_reward = 25
+allowed_stages = Array[int]([13])
+encounter_actions = Array[Resource]([ExtResource("xa0"), ExtResource("xa1"), ExtResource("xa2"), ExtResource("xa3"), ExtResource("xa4"), ExtResource("xa5")])

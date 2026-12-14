@@ -1,0 +1,61 @@
+{
+  "date": "2026-10-16",
+  "scope": "Pinterest-referenced 18-character art redesign",
+  "tests": [
+    {
+      "name": "character_art_test",
+      "status": "passed",
+      "failures": 0,
+      "log": ".godot/validation/redesign-character_art_test.log"
+    },
+    {
+      "name": "content_test",
+      "status": "passed",
+      "failures": 0,
+      "log": ".godot/validation/redesign-content_test.log"
+    },
+    {
+      "name": "landscape_test",
+      "status": "passed",
+      "failures": 0,
+      "log": ".godot/validation/redesign-landscape_test.log"
+    },
+    {
+      "name": "party_roles_test",
+      "status": "passed",
+      "failures": 0,
+      "log": ".godot/validation/redesign-party_roles_test.log"
+    },
+    {
+      "name": "mobile_cards_test",
+      "status": "passed",
+      "failures": 0,
+      "log": ".godot/validation/redesign-mobile_cards_test.log"
+    },
+    {
+      "name": "inspection_test",
+      "status": "passed",
+      "failures": 0,
+      "log": ".godot/validation/redesign-inspection_test.log"
+    },
+    {
+      "name": "expansion_test",
+      "status": "passed",
+      "failures": 0,
+      "log": ".godot/validation/redesign-expansion_test.log"
+    }
+  ],
+  "editor_import": "passed; environment root-certificate-store message remains",
+  "graphical_previews": [
+    "docs/previews/character-redesign-allies.png",
+    "docs/previews/character-redesign-all.png",
+    "docs/previews/stage-1.png",
+    "docs/previews/stage-1-cutin.png"
+  ],
+  "limitations": [
+    "Aesthetic approval remains with the user.",
+    "No full gameplay balance pass or full 31-suite rerun was performed.",
+    "Existing transfer ZIP predates this art revision."
+  ],
+  "fixture_fix": "content_test explicitly sets its one-wave stage-30 fixture start_wave=1 rather than inheriting the saved Inspector boss-entry wave."
+}

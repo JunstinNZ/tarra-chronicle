@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WaveDefinition" format=3 uid="uid://doowxamuolifw"]
+
+[ext_resource type="Resource" uid="uid://d1ovydrbktq1e" path="res://data/units/enemies/new_roster/skeleton_sword.tres" id="crowd0"]
+[ext_resource type="Resource" uid="uid://cu8f2me4abkl1" path="res://data/units/enemies/new_roster/skeleton_axe.tres" id="crowd1"]
+[ext_resource type="Resource" uid="uid://c25a8m6jcu38q" path="res://data/units/enemies/new_roster/skeleton_bow.tres" id="crowd2"]
+[ext_resource type="Resource" uid="uid://c3x7r3pp8s881" path="res://data/units/enemies/campaign/skeleton_bone_caller.tres" id="e0"]
+[ext_resource type="Resource" uid="uid://d3u6ctwwn7hqv" path="res://data/units/enemies/campaign/skeleton_flame_warden.tres" id="e1"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="u"]
+[ext_resource type="Script" uid="uid://dh24iihetndhj" path="res://scripts/content/wave_definition.gd" id="w"]
+
+[resource]
+script = ExtResource("w")
+enemy_level = 5
+reward_xp = 100
+wave_key = &"stage_003_wave_03"
+title = "Call of the Ossuary"
+enemies = Array[ExtResource("u")]([ExtResource("e0"), ExtResource("e1"), ExtResource("crowd0"), ExtResource("crowd0"), ExtResource("crowd1"), ExtResource("crowd2")])
+positions = Array[Vector2i]([Vector2i(0, 1), Vector2i(2, 1), Vector2i(4, 1), Vector2i(1, 3), Vector2i(3, 3), Vector2i(5, 3)])
+random_spawn_patterns = 31
+action_intervals = Array[int]([0, 0, 0, 3, 3, 3])
+hp_multiplier = 0.95
+offense_multiplier = 1.2

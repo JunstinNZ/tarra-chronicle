@@ -1,0 +1,18 @@
+{
+  "path": "assets/art/effects/fire_engulf_v1.png",
+  "prompt": "docs/art/fire_screen_20261021_prompt.txt",
+  "date": "2026-10-21",
+  "alpha_range": [
+    0,
+    254
+  ],
+  "sha256": "4b3bf565c3ec6a1515d12255b8fbdf8a20b1b67568a7fbc560d24e2a813aad23",
+  "preview": "docs/previews/fire-screen-demo.mp4",
+  "mode": "built-in image_gen",
+  "source": "C:/Users/krjus/.codex/generated_images/01a13938-2476-77a2-9b0a-884ebee20fa2/exec-369d5d1c-db2b-49c4-a2ca-698805123552.png",
+  "import": "VRAM compressed with mipmaps",
+  "dimensions": [
+    1024,
+    1536
+  ]
+}

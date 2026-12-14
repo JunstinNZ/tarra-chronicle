@@ -1,0 +1,108 @@
+{
+  "date": "2026-10-20",
+  "mode": "built-in image_gen; one independent request per character",
+  "reference": "docs/previews/character-style-mage-refined-20261020.png",
+  "prompts": [
+    "docs/art/hero_party_20261020_prompts_1.json",
+    "docs/art/hero_party_20261020_prompts_2.json"
+  ],
+  "status": "Initial ornate concepts, superseded by user costume correction; archived outside runtime assets.",
+  "characters": [
+    {
+      "key": "kain",
+      "path": "docs/art/hero_party_ornate_20261020/kain.png",
+      "generated_source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-c1c0e937-ce04-4fbf-b24b-6e9d065d82a4.png",
+      "species": "Human man",
+      "role": "Sword",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "sha256": "8ca3bd8ae1d40a2ed7d4be7b6369983ea8018d65eadbebb78eb6f6de2a967e42"
+    },
+    {
+      "key": "lena",
+      "path": "docs/art/hero_party_ornate_20261020/lena.png",
+      "generated_source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-ecf3c813-1450-455b-b24e-25f809fc48b2.png",
+      "species": "Human woman",
+      "role": "Axe",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "sha256": "4380b0005ce10c7251e0fe34fcc12f3d909e5f2bc938d7a690c759090352e989"
+    },
+    {
+      "key": "garr",
+      "path": "docs/art/hero_party_ornate_20261020/garr.png",
+      "generated_source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-44a7fb85-2bb0-47eb-b7a4-d96cc8813fe4.png",
+      "species": "Elf man",
+      "role": "Water Mage",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "sha256": "bde7c1521bb184acabfd56b3dab16a6393670712f31f013d46eea0ae8cf4fe03"
+    },
+    {
+      "key": "erin",
+      "path": "docs/art/hero_party_ornate_20261020/erin.png",
+      "generated_source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-bca5f6dc-3a50-44f2-84af-461430efb300.png",
+      "species": "Elf woman",
+      "role": "Bow",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "sha256": "9fa8ad7e0a12964a5726c2eed5e2c2e09dd16abfaf71acd50ef8a77fd8c46169"
+    },
+    {
+      "key": "sera",
+      "path": "docs/art/hero_party_ornate_20261020/sera.png",
+      "generated_source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-c97e7e13-3b23-4e1a-b334-b3a3bbf81c15.png",
+      "species": "Elderly human man",
+      "role": "Holy",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "sha256": "855786cc0271523680300d98bca0c78787a5647d0a2ffc6df1135e6ea520591a"
+    },
+    {
+      "key": "lucian",
+      "path": "docs/art/hero_party_ornate_20261020/lucian.png",
+      "generated_source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-c792b691-6a46-4d1c-b2e2-c7ba6936c127.png",
+      "species": "Male silver wolf beastfolk",
+      "role": "Fire Mage",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "sha256": "fad9e17bd59b099f38b6f2bcab7a305c587691aad2cf900739a7cd6f80b9cf36"
+    }
+  ]
+}

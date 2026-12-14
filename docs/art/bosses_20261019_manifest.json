@@ -1,0 +1,48 @@
+{
+  "generator": "Built-in image_gen",
+  "date": "2026-10-19",
+  "assets": [
+    {
+      "key": "slime_king",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-e5125b46-d35c-4e6a-a77f-56cfd9fdb574.png",
+      "prompt": "Use case: stylized-concept. Asset: full-body transparent boss illustration for original fantasy tactical RPG Tarra Chronicle. One SLIME KING, an enormous majestic translucent azure blue slime with an emerald heart, large expressive amber eyes, a battered small gold crown embedded above its head, elegantly rippling jelly and floating mineral flecks. Broad imposing dome silhouette, low gelatinous base, a formidable regal monster matching a family of sapphire and emerald slimes. Delicate ink outlines, painterly Japanese fantasy RPG creature concept art, rich watercolor and gouache shading, jewel-like translucent materials, refined original design. Complete creature and crown centered with clear margins, isolated genuinely transparent background. No scenery, no text, no UI, no borders, no ground plane. One character only.",
+      "path": "assets/art/bosses_20261019/slime_king.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "portrait_region": [
+        256,
+        0,
+        1024,
+        1024
+      ],
+      "sha256": "4659529e6c820e5ad24a976b6714d76cd5b6a170d34db8a0897f77bb5510f72e"
+    },
+    {
+      "key": "skeleton_king",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-78e810fe-1f7b-469e-bc57-f41b64f4390c.png",
+      "prompt": "Use case: stylized-concept. Asset: full-body transparent boss illustration for original fantasy tactical RPG Tarra Chronicle. One SKELETON KING, tall regal ivory-boned undead monarch with clearly visible skull face under a weathered iron crown, antique blackened plate armor, tattered burgundy and ochre royal mantle, a massive broad steel sword in one hand and a compact ember spell floating above the other hand. Entire skeleton, feet, crown, weapon and magic fully visible with clear margins. Refined original Japanese fantasy RPG collectible character illustration, delicate ink contours and rich painterly watercolor/gouache shading, textured metal, expressive dynamic regal silhouette, sophisticated muted palette with ember accents. Genuinely transparent background. No scenery, no text, no UI, no borders, no ground plane. One character only.",
+      "path": "assets/art/bosses_20261019/skeleton_king.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "portrait_region": [
+        154,
+        2,
+        716,
+        716
+      ],
+      "sha256": "d0a5767fe15d273f96b8d46dfdcfcddcdc25e67da3837f075e79c6e81fff50c4"
+    }
+  ]
+}

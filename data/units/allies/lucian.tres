@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="UnitDefinition" format=3 uid="uid://cydgh7ba7abhw"]
+
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cyibog4gkb3w5" path="res://assets/art/party_20261020/lucian.png" id="art_new"]
+[ext_resource type="Resource" path="res://data/skills/role_links/mage_1.tres" id="role_slot_1"]
+[ext_resource type="Resource" uid="uid://qxkjruawrl5j" path="res://data/skills/role_links/mage_2.tres" id="role_slot_2"]
+[ext_resource type="Resource" path="res://data/skills/role_links/fire_3.tres" id="role_slot_3"]
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="skill_type"]
+
+[sub_resource type="AtlasTexture" id="Portrait"]
+atlas = ExtResource("art_new")
+region = Rect2(400, 90, 430, 430)
+filter_clip = true
+
+[resource]
+script = ExtResource("1")
+role = 8
+element = 1
+unit_key = &"lucian"
+display_name = "Lucian"
+attack = 5
+defense = 14
+magic_attack = 30
+magic_defense = 28
+link_skill_1 = ExtResource("role_slot_1")
+link_skill_2 = ExtResource("role_slot_2")
+link_skill_3 = ExtResource("role_slot_3")
+skill_name = "Flame Burst"
+portrait = SubResource("Portrait")
+full_body = ExtResource("art_new")
+accent = Color(0.98, 0.46, 0.2, 1)
+hp_growth = 0.09
+individual_stat_growth = true
+physical_attack_growth = 0.02
+magical_attack_growth = 0.12
+physical_defense_growth = 0.03
+magical_defense_growth = 0.07

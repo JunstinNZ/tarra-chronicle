@@ -1,0 +1,28 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://scripts/board/terrain_piece.gd" id="script"]
+[ext_resource type="Shader" path="res://assets/shaders/rounded_portrait.gdshader" id="rounded"]
+[ext_resource type="Shader" path="res://assets/shaders/chip_surface.gdshader" id="surface"]
+[sub_resource type="ShaderMaterial" id="face_material"]
+resource_local_to_scene = true
+shader = ExtResource("rounded")
+shader_parameter/brightness = 1.12
+shader_parameter/softness = 0.08
+shader_parameter/edge_light = 0.09
+[sub_resource type="ShaderMaterial" id="surface_material"]
+resource_local_to_scene = true
+shader = ExtResource("surface")
+shader_parameter/rim_opacity = 0.65
+shader_parameter/sheen_opacity = 0.045
+[node name="TerrainPiece" type="Node2D"]
+script = ExtResource("script")
+[node name="Shadow" type="Panel" parent="."]
+mouse_filter = 2
+[node name="Side" type="Panel" parent="."]
+mouse_filter = 2
+[node name="Face" type="TextureRect" parent="."]
+material = SubResource("face_material")
+mouse_filter = 2
+expand_mode = 1
+[node name="Surface" type="ColorRect" parent="."]
+material = SubResource("surface_material")
+mouse_filter = 2

@@ -1,0 +1,877 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/flow/camp_screen.gd" id="script"]
+
+[ext_resource type="Texture2D" path="res://assets/art/camp_20261021/travelers_camp.png" id="background"]
+
+[ext_resource type="FontVariation" path="res://assets/ui/themes/body_font.tres" id="font"]
+
+[ext_resource type="FontVariation" path="res://assets/ui/themes/heading_font.tres" id="heading"]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/unit_details.tscn" id="details"]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="options"]
+
+[ext_resource type="Script" path="res://scripts/flow/camp_audio.gd" id="audio"]
+
+[ext_resource type="Resource" path="res://data/catalogs/game_content.tres" id="catalog"]
+
+[ext_resource type="Texture2D" path="res://assets/art/camp_20261021/training_book.png" id="book"]
+
+[ext_resource type="Texture2D" path="res://assets/art/camp_20261021/skill_crystal.png" id="crystal"]
+
+[ext_resource type="Texture2D" path="res://assets/ui/icons/camp/compass.svg" id="compass"]
+
+[ext_resource type="Texture2D" path="res://assets/ui/icons/camp/coin.svg" id="coin"]
+
+[ext_resource type="Texture2D" path="res://assets/ui/frames/plaque_disabled.png" id="frx_disabled"]
+[ext_resource type="Texture2D" path="res://assets/ui/frames/button_gold.png" id="frx_gold"]
+[ext_resource type="Texture2D" path="res://assets/ui/frames/plaque_ivory.png" id="frx_ivory"]
+[ext_resource type="Texture2D" path="res://assets/ui/frames/plaque_ivory_hover.png" id="frx_ivory_hover"]
+[ext_resource type="Texture2D" path="res://assets/ui/frames/plaque.png" id="frx_plaque"]
+[ext_resource type="Texture2D" path="res://assets/ui/frames/plaque_selected.png" id="frx_selected"]
+[sub_resource type="StyleBoxTexture" id="Dark"]
+content_margin_left = 12.0
+content_margin_right = 12.0
+content_margin_top = 12.0
+content_margin_bottom = 12.0
+texture = ExtResource("frx_plaque")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="Ivory"]
+content_margin_left = 12.0
+content_margin_right = 12.0
+content_margin_top = 12.0
+content_margin_bottom = 12.0
+texture = ExtResource("frx_ivory")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="IvoryHover"]
+content_margin_left = 12.0
+content_margin_right = 12.0
+content_margin_top = 12.0
+content_margin_bottom = 12.0
+texture = ExtResource("frx_ivory_hover")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="Selected"]
+content_margin_left = 4.0
+content_margin_right = 4.0
+content_margin_top = 4.0
+content_margin_bottom = 4.0
+texture = ExtResource("frx_selected")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="Card"]
+content_margin_left = 4.0
+content_margin_right = 4.0
+content_margin_top = 4.0
+content_margin_bottom = 4.0
+texture = ExtResource("frx_plaque")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="GoldButton"]
+content_margin_left = 16.0
+content_margin_right = 16.0
+content_margin_top = 16.0
+content_margin_bottom = 16.0
+texture = ExtResource("frx_gold")
+texture_margin_left = 30.0
+texture_margin_top = 20.0
+texture_margin_right = 30.0
+texture_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxTexture" id="Disabled"]
+content_margin_left = 12.0
+content_margin_right = 12.0
+content_margin_top = 12.0
+content_margin_bottom = 12.0
+texture = ExtResource("frx_disabled")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="Theme" id="CampTheme"]
+
+default_font = ExtResource("font")
+
+default_font_size = 24
+
+Button/styles/normal = SubResource("Dark")
+
+Button/styles/hover = SubResource("Selected")
+
+Button/styles/pressed = SubResource("Selected")
+
+Button/styles/focus = SubResource("Selected")
+
+Button/styles/disabled = SubResource("Disabled")
+
+Button/colors/font_color = Color(0.96,0.93,0.83,1)
+
+Label/colors/font_color = Color(0.96,0.93,0.83,1)
+
+OptionButton/styles/normal = SubResource("Dark")
+
+CampStyles/styles/Selected = SubResource("Selected")
+
+CampStyles/styles/Card = SubResource("Card")
+
+[sub_resource type="Gradient" id="ShadeGradient"]
+
+offsets = PackedFloat32Array(0,0.25,0.5,1)
+
+colors = PackedColorArray(0.005,0.025,0.03,0.1, 0.005,0.025,0.03,0.05, 0.005,0.025,0.03,0.88, 0.005,0.025,0.03,0.97)
+
+[sub_resource type="GradientTexture2D" id="ShadeTexture"]
+
+gradient = SubResource("ShadeGradient")
+
+fill_from = Vector2(0,0)
+
+fill_to = Vector2(0,1)
+
+[node name="CampScreen" type="Control"]
+
+layout_mode = 1
+
+anchors_preset = 15
+
+anchor_right = 1.0
+
+anchor_bottom = 1.0
+
+grow_horizontal = 2
+
+grow_vertical = 2
+
+theme = SubResource("CampTheme")
+
+script = ExtResource("script")
+
+catalog = ExtResource("catalog")
+
+[node name="Background" type="TextureRect" parent="."]
+
+layout_mode = 1
+
+anchors_preset = 15
+
+anchor_right = 1.0
+
+anchor_bottom = 1.0
+
+grow_horizontal = 2
+
+grow_vertical = 2
+
+texture = ExtResource("background")
+
+expand_mode = 1
+
+stretch_mode = 6
+
+mouse_filter = 2
+
+[node name="Shade" type="TextureRect" parent="."]
+
+layout_mode = 1
+
+anchors_preset = 15
+
+anchor_right = 1.0
+
+anchor_bottom = 1.0
+
+grow_horizontal = 2
+
+grow_vertical = 2
+
+texture = SubResource("ShadeTexture")
+
+expand_mode = 1
+
+mouse_filter = 2
+
+[node name="Margin" type="MarginContainer" parent="."]
+
+layout_mode = 1
+
+anchors_preset = 15
+
+anchor_right = 1.0
+
+anchor_bottom = 1.0
+
+grow_horizontal = 2
+
+grow_vertical = 2
+
+theme_override_constants/margin_left = 24
+
+theme_override_constants/margin_right = 24
+
+theme_override_constants/margin_top = 20
+
+theme_override_constants/margin_bottom = 20
+
+[node name="Layout" type="VBoxContainer" parent="Margin"]
+
+layout_mode = 2
+
+theme_override_constants/separation = 12
+
+[node name="Scroll" type="ScrollContainer" parent="Margin/Layout"]
+
+layout_mode = 2
+
+size_flags_vertical = 3
+
+horizontal_scroll_mode = 0
+
+[node name="Body" type="VBoxContainer" parent="Margin/Layout/Scroll"]
+
+layout_mode = 2
+
+size_flags_horizontal = 3
+
+size_flags_vertical = 3
+
+theme_override_constants/separation = 10
+
+[node name="Top" type="HBoxContainer" parent="Margin/Layout/Scroll/Body"]
+
+layout_mode = 2
+
+[node name="Brand" type="Label" parent="Margin/Layout/Scroll/Body/Top"]
+
+layout_mode = 2
+
+text = "TARRA / CHRONICLE"
+
+theme_override_font_sizes/font_size = 18
+
+size_flags_horizontal = 3
+
+[node name="Coin" type="TextureRect" parent="Margin/Layout/Scroll/Body/Top"]
+
+layout_mode = 2
+
+custom_minimum_size = Vector2(34,0)
+
+texture = ExtResource("coin")
+
+expand_mode = 1
+
+stretch_mode = 5
+
+mouse_filter = 2
+
+[node name="Gold" type="Label" parent="Margin/Layout/Scroll/Body/Top"]
+
+layout_mode = 2
+
+text = "0 G"
+
+theme_override_font_sizes/font_size = 26
+
+theme_override_styles/normal = SubResource("Dark")
+
+[node name="Settings" type="Button" parent="Margin/Layout/Scroll/Body/Top"]
+
+layout_mode = 2
+
+custom_minimum_size = Vector2(56,56)
+
+text = "≡"
+
+[node name="Title" type="Label" parent="Margin/Layout/Scroll/Body"]
+
+layout_mode = 2
+
+text = "Travelers’ Camp"
+
+theme_override_font_sizes/font_size = 44
+
+autowrap_mode = 3
+
+theme_override_fonts/font = ExtResource("heading")
+
+theme_override_colors/font_shadow_color = Color(0,0.02,0.025,1)
+
+theme_override_constants/shadow_offset_x = 2
+
+theme_override_constants/shadow_offset_y = 2
+
+[node name="ScenerySpace" type="Control" parent="Margin/Layout/Scroll/Body"]
+
+layout_mode = 2
+
+size_flags_vertical = 3
+
+[node name="Journey" type="PanelContainer" parent="Margin/Layout/Scroll/Body"]
+
+layout_mode = 2
+
+theme_override_styles/panel = SubResource("Dark")
+
+[node name="Row" type="HBoxContainer" parent="Margin/Layout/Scroll/Body/Journey"]
+
+layout_mode = 2
+
+[node name="Compass" type="TextureRect" parent="Margin/Layout/Scroll/Body/Journey/Row"]
+
+layout_mode = 2
+
+custom_minimum_size = Vector2(72,0)
+
+texture = ExtResource("compass")
+
+expand_mode = 1
+
+stretch_mode = 5
+
+mouse_filter = 2
+
+[node name="Text" type="VBoxContainer" parent="Margin/Layout/Scroll/Body/Journey/Row"]
+
+layout_mode = 2
+
+size_flags_horizontal = 3
+
+[node name="Caption" type="Label" parent="Margin/Layout/Scroll/Body/Journey/Row/Text"]
+
+layout_mode = 2
+
+text = "Next Journey"
+
+theme_override_font_sizes/font_size = 18
+
+[node name="Stage" type="OptionButton" parent="Margin/Layout/Scroll/Body/Journey/Row/Text"]
+
+layout_mode = 2
+
+custom_minimum_size = Vector2(0,58)
+
+fit_to_longest_item = false
+
+theme_override_font_sizes/font_size = 25
+
+[node name="PartyHeading" type="Label" parent="Margin/Layout/Scroll/Body"]
+
+layout_mode = 2
+
+text = "Expedition Party"
+
+theme_override_font_sizes/font_size = 26
+
+theme_override_fonts/font = ExtResource("heading")
+
+[node name="Party" type="HBoxContainer" parent="Margin/Layout/Scroll/Body"]
+
+layout_mode = 2
+
+theme_override_constants/separation = 8
+
+[node name="Summary" type="PanelContainer" parent="Margin/Layout/Scroll/Body"]
+
+layout_mode = 2
+
+custom_minimum_size = Vector2(0,240)
+
+theme_override_styles/panel = SubResource("Ivory")
+
+[node name="Row" type="HBoxContainer" parent="Margin/Layout/Scroll/Body/Summary"]
+
+layout_mode = 2
+
+theme_override_constants/separation = 14
+
+[node name="Portrait" type="TextureRect" parent="Margin/Layout/Scroll/Body/Summary/Row"]
+
+layout_mode = 2
+
+custom_minimum_size = Vector2(235,0)
+
+expand_mode = 1
+
+stretch_mode = 6
+
+mouse_filter = 2
+
+[node name="Info" type="VBoxContainer" parent="Margin/Layout/Scroll/Body/Summary/Row"]
+
+layout_mode = 2
+
+size_flags_horizontal = 3
+
+theme_override_constants/separation = 7
+
+[node name="Identity" type="Label" parent="Margin/Layout/Scroll/Body/Summary/Row/Info"]
+
+layout_mode = 2
+
+text = "Kain"
+
+theme_override_font_sizes/font_size = 28
+
+autowrap_mode = 3
+
+theme_override_colors/font_color = Color(0.10,0.16,0.16,1)
+
+theme_override_fonts/font = ExtResource("heading")
+
+[node name="Level" type="Label" parent="Margin/Layout/Scroll/Body/Summary/Row/Info"]
+
+layout_mode = 2
+
+text = "Level 1"
+
+theme_override_font_sizes/font_size = 21
+
+theme_override_colors/font_color = Color(0.18,0.24,0.24,1)
+
+[node name="Stats" type="Label" parent="Margin/Layout/Scroll/Body/Summary/Row/Info"]
+
+layout_mode = 2
+
+text = ""
+
+theme_override_font_sizes/font_size = 21
+
+theme_override_colors/font_color = Color(0.10,0.16,0.16,1)
+
+[node name="Details" type="Button" parent="Margin/Layout/Scroll/Body/Summary/Row/Info"]
+
+layout_mode = 2
+
+custom_minimum_size = Vector2(0,56)
+
+text = "Detailed Stats"
+
+theme_override_font_sizes/font_size = 21
+
+[node name="ShopHeading" type="Label" parent="Margin/Layout/Scroll/Body"]
+
+layout_mode = 2
+
+text = "Shop"
+
+theme_override_font_sizes/font_size = 26
+
+theme_override_fonts/font = ExtResource("heading")
+
+[node name="Shop" type="HBoxContainer" parent="Margin/Layout/Scroll/Body"]
+
+layout_mode = 2
+
+theme_override_constants/separation = 10
+
+[node name="Training" type="Button" parent="Margin/Layout/Scroll/Body/Shop"]
+
+layout_mode = 2
+
+custom_minimum_size = Vector2(0,160)
+
+text = ""
+
+size_flags_horizontal = 3
+
+theme_override_styles/normal = SubResource("Ivory")
+
+theme_override_styles/hover = SubResource("IvoryHover")
+
+theme_override_styles/focus = SubResource("IvoryHover")
+
+theme_override_styles/pressed = SubResource("IvoryHover")
+
+[node name="Content" type="HBoxContainer" parent="Margin/Layout/Scroll/Body/Shop/Training"]
+
+layout_mode = 1
+
+anchors_preset = 15
+
+anchor_right = 1.0
+
+anchor_bottom = 1.0
+
+grow_horizontal = 2
+
+grow_vertical = 2
+
+offset_left = 10
+
+offset_top = 10
+
+offset_right = -10
+
+offset_bottom = -10
+
+mouse_filter = 2
+
+theme_override_constants/separation = 6
+
+[node name="Art" type="TextureRect" parent="Margin/Layout/Scroll/Body/Shop/Training/Content"]
+
+layout_mode = 2
+
+custom_minimum_size = Vector2(86,0)
+
+texture = ExtResource("book")
+
+expand_mode = 1
+
+stretch_mode = 5
+
+mouse_filter = 2
+
+[node name="Text" type="VBoxContainer" parent="Margin/Layout/Scroll/Body/Shop/Training/Content"]
+
+layout_mode = 2
+
+size_flags_horizontal = 3
+
+mouse_filter = 2
+
+theme_override_constants/separation = 4
+
+[node name="Title" type="Label" parent="Margin/Layout/Scroll/Body/Shop/Training/Content/Text"]
+
+layout_mode = 2
+
+text = "Experience Training"
+
+theme_override_font_sizes/font_size = 23
+
+autowrap_mode = 3
+
+mouse_filter = 2
+
+theme_override_colors/font_color = Color(0.10,0.16,0.16,1)
+
+[node name="Subtitle" type="Label" parent="Margin/Layout/Scroll/Body/Shop/Training/Content/Text"]
+
+layout_mode = 2
+
+text = ""
+
+theme_override_font_sizes/font_size = 17
+
+autowrap_mode = 3
+
+mouse_filter = 2
+
+size_flags_vertical = 3
+
+theme_override_colors/font_color = Color(0.27,0.31,0.29,1)
+
+[node name="Price" type="Label" parent="Margin/Layout/Scroll/Body/Shop/Training/Content/Text"]
+
+layout_mode = 2
+
+text = "Buy with Gold"
+
+theme_override_font_sizes/font_size = 23
+
+horizontal_alignment = 2
+
+mouse_filter = 2
+
+theme_override_colors/font_color = Color(0.38,0.29,0.12,1)
+
+[node name="Fragments" type="Button" parent="Margin/Layout/Scroll/Body/Shop"]
+
+layout_mode = 2
+
+custom_minimum_size = Vector2(0,160)
+
+text = ""
+
+size_flags_horizontal = 3
+
+theme_override_styles/normal = SubResource("Ivory")
+
+theme_override_styles/hover = SubResource("IvoryHover")
+
+theme_override_styles/focus = SubResource("IvoryHover")
+
+theme_override_styles/pressed = SubResource("IvoryHover")
+
+[node name="Content" type="HBoxContainer" parent="Margin/Layout/Scroll/Body/Shop/Fragments"]
+
+layout_mode = 1
+
+anchors_preset = 15
+
+anchor_right = 1.0
+
+anchor_bottom = 1.0
+
+grow_horizontal = 2
+
+grow_vertical = 2
+
+offset_left = 10
+
+offset_top = 10
+
+offset_right = -10
+
+offset_bottom = -10
+
+mouse_filter = 2
+
+theme_override_constants/separation = 6
+
+[node name="Art" type="TextureRect" parent="Margin/Layout/Scroll/Body/Shop/Fragments/Content"]
+
+layout_mode = 2
+
+custom_minimum_size = Vector2(86,0)
+
+texture = ExtResource("crystal")
+
+expand_mode = 1
+
+stretch_mode = 5
+
+mouse_filter = 2
+
+[node name="Text" type="VBoxContainer" parent="Margin/Layout/Scroll/Body/Shop/Fragments/Content"]
+
+layout_mode = 2
+
+size_flags_horizontal = 3
+
+mouse_filter = 2
+
+theme_override_constants/separation = 4
+
+[node name="Title" type="Label" parent="Margin/Layout/Scroll/Body/Shop/Fragments/Content/Text"]
+
+layout_mode = 2
+
+text = "Skill Fragments"
+
+theme_override_font_sizes/font_size = 23
+
+autowrap_mode = 3
+
+mouse_filter = 2
+
+theme_override_colors/font_color = Color(0.10,0.16,0.16,1)
+
+[node name="Subtitle" type="Label" parent="Margin/Layout/Scroll/Body/Shop/Fragments/Content/Text"]
+
+layout_mode = 2
+
+text = ""
+
+theme_override_font_sizes/font_size = 17
+
+autowrap_mode = 3
+
+mouse_filter = 2
+
+size_flags_vertical = 3
+
+theme_override_colors/font_color = Color(0.27,0.31,0.29,1)
+
+[node name="Price" type="Label" parent="Margin/Layout/Scroll/Body/Shop/Fragments/Content/Text"]
+
+layout_mode = 2
+
+text = "Buy with Gold"
+
+theme_override_font_sizes/font_size = 23
+
+horizontal_alignment = 2
+
+mouse_filter = 2
+
+theme_override_colors/font_color = Color(0.38,0.29,0.12,1)
+
+[node name="Notice" type="Label" parent="Margin/Layout/Scroll/Body"]
+
+layout_mode = 2
+
+text = ""
+
+theme_override_font_sizes/font_size = 18
+
+autowrap_mode = 3
+
+visible = false
+
+theme_override_colors/font_color = Color(0.83,0.80,0.67,1)
+
+[node name="Depart" type="Button" parent="Margin/Layout"]
+
+layout_mode = 2
+
+custom_minimum_size = Vector2(0,76)
+
+text = "Depart for Next Stage"
+
+theme_override_styles/normal = SubResource("GoldButton")
+theme_override_styles/hover = SubResource("GoldButton")
+theme_override_styles/pressed = SubResource("GoldButton")
+theme_override_styles/focus = SubResource("GoldButton")
+theme_override_colors/font_color = Color(0.17,0.1,0.03,1)
+theme_override_colors/font_hover_color = Color(0.12,0.07,0.02,1)
+theme_override_colors/font_pressed_color = Color(0.2,0.12,0.04,1)
+theme_override_colors/font_focus_color = Color(0.17,0.1,0.03,1)
+
+theme_override_font_sizes/font_size = 29
+
+[node name="TitleScreen" type="Button" parent="Margin/Layout"]
+
+layout_mode = 2
+
+custom_minimum_size = Vector2(0,64)
+
+text = "Return to Title"
+
+theme_override_font_sizes/font_size = 20
+
+[node name="Dialog" type="Control" parent="."]
+
+layout_mode = 1
+
+anchors_preset = 15
+
+anchor_right = 1.0
+
+anchor_bottom = 1.0
+
+grow_horizontal = 2
+
+grow_vertical = 2
+
+visible = false
+
+[node name="Dim" type="ColorRect" parent="Dialog"]
+
+layout_mode = 1
+
+anchors_preset = 15
+
+anchor_right = 1.0
+
+anchor_bottom = 1.0
+
+grow_horizontal = 2
+
+grow_vertical = 2
+
+color = Color(0.005,0.015,0.02,0.86)
+
+[node name="Center" type="CenterContainer" parent="Dialog"]
+
+layout_mode = 1
+
+anchors_preset = 15
+
+anchor_right = 1.0
+
+anchor_bottom = 1.0
+
+grow_horizontal = 2
+
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="Dialog/Center"]
+
+layout_mode = 2
+
+custom_minimum_size = Vector2(640,0)
+
+theme_override_styles/panel = SubResource("Dark")
+
+[node name="Body" type="VBoxContainer" parent="Dialog/Center/Panel"]
+
+layout_mode = 2
+
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="Dialog/Center/Panel/Body"]
+
+layout_mode = 2
+
+text = "Shop"
+
+theme_override_font_sizes/font_size = 32
+
+autowrap_mode = 3
+
+[node name="Description" type="Label" parent="Dialog/Center/Panel/Body"]
+
+layout_mode = 2
+
+text = ""
+
+theme_override_font_sizes/font_size = 24
+
+autowrap_mode = 3
+
+[node name="Slot2" type="Button" parent="Dialog/Center/Panel/Body"]
+
+layout_mode = 2
+
+custom_minimum_size = Vector2(0,82)
+
+text = "Link Skill 2"
+
+autowrap_mode = 3
+
+[node name="Slot3" type="Button" parent="Dialog/Center/Panel/Body"]
+
+layout_mode = 2
+
+custom_minimum_size = Vector2(0,82)
+
+text = "Link Skill 3"
+
+autowrap_mode = 3
+
+[node name="Buy" type="Button" parent="Dialog/Center/Panel/Body"]
+
+layout_mode = 2
+
+custom_minimum_size = Vector2(0,76)
+
+text = "Buy"
+
+[node name="Cancel" type="Button" parent="Dialog/Center/Panel/Body"]
+
+layout_mode = 2
+
+custom_minimum_size = Vector2(0,68)
+
+text = "Cancel"
+
+[node name="UnitDetails" parent="." instance=ExtResource("details")]
+
+[node name="Options" parent="." instance=ExtResource("options")]
+
+camp_mode = true
+
+[node name="Audio" type="Node" parent="."]
+
+script = ExtResource("audio")

@@ -1,0 +1,43 @@
+{
+  "files": [
+    {
+      "sha256": "2b9b9fc512c34d52b999ed1fd7e01f960f830f3defc5d2241f6e02f8be81ef77",
+      "bytes": 3341384,
+      "path": "assets/audio/piano/forget_me_not.ogg",
+      "active": true
+    },
+    {
+      "sha256": "efc18c86090c3b472263f4f5a725068c85bc9acdd12a17c889b7db9d1c94291c",
+      "bytes": 1656742,
+      "path": "assets/audio/piano/mystical_piano.ogg",
+      "active": false
+    },
+    {
+      "sha256": "b5e7db2d0340451c0a4434cb1d88bf18635187b5a637fef78d4eb00e23c1f0ac",
+      "bytes": 3030046,
+      "path": "assets/audio/piano/final_stand_piano.ogg",
+      "active": false
+    },
+    {
+      "sha256": "0ff7d4660b122d9303c0e3a40cd97f7f03f1aacc594bc46fab18e8d50d4b77e4",
+      "bytes": 591273,
+      "path": "assets/audio/piano/pursuit.mp3",
+      "active": false
+    },
+    {
+      "sha256": "83cbc46b22660533d814a6dba29d50bc02e0ccb102561017e6533fb2db917b9a",
+      "source": "https://www.scottbuckley.com.au/library/in-this-moment/",
+      "active": false,
+      "source_notice": "assets/audio/piano/ScottBuckley-CC-BY-4.0.txt",
+      "path": "assets/audio/piano/in_this_moment.mp3",
+      "bytes": 7984316,
+      "duration_seconds": 199.51,
+      "license": "CC-BY-4.0",
+      "author": "Scott Buckley"
+    }
+  ],
+  "ordinary_recipe": "tests/tools/prepare_mystical_piano.py",
+  "source_notice": "assets/audio/piano/SOURCES-CC0.txt",
+  "date": "2026-10-20",
+  "license": "Mixed: CC0 for earlier tracks; CC-BY-4.0 for In This Moment"
+}

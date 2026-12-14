@@ -1,0 +1,202 @@
+msgid ""
+msgstr ""
+"Language: zh_TW\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Summoning stops at %d living enemies, including bosses."
+msgstr "包含首領在內，存活敵人達到 %d 名時停止召喚。"
+
+msgid "Gold : %d"
+msgstr "金幣 : %d"
+
+msgid "Stage %d · Wave %d"
+msgstr "第 %d 關 · 第 %d 波"
+
+msgid "Stage %d cleared!"
+msgstr "第 %d 關通關！"
+
+msgid "Enemy rewards: +%d G"
+msgstr "擊敗敵人：+%d G"
+
+msgid "Wave rewards: +%d G"
+msgstr "完成波次：+%d G"
+
+msgid "Clear reward: +%d G"
+msgstr "關卡通關：+%d G"
+
+msgid "First-clear bonus: +%d G"
+msgstr "首次通關獎勵：+%d G"
+
+msgid "Gold earned this run: +%d G"
+msgstr "本次獲得：+%d G"
+
+msgid "Gold owned: %d G"
+msgstr "目前金幣：%d G"
+
+msgid "Go to Camp"
+msgstr "前往營地"
+
+msgid " (width: %d tiles)"
+msgstr "（寬 %d 格）"
+
+msgid "Radiant Blessing"
+msgstr "光之祝福"
+
+msgid "Inferno Cross"
+msgstr "烈焰十字"
+
+msgid "Tidal Cross"
+msgstr "潮汐十字"
+
+msgid "Buy with Gold"
+msgstr "金幣購買"
+
+msgid "When this Cleric is an Attacker or Linker in a pincer, restores allies one cell up/down/left/right from the Cleric using MATK x1.0. No self-heal, revival or enemy damage. Uses no skill slot; link healing keeps its separate area."
+msgstr "牧師作為夾擊的攻擊者或連結者參戰時，以魔法攻擊力 ×1.0 恢復自身上下左右各一格的友軍。不治療自己、不復活，也不傷害敵人。不占技能欄；連結治療維持各自的範圍。"
+
+msgid "When two allies enclose a continuous row or column of enemies, each Attacker hits every enemy between them once. Empty cells and obstacles prevent forming that pincer. %s Linkers do not use damaging basics; Clerics instead heal around themselves. Uses no link skill slot."
+msgstr "兩名友軍包夾連續一排或一列敵人時，每位攻擊者對中間所有敵人各攻擊一次。空格與障礙物會阻止夾擊成立。%s 連結者不使用傷害型基本攻擊；牧師改為治療自身周圍。不占連結技能欄。"
+
+msgid "Pincer basics hit every enclosed enemy. Sword, Axe and Bow use ATK against DEF; Mage uses MATK against MDEF. A Cleric participating as Attacker or Linker heals allies one cell around himself instead, without self-healing or enemy damage. Enemies retain their own independent attack patterns."
+msgstr "夾擊基本攻擊會擊中兩名攻擊者之間的所有敵人。劍、斧、弓以物理攻擊對物理防禦計算；法師以魔法攻擊對魔法防禦計算。牧師作為攻擊者或連結者參戰時，改為治療自身上下左右各一格的友軍，不治療自己或傷害敵人。敵人維持各自的獨立攻擊模式。"
+
+msgid "Learned link skills activate cumulatively with 1 / 2 / 3 Linkers on the same Attacker side. Learn additional skills at camp. Link 2 boosts its caster for that pincer; Cleric Link 2 converts link healing into three recovery ticks. Cleric basic recovery remains immediate. Mage Link 3 deals elemental magic damage along a full cross centered on the linked Attacker."
+msgstr "同一攻擊者側有 1、2、3 名連結者時，已學技能累積發動。額外技能在營地學習。連結 2 強化本次夾擊中的施術者；牧師連結 2 將連結治療轉為三次持續恢復。牧師基本治療仍立即生效。法師連結 3 以攻擊者為中心，對上下左右整條線造成屬性魔法傷害。"
+
+msgid "Cleric"
+msgstr "牧師"
+
+msgid "Shop"
+msgstr "商店"
+
+msgid "Travelers’ Camp"
+msgstr "旅人的營地"
+
+msgid "Next Journey"
+msgstr "下一段旅程"
+
+msgid "Expedition Party"
+msgstr "遠征隊"
+
+msgid "Experience Training"
+msgstr "經驗訓練"
+
+msgid "Skill Fragments"
+msgstr "技能碎片"
+
+msgid "Detailed Stats"
+msgstr "詳細能力"
+
+msgid "Depart for Next Stage"
+msgstr "前往下一關"
+
+msgid "Return to Camp"
+msgstr "返回營地"
+
+msgid "Loading camp"
+msgstr "正在準備營地"
+
+msgid "Entering camp"
+msgstr "正在進入營地"
+
+msgid "Replay Stage %d"
+msgstr "再次挑戰關卡 %d"
+
+msgid "Begin Prologue"
+msgstr "開始序章"
+
+msgid "Train the selected ally"
+msgstr "培育選中的同伴"
+
+msgid "Learn Link Skills 2 and 3"
+msgstr "學習連結技能 2、3"
+
+msgid "From %d G"
+msgstr "%d G 起"
+
+msgid "Gain %d EXP for %d G."
+msgstr "獲得 %d 經驗值，花費 %d G。"
+
+msgid "Buy for %d G"
+msgstr "花費 %d G 購買"
+
+msgid "Collect %d fragments to learn a link skill. Link 1 is available from the start."
+msgstr "集滿 %d 個碎片即可學會對應的連結技能。連結 1 一開始即可使用。"
+
+msgid "Learned"
+msgstr "已學會"
+
+msgid "Not learned"
+msgstr "尚未學會"
+
+msgid "Purchase complete."
+msgstr "購買完成。"
+
+msgid "Purchase failed. Check your gold and try again."
+msgstr "購買失敗，請確認金幣後再試一次。"
+
+msgid "Could not save. Please try again."
+msgstr "無法儲存，請再試一次。"
+
+msgid "Earn gold in battle. Train your allies here before the next journey."
+msgstr "在戰鬥中獲得金幣，在此培育同伴，準備下一段旅程。"
+
+msgid "Start a new journey? This replaces saved levels, gold, skills and stage progress."
+msgstr "開始新旅程嗎？已儲存的等級、金幣、已學技能與關卡進度都將重設。"
+
+msgid "Details"
+msgstr "詳情"
+
+msgid "Hide"
+msgstr "收起"
+
+msgid "Basic"
+msgstr "基本"
+
+msgid "Self"
+msgstr "自身"
+
+msgid "Rows"
+msgstr "橫列"
+
+msgid "Columns"
+msgstr "直行"
+
+msgid "Nearby"
+msgstr "周圍敵人"
+
+msgid "Pincered"
+msgstr "夾擊目標"
+
+msgid "Chain members"
+msgstr "連鎖全員"
+
+msgid "All allies"
+msgstr "全體我方"
+
+msgid "All enemies"
+msgstr "全體敵人"
+
+msgid "Lv.%d"
+msgstr "Lv.%d"
+
+msgid "Physical ×%.1f"
+msgstr "物理 ×%.1f"
+
+msgid "Magic ×%.1f"
+msgstr "魔法 ×%.1f"
+
+msgid "Heal ×%.1f"
+msgstr "治療 ×%.1f"
+
+msgid "Regen %d turns"
+msgstr "持續回復 %d回合"
+
+msgid "%s %d tiles"
+msgstr "%s %d格"
+
+msgid "%s full line"
+msgstr "%s 整列"
+
+msgid "Width %d"
+msgstr "寬 %d"

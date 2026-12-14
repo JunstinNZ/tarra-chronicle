@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="UnitDefinition" format=3]
+[ext_resource type="Script" path="res://scripts/content/unit_definition.gd" id="u"]
+[ext_resource type="Texture2D" path="res://assets/art/expansion_20261210/tide_priestess.png" id="art"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_priestess_1.tres" id="a0"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_priestess_2.tres" id="a1"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_priestess_3.tres" id="a2"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_priestess_4.tres" id="a3"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_priestess_5.tres" id="a4"]
+
+[sub_resource type="AtlasTexture" id="Portrait"]
+atlas = ExtResource("art")
+region = Rect2(201, 107, 486, 486)
+filter_clip = true
+
+[resource]
+script = ExtResource("u")
+role = -1
+allegiance = 1
+unit_key = &"tide_priestess"
+display_name = "Tide Priestess"
+max_hp = 782
+attack = 26
+defense = 40
+magic_attack = 33
+magic_defense = 44
+footprint = 2
+is_boss = true
+portrait = SubResource("Portrait")
+full_body = ExtResource("art")
+xp_reward = 25
+allowed_stages = Array[int]([11])
+encounter_actions = Array[Resource]([ExtResource("a0"), ExtResource("a1"), ExtResource("a2"), ExtResource("a3"), ExtResource("a4")])

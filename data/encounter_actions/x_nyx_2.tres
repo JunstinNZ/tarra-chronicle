@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EncounterAction" format=3]
+[ext_resource type="Script" path="res://scripts/content/encounter_action.gd" id="a"]
+[resource]
+script = ExtResource("a")
+action_key = &"x_nyx_2"
+display_name = "Gravity Rows"
+kind = 11
+first_phase = 2
+repeat_phases = 6
+power = 1
+target_count = 2
+lane_axis = 1
+push_cells = 2

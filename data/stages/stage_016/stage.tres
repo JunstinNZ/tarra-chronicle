@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="StageDefinition" format=3]
+[ext_resource type="Texture2D" path="res://assets/art/backgrounds/ruined_fortress_v1.png" id="background"]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="s"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/stages/stage_016/waves/wave_01.tres" id="w0"]
+[ext_resource type="Resource" path="res://data/stages/stage_016/waves/wave_02.tres" id="w1"]
+[ext_resource type="Resource" path="res://data/stages/stage_016/waves/wave_03.tres" id="w2"]
+[ext_resource type="Resource" path="res://data/stages/stage_016/waves/wave_04.tres" id="w3"]
+
+[resource]
+script = ExtResource("s")
+stage_key = &"stage_016"
+stage_number = 16
+display_name = "Iron Pass"
+recommended_level = 18
+victory_title = "Stage 16 Clear"
+victory_message = "The Iron Warlord has fallen!"
+waves = Array[ExtResource("w")]([ExtResource("w0"), ExtResource("w1"), ExtResource("w2"), ExtResource("w3")])
+background = ExtResource("background")
+story_pages = PackedStringArray("The Iron Warlord's armor split, and the plates fell empty. No one had been inside for a very long time.\n\nWalter: \"An order that kept marching after its soldiers were gone.\"", "Beyond the pass, the road lay shattered, and on every stone flickered the echo of an old enemy.\n\nLucian: \"Everything we have fought is coming back at once.\"")

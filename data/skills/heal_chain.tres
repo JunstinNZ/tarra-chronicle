@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="SkillDefinition" format=3 uid="uid://bv5wnhepas1va"]
+
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skill_key = &"heal_chain"
+display_name = "Healing Prayer"
+effect = 2
+target = 7
+area_pattern = 2
+area_reach = 1
+include_attacker = true
+add_caster_cross = true
+allies_only = true
+minimum_participants = 3
+heal_multiplier = 1.0

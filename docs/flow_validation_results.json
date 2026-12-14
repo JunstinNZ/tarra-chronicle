@@ -1,0 +1,441 @@
+{
+  "tests": [
+    {
+      "test": "advanced_ai_test.gd",
+      "log": ".godot\\flow_regression_advanced_ai_test.log",
+      "passed": true,
+      "summary": [
+        "ADVANCED AI / BOSS ACTIONS / SUMMONS / DISRUPTION: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "affinity_test.gd",
+      "log": ".godot\\flow_regression_affinity_test.log",
+      "passed": true,
+      "summary": [
+        "WEAPON / ELEMENT AFFINITY: 59 checks, 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "attacker_cuts_bounds_test.gd",
+      "log": ".godot\\flow_regression_attacker_cuts_bounds_test.log",
+      "passed": true,
+      "summary": [
+        "ATTACKER CUT BOUNDS: 816 checks; 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "attacker_link_count_test.gd",
+      "log": ".godot\\flow_regression_attacker_link_count_test.log",
+      "passed": true,
+      "summary": [
+        "PER-ATTACKER LINK COUNTS: 28 checks, 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "attacker_link_cuts_test.gd",
+      "log": ".godot\\flow_regression_attacker_link_cuts_test.log",
+      "passed": true,
+      "summary": [
+        "SIMULTANEOUS ATTACKER CUTS: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "audio_assets_test.gd",
+      "log": ".godot\\flow_regression_audio_assets_test.log",
+      "passed": true,
+      "summary": [
+        "INSTALLED BGM / EFFECT EVENTS: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "audio_routing_test.gd",
+      "log": ".godot\\flow_regression_audio_routing_test.log",
+      "passed": true,
+      "summary": [
+        "AUDIO ROUTING / SLIDERS / OUTPUT: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "balance_test.gd",
+      "log": ".godot\\flow_regression_balance_test.log",
+      "passed": true,
+      "summary": [
+        "RATIO DAMAGE / STAGE ONE BALANCE: 415 checks, 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "basic_attack_test.gd",
+      "log": ".godot\\flow_regression_basic_attack_test.log",
+      "passed": true,
+      "summary": [
+        "ROLE BASIC ACTIONS: 387 checks, 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "battle_test.gd",
+      "log": ".godot\\flow_regression_battle_test.log",
+      "passed": true,
+      "summary": [
+        "RESULT: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "campaign_balance_test.gd",
+      "log": ".godot\\flow_final_campaign_balance_test.log",
+      "passed": true,
+      "summary": [
+        "FIVE-STAGE CONTROLLED BALANCE: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "campaign_flow_test.gd",
+      "log": ".godot\\flow_recheck_campaign_flow_test.log",
+      "passed": true,
+      "summary": [
+        "CAMPAIGN FLOW / PRACTICAL TUTORIAL / STORY / LEVEL FLOOR / 12 ENEMIES: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "campaign_menu_save_test.gd",
+      "log": ".godot\\flow_recheck_campaign_menu_save_test.log",
+      "passed": true,
+      "summary": [
+        "NEW GAME / CONTINUE / TUTORIAL PRACTICE / SAVE FLOW: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "campaign_resume_test.gd",
+      "log": ".godot\\flow_regression_campaign_resume_test.log",
+      "passed": true,
+      "summary": [
+        "CAMPAIGN RESUME / SAVED CLEAR / INSPECTOR OVERRIDE: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "character_art_test.gd",
+      "log": ".godot\\flow_final_character_art_test.log",
+      "passed": true,
+      "summary": [
+        "CHARACTER REDESIGN / ALPHA / CROPS / BOARD / CUTIN: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "combat_sequence_test.gd",
+      "log": ".godot\\flow_regression_combat_sequence_test.log",
+      "passed": true,
+      "summary": [
+        "COMBAT SEQUENCE / OWNER LABELS: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "content_library_test.gd",
+      "log": ".godot\\flow_regression_content_library_test.log",
+      "passed": true,
+      "summary": [
+        "CONTENT LIBRARY / SLOTS / CONDITIONS: 206 checks, 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "content_test.gd",
+      "log": ".godot\\flow_recheck_content_test.log",
+      "passed": true,
+      "summary": [
+        "CONTENT / CAMPAIGN / PARTY: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "drag_test.gd",
+      "log": ".godot\\flow_regression_drag_test.log",
+      "passed": true,
+      "summary": [
+        "RESULT: 27 checks, 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "encounter_actions_test.gd",
+      "log": ".godot\\flow_recheck_encounter_actions_test.log",
+      "passed": true,
+      "summary": [
+        "ENCOUNTER ACTIONS / FEAR / DOMINATION / INTERRUPTS / SUMMONS: 67 checks, 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "enemy_roster_test.gd",
+      "log": ".godot\\flow_regression_enemy_roster_test.log",
+      "passed": true,
+      "summary": [
+        "NEW ENEMY ROSTER / STAGES / BASIC ACTIONS / BURN / STUN: 674 checks, 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "expansion_test.gd",
+      "log": ".godot\\flow_regression_expansion_test.log",
+      "passed": true,
+      "summary": [
+        "FIVE STAGES / BOSSES / GROWTH / LINK TWO: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "inspection_test.gd",
+      "log": ".godot\\flow_recheck_inspection_test.log",
+      "passed": true,
+      "summary": [
+        "RESULT: 23 checks, 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "kings_test.gd",
+      "log": ".godot\\flow_final_kings_test.log",
+      "passed": true,
+      "summary": [
+        "SLIME / SKELETON KINGS / CHARGE / SUMMON GROUPS / DUAL CADENCE: 458 checks, 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "landscape_test.gd",
+      "log": ".godot\\flow_regression_landscape_test.log",
+      "passed": true,
+      "summary": [
+        "LANDSCAPE / SOFT CARDS: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "layout_reload_test.gd",
+      "log": ".godot\\flow_regression_layout_reload_test.log",
+      "passed": true,
+      "summary": [
+        "LAYOUT RELOAD: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "link_one_test.gd",
+      "log": ".godot\\flow_regression_link_one_test.log",
+      "passed": true,
+      "summary": [
+        "LINK ONE AREAS: 434 checks, 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "link_slot_test.gd",
+      "log": ".godot\\flow_regression_link_slot_test.log",
+      "passed": true,
+      "summary": [
+        "CUMULATIVE LINK SLOTS: 37 checks, 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "localization_test.gd",
+      "log": ".godot\\flow_recheck_localization_test.log",
+      "passed": true,
+      "summary": [
+        "ENGLISH / KOREAN / LIVE REFRESH / PERSISTENCE: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "mobile_cards_test.gd",
+      "log": ".godot\\flow_regression_mobile_cards_test.log",
+      "passed": true,
+      "summary": [
+        "MOBILE CARDS / COUNTDOWN / LAYOUT: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "mobile_touch_test.gd",
+      "log": ".godot\\flow_final_mobile_touch_test.log",
+      "passed": true,
+      "summary": [
+        "MOBILE NATIVE TOUCH / DIRECT DRAG / LIVE SPEED: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "party_roles_test.gd",
+      "log": ".godot\\flow_regression_party_roles_test.log",
+      "passed": true,
+      "summary": [
+        "PARTY ROLES / SPELLS / AFFINITY LEGEND: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "pause_log_test.gd",
+      "log": ".godot\\flow_regression_pause_log_test.log",
+      "passed": true,
+      "summary": [
+        "PAUSE / LOG / AUDIO / ENEMY CADENCE: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "progression_test.gd",
+      "log": ".godot\\flow_regression_progression_test.log",
+      "passed": true,
+      "summary": [
+        "LEVELS / XP / RETRY / SAVE / REWARD SAFETY: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "range_preview_test.gd",
+      "log": ".godot\\flow_final_range_preview_test.log",
+      "passed": true,
+      "summary": [
+        "RANGE PREVIEW / COMBAT SPEED: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "readable_log_test.gd",
+      "log": ".godot\\flow_regression_readable_log_test.log",
+      "passed": true,
+      "summary": [
+        "READABLE BATTLE LOG: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "role_links_test.gd",
+      "log": ".godot\\flow_regression_role_links_test.log",
+      "passed": true,
+      "summary": [
+        "ALLIED ROLE LINKS / MODIFIERS / REGENERATION: 386 checks, 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "stage_teaching_test.gd",
+      "log": ".godot\\flow_final_stage_teaching_test.log",
+      "passed": true,
+      "summary": [
+        "STAGE TEACHING: 29 checks, 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "start_wave_test.gd",
+      "log": ".godot\\flow_regression_start_wave_test.log",
+      "passed": true,
+      "summary": [
+        "INSPECTOR STAGE / START WAVE / CONTINUITY: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "story_layout_test.gd",
+      "log": ".godot\\flow_recheck_story_layout_test.log",
+      "passed": true,
+      "summary": [
+        "TITLE / ALL STORY PAGES / TUTORIAL / EN-KO PORTRAIT LAYOUT: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "target_pulse_test.gd",
+      "log": ".godot\\flow_regression_target_pulse_test.log",
+      "passed": true,
+      "summary": [
+        "HOLLOW TARGET PULSE: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "telegraph_test.gd",
+      "log": ".godot\\flow_regression_telegraph_test.log",
+      "passed": true,
+      "summary": [
+        "PASS: Telegraph handles initialization, null reloads, recovery, and the real board."
+      ],
+      "issues": []
+    },
+    {
+      "test": "terra_rules_test.gd",
+      "log": ".godot\\flow_regression_terra_rules_test.log",
+      "passed": true,
+      "summary": [
+        "RESULT: 36 checks, 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "terrain_preview_test.gd",
+      "log": ".godot\\flow_regression_terrain_preview_test.log",
+      "passed": true,
+      "summary": [
+        "TERRAIN PREVIEW: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "timer_gauge_test.gd",
+      "log": ".godot\\flow_regression_timer_gauge_test.log",
+      "passed": true,
+      "summary": [
+        "RECESSED MOVEMENT GAUGE / LEFT DIAL: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "typography_test.gd",
+      "log": ".godot\\flow_regression_typography_test.log",
+      "passed": true,
+      "summary": [
+        "TYPOGRAPHY: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "unit_details_layout_test.gd",
+      "log": ".godot\\flow_recheck_unit_details_layout_test.log",
+      "passed": true,
+      "summary": [
+        "DETAILS LAYOUT / FULL BODY / STATS / LOCALE / SKILLS / BOSS: 0 failures"
+      ],
+      "issues": []
+    },
+    {
+      "test": "unit_reload_test.gd",
+      "log": ".godot\\flow_regression_unit_reload_test.log",
+      "passed": true,
+      "summary": [
+        "UNIT DEFINITION RELOAD: 0 failures"
+      ],
+      "issues": []
+    }
+  ],
+  "runtime_script_warning_audit": ".godot/flow_warnings_recheck.log",
+  "runtime_scripts_reloaded": 34,
+  "previews": "docs/previews/title-*.png, story-*.png, tutorial-*.png, enemy-details-ko.png, garr-human-details-ko.png, twelve-enemy-formation-ko.png",
+  "environment_only": "Windows root certificate store startup; Android build-tools unavailable on import",
+  "not_validated": "Physical Android device performance/touch, human teaching comprehension and final difficulty"
+}

@@ -1,0 +1,81 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-10-22",
+  "assets": [
+    {
+      "key": "water",
+      "path": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-22929229-0423-463f-b31d-3cd1fce813ab.png",
+      "prompt": "Production game VFX overlay texture, portrait 2:3 composition. A translucent turquoise tidal surge and flowing ribbons of water sweeping upward and inward from bottom corners, seen from viewpoint of target being hit by a water spell. Elegant painted fantasy RPG spell effect, soft feathered edges, restrained pale cyan highlights, no hard white flash, open transparent center, no scenery, no text, no frame, no characters. Transparent background, broad readable shapes, minimal fine detail. Harmonize with painterly swirling flame overlay but water, keep gentle flowing shapes rather than violent sparkling explosion.",
+      "project_path": "assets/art/effects/ultimate_20261022/water.png",
+      "sha256": "c327975c7dd46f73b9ea55c1741ff7b318583718c02ad3567a4c34d37481bc78",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ]
+    },
+    {
+      "key": "heal",
+      "path": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-b5d7e795-c4a7-4f08-bb9b-3cdaaabe2f2d.png",
+      "prompt": "Production game VFX overlay texture, portrait 2:3 composition. Gentle emerald green and ivory healing light streams rising from below, delicate broad luminous ribbons and a few softly blurred motes surrounding an open center. Fantasy RPG party healing ultimate, elegant painterly translucent layers, soft feathered edges, low contrast, no hard white flash, no scenery, no characters, no lettering, no symbols or frame. Transparent background. Light and airy, flowing soft green light rather than a solid object.",
+      "project_path": "assets/art/effects/ultimate_20261022/heal.png",
+      "sha256": "e6b1039b55603f4f8a44e5c0dd9bd64b22f6bed033c0e73f513a3c65a473664f",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ]
+    },
+    {
+      "key": "sword",
+      "path": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-d3cd51fc-0416-4eea-947b-3c4d4a5bf073.png",
+      "prompt": "Production fantasy RPG ultimate VFX overlay texture, portrait 2:3 composition, transparent background. Three broad ivory silver sword-slash energy trails sweeping vertically upward with a slight graceful curve, thin muted warm gold core, airy translucent silver strokes, recognizable blade-like tapered silhouettes, tiny sparse sparks. Viewpoint of target struck by sword energy, no actual weapon handles, no characters, no scene, no text or frame. Painterly soft feathered edges, subdued low contrast, open center visible between strokes, no intense white flash.",
+      "project_path": "assets/art/effects/ultimate_20261022/sword.png",
+      "sha256": "2451f4105ab3a8cb55396e3aab7182999c1740cef20dccf7da2add09410b2357",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ]
+    },
+    {
+      "key": "axe",
+      "path": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-62305a12-c1c8-487d-a88c-80dad73dfd2e.png",
+      "prompt": "Production fantasy RPG ultimate VFX overlay texture, portrait 2:3 composition, transparent background. Three broad warm amber and muted copper crescent chopping energy arcs sweeping horizontally across the scene, with wide axe-blade-like curved contours and a few restrained small sparks. Target viewpoint of a powerful cleaving axe strike, soft painterly translucent feathered edges, low contrast, no white flash, open transparent gaps between arcs, no characters, no scene, no text, no handles or frame.",
+      "project_path": "assets/art/effects/ultimate_20261022/axe.png",
+      "sha256": "ee7fb78f542bd9843146a03f531883f3753017205ce5741cbbf898506e6544de",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ]
+    },
+    {
+      "key": "bow",
+      "path": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-7104d27f-013c-4e25-a73f-500326ec1124.png",
+      "prompt": "Production fantasy RPG ultimate VFX overlay texture, portrait 2:3 composition, transparent background. A volley of seven elegant pale gold and ivory arrow-shaped energy streaks flying diagonally from upper corners toward lower center, clearly readable simple pointed arrowheads with trailing luminous ribbons. Target viewpoint of incoming arrows, painterly translucent soft feathered edges, restrained brightness and sparse motes, open transparent gaps, no flash, no scene, no characters, no text or frame. Graceful flowing action effect.",
+      "project_path": "assets/art/effects/ultimate_20261022/bow.png",
+      "sha256": "a390214f907a8cb2f729a12862cabd63a6375016867e3f41fdb2073d89100d83",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ]
+    }
+  ]
+}

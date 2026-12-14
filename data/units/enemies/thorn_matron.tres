@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="UnitDefinition" format=3 uid="uid://daw005eft7ynr"]
+
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="1_8w72w"]
+[ext_resource type="Texture2D" uid="uid://bl8o40dmqemd0" path="res://assets/art/characters_v2/thorn_matron.png" id="art_new"]
+[ext_resource type="Resource" uid="uid://c25a8m6jcu38q" path="res://data/units/enemies/new_roster/skeleton_bow.tres" id="summon"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="u"]
+
+[ext_resource type="Resource" path="res://data/encounter_actions/x_matron_1.tres" id="xa0"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_matron_2.tres" id="xa1"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_matron_3.tres" id="xa2"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_matron_4.tres" id="xa3"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_matron_5.tres" id="xa4"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_matron_6.tres" id="xa5"]
+[sub_resource type="AtlasTexture" id="Portrait"]
+atlas = ExtResource("art_new")
+region = Rect2(390, 50, 420, 420)
+filter_clip = true
+
+[resource]
+script = ExtResource("u")
+role = -1
+allegiance = 1
+element = 2
+unit_key = &"thorn_matron"
+display_name = "Veyra, the Thorn Matron"
+max_hp = 774
+attack = 32
+defense = 42
+magic_attack = 32
+magic_defense = 42
+footprint = 2
+is_boss = true
+portrait = SubResource("Portrait")
+full_body = ExtResource("art_new")
+accent = Color(0.74, 0.45, 0.92, 1)
+xp_reward = 25
+allowed_stages = Array[int]([10])
+encounter_actions = Array[Resource]([ExtResource("xa0"), ExtResource("xa1"), ExtResource("xa2"), ExtResource("xa3"), ExtResource("xa4"), ExtResource("xa5")])

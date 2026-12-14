@@ -1,0 +1,20 @@
+Use case: ui-mockup.
+Create ONE polished high-fidelity portrait mobile game UNIT DETAILS screen design proposal for Tarra Chronicle, canvas 1024x1536. This is a UI concept for review, not an illustrated poster. Input image 1 is the project's existing Sera character artwork: reuse her identity, full-body design, pose, staff and purple/ivory costume faithfully, preserving the ENTIRE head-to-boots figure. Composite it cleanly into the interface; omit any colored transparent-preview backdrop from the source.
+Layout follows the user's sketch: full-body character occupies the LEFT roughly 51% of the upper content, RIGHT roughly 43% contains character identity, level, stats and selectable skill list. A full-width fixed description box at the BOTTOM explains the item selected above. A bottom Return to Battle button below it. This must feel implementable with actual Godot Control nodes.
+Art direction: premium restrained Japanese fantasy tactical RPG interface, warm ivory parchment panels, finely engraved antique-gold corner ornaments, deep midnight teal text and frame, soft lavender accents matching Sera. Thin clean metallic dividers, generous readable padding, inset gauges and shallow embossed card details. Decorate the LEFT background with a very faint holy circular sigil and softly painted pale ancient sanctuary arches, subtle parchment grain; keep the RIGHT text area clean. Outer board backdrop is dimmed blue-green alpine landscape seen only at narrow screen margins. Rounded thin gold outer frame, soft depth shadows. Beautiful but functional, no clutter, no giant banners, no ornate unreadable fonts. Consistent legible Korean sans-serif typography with elegant larger name.
+Top narrow header text: "유닛 정보", small discreet "TARRA / CHRONICLE", and an X close control.
+RIGHT identity: large "세라", smaller "홀리 · 아군", "Lv. 2", slim recessed EXP bar with "EXP 60 / 100".
+RIGHT stats compact tidy block, exact labels and values: "체력 141 / 141", "물리공격 31", "물리방어 25", "마법공격 4", "마법방어 25". Do not invent equipment, currencies, rarity stars or extra stats.
+Below stats, distinct compact selectable rows:
+"기본 행동" / "홀리 치유" / small "슬롯 사용 안 함"
+"링크 스킬 1" / "치유의 기도" / small "링커 1명 이상" -- visibly SELECTED with muted lavender fill and a fine gold accent, not neon.
+"링크 스킬 2" / "성역의 십자" / small lock icon and "Lv. 4에 습득" -- dimmed.
+"링크 스킬 3" / "없음" -- quiet empty state.
+Use small tasteful line icons, not black square icon badges. Keep all these within upper two-column region, no overlapping the full-width description area.
+BOTTOM full-width description panel: heading "치유의 기도", small pill "링크 스킬 1". Body text exactly:
+"링커 1명 이상 · 발동 확률 100%"
+"공격자와 주변 상하좌우 1칸, 자신 주변"
+"상하좌우 1칸의 아군을 회복합니다."
+"회복량: 마법공격력 × 1.0"
+Bottom full-width dark teal button with ivory label "전투로 돌아가기".
+Keep the full-body character visible to her boots and staff tip; do not crop to a bust. Clear LEFT / RIGHT / BOTTOM hierarchy. Sharp purposeful mockup, no hands holding a phone, no device shell, no external explanatory annotations or red sketch marks. No game implementation changes.

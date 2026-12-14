@@ -1,0 +1,306 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-10-19",
+  "entries": [
+    {
+      "key": "skeleton_flame_warden",
+      "prompt": "Use case: stylized-concept. Original Japanese fantasy tactical RPG full-body enemy illustration: skeletal guardian in charred segmented armor, one long flaming staff held horizontally, three ember rings, no crown. Character name concept Skeleton Flame Warden, but NO text in image. Fine expressive ink linework with layered watercolor and gouache, muted natural materials with luminous magic accents, richly designed yet readable silhouette at tiny board-card size. Whole body including feet and held equipment entirely visible, generous transparent margins. Single character only, actual transparent alpha background. No ground, scenery, UI, borders, lettering, logos, watermarks or 3D render. Native dimensions at least 1024 pixels on each side.",
+      "transparent_background": true,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-0deef700-1b05-48fd-8f3c-dd6edd8e5e4e.png",
+      "path": "assets/art/campaign_20261019/skeleton_flame_warden.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "d7cd9fac1f59caadeb8bc1c2aceba28c86c0846f17bdf9429cf66e03095ae3d3",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "portrait_crop": [
+        95,
+        0,
+        1065,
+        1065
+      ]
+    },
+    {
+      "key": "skeleton_bone_caller",
+      "prompt": "Use case: stylized-concept. Original Japanese fantasy tactical RPG full-body enemy illustration: hooded skeletal necromancer with a small bone bell and branching ivory summoning staff, ash cloth robes, no crown. Character name concept Skeleton Bone Caller, but NO text in image. Fine expressive ink linework with layered watercolor and gouache, muted natural materials with luminous magic accents, richly designed yet readable silhouette at tiny board-card size. Whole body including feet and held equipment entirely visible, generous transparent margins. Single character only, actual transparent alpha background. No ground, scenery, UI, borders, lettering, logos, watermarks or 3D render. Native dimensions at least 1024 pixels on each side.",
+      "transparent_background": true,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-437a105f-95c1-45e6-8f78-744f26ee150a.png",
+      "path": "assets/art/campaign_20261019/skeleton_bone_caller.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "c50df97607fac1d406596ffb04aaa2cd702d94093d050fc0e4e4d1bacc88f5ce",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "portrait_crop": [
+        93,
+        0,
+        1048,
+        1048
+      ]
+    },
+    {
+      "key": "goblin_brute",
+      "prompt": "Use case: stylized-concept. Original Japanese fantasy tactical RPG full-body enemy illustration: stocky muscular moss-green goblin with enormous stone-headed iron war club, leather red-cloth shoulder armor, crouching full-body stance. Character name concept Goblin Brute, but NO text in image. Fine expressive ink linework with layered watercolor and gouache, muted natural materials with luminous magic accents, richly designed yet readable silhouette at tiny board-card size. Whole body including feet and held equipment entirely visible, generous transparent margins. Single character only, actual transparent alpha background. No ground, scenery, UI, borders, lettering, logos, watermarks or 3D render. Native dimensions at least 1024 pixels on each side.",
+      "transparent_background": true,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-1df4f959-a25a-4cfc-9c38-59395401a583.png",
+      "path": "assets/art/campaign_20261019/goblin_brute.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "fa23db617519d4f3546e504ad44cfcad093a6dd51d2137f1455f6e30cfc54cea",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "portrait_crop": [
+        93,
+        0,
+        1050,
+        1050
+      ]
+    },
+    {
+      "key": "goblin_war_drummer",
+      "prompt": "Use case: stylized-concept. Original Japanese fantasy tactical RPG full-body enemy illustration: green goblin carrying a large red hide war drum on chest, raised bone drumsticks, open shouting mouth, cloth ear streamers. Character name concept Goblin War Drummer, but NO text in image. Fine expressive ink linework with layered watercolor and gouache, muted natural materials with luminous magic accents, richly designed yet readable silhouette at tiny board-card size. Whole body including feet and held equipment entirely visible, generous transparent margins. Single character only, actual transparent alpha background. No ground, scenery, UI, borders, lettering, logos, watermarks or 3D render. Native dimensions at least 1024 pixels on each side.",
+      "transparent_background": true,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-415a2229-c25e-4ce8-8c99-fef833a2a5cd.png",
+      "path": "assets/art/campaign_20261019/goblin_war_drummer.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "3b8b1e4b761269904f330dd3ff0045b43051ceee595bc40f78330093e2b1ceed",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "portrait_crop": [
+        93,
+        0,
+        1051,
+        1051
+      ]
+    },
+    {
+      "key": "goblin_rally_caller",
+      "prompt": "Use case: stylized-concept. Original Japanese fantasy tactical RPG full-body enemy illustration: green goblin carrying a crooked brass signal horn and red ragged standard, patchwork light armor. Character name concept Goblin Rally Caller, but NO text in image. Fine expressive ink linework with layered watercolor and gouache, muted natural materials with luminous magic accents, richly designed yet readable silhouette at tiny board-card size. Whole body including feet and held equipment entirely visible, generous transparent margins. Single character only, actual transparent alpha background. No ground, scenery, UI, borders, lettering, logos, watermarks or 3D render. Native dimensions at least 1024 pixels on each side.",
+      "transparent_background": true,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-488e79af-4be7-4589-a410-e37325321e28.png",
+      "path": "assets/art/campaign_20261019/goblin_rally_caller.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "5d14871bdf0da35220a53778fabfc80ef42403b6bdd0325d827265f074096711",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "portrait_crop": [
+        110,
+        0,
+        1051,
+        1051
+      ]
+    },
+    {
+      "key": "goblin_self_mender",
+      "prompt": "Use case: stylized-concept. Original Japanese fantasy tactical RPG full-body enemy illustration: elderly green goblin holy herbalist in ivory-and-sage cloth, hands holding luminous pale gold healing orb near own chest. Character name concept Goblin Self-Mender, but NO text in image. Fine expressive ink linework with layered watercolor and gouache, muted natural materials with luminous magic accents, richly designed yet readable silhouette at tiny board-card size. Whole body including feet and held equipment entirely visible, generous transparent margins. Single character only, actual transparent alpha background. No ground, scenery, UI, borders, lettering, logos, watermarks or 3D render. Native dimensions at least 1024 pixels on each side.",
+      "transparent_background": true,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-d472b599-08af-4266-936c-be8ccf39d82b.png",
+      "path": "assets/art/campaign_20261019/goblin_self_mender.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "c030333caa4aa6299ddc914edfad218d6e1ca220692b656f5e34f818ab3b7f8e",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "portrait_crop": [
+        93,
+        0,
+        1054,
+        1054
+      ]
+    },
+    {
+      "key": "goblin_hexbinder",
+      "prompt": "Use case: stylized-concept. Original Japanese fantasy tactical RPG full-body enemy illustration: thin violet-clothed green goblin witch with hypnotic purple spiral crystal and chain charms, sinister expressive face. Character name concept Goblin Hexbinder, but NO text in image. Fine expressive ink linework with layered watercolor and gouache, muted natural materials with luminous magic accents, richly designed yet readable silhouette at tiny board-card size. Whole body including feet and held equipment entirely visible, generous transparent margins. Single character only, actual transparent alpha background. No ground, scenery, UI, borders, lettering, logos, watermarks or 3D render. Native dimensions at least 1024 pixels on each side.",
+      "transparent_background": true,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-48e6eb9d-f7fd-4d13-b448-91e3c933000d.png",
+      "path": "assets/art/campaign_20261019/goblin_hexbinder.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "fbca16a6d2585aceea6fea8aa901bc275b8bc2bf65b213296e8e6e694ff2b62c",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "portrait_crop": [
+        93,
+        0,
+        1054,
+        1054
+      ]
+    },
+    {
+      "key": "goblin_formation_breaker",
+      "prompt": "Use case: stylized-concept. Original Japanese fantasy tactical RPG full-body enemy illustration: broad green goblin with large rectangular iron shield and short mace, forward shield-shoving stance, red leather wraps. Character name concept Goblin Formation Breaker, but NO text in image. Fine expressive ink linework with layered watercolor and gouache, muted natural materials with luminous magic accents, richly designed yet readable silhouette at tiny board-card size. Whole body including feet and held equipment entirely visible, generous transparent margins. Single character only, actual transparent alpha background. No ground, scenery, UI, borders, lettering, logos, watermarks or 3D render. Native dimensions at least 1024 pixels on each side.",
+      "transparent_background": true,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-5db50df7-784d-4c08-a59d-6bb5473d5506.png",
+      "path": "assets/art/campaign_20261019/goblin_formation_breaker.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "88913cfefdb3b8d147d9440c607c16f1621e69d320c09bea6878a60e07a079a5",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "portrait_crop": [
+        95,
+        0,
+        1065,
+        1065
+      ]
+    },
+    {
+      "key": "goblin_caster_guard",
+      "prompt": "Use case: stylized-concept. Original Japanese fantasy tactical RPG full-body enemy illustration: green goblin apprentice in blue-grey ritual cloth holding a blue-white glowing magic staff, no healing symbols. Character name concept Goblin Caster Guard, but NO text in image. Fine expressive ink linework with layered watercolor and gouache, muted natural materials with luminous magic accents, richly designed yet readable silhouette at tiny board-card size. Whole body including feet and held equipment entirely visible, generous transparent margins. Single character only, actual transparent alpha background. No ground, scenery, UI, borders, lettering, logos, watermarks or 3D render. Native dimensions at least 1024 pixels on each side.",
+      "transparent_background": true,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-f4e58df5-bcd8-4d3c-bfe6-e31b9e2dd149.png",
+      "path": "assets/art/campaign_20261019/goblin_caster_guard.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "3827e2e3f63e8550b82b5cd373989d48671ae3bc0f9f8b0c8c427d3aeb9e1839",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "portrait_crop": [
+        92,
+        0,
+        1040,
+        1040
+      ]
+    },
+    {
+      "key": "skeleton_mage_king",
+      "prompt": "Use case: stylized-concept. Original Japanese fantasy tactical RPG full-body enemy illustration: majestic tall skeletal archmage king, elaborate broken black-gold crown, scorched ivory robes, immense branching staff crowned by a red fire sun, spectral ember mantle. Character name concept Skeleton Mage King, but NO text in image. Fine expressive ink linework with layered watercolor and gouache, muted natural materials with luminous magic accents, richly designed yet readable silhouette at tiny board-card size. Whole body including feet and held equipment entirely visible, generous transparent margins. Single character only, actual transparent alpha background. No ground, scenery, UI, borders, lettering, logos, watermarks or 3D render. Native dimensions at least 1024 pixels on each side.",
+      "transparent_background": true,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-a94716a9-1790-4d5e-906d-51fe15cc9e7a.png",
+      "path": "assets/art/campaign_20261019/skeleton_mage_king.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "254c678251d3a0756294fed144ef2afc1754881929ad01e0267a10d2a4eaea9e",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "portrait_crop": [
+        93,
+        0,
+        1054,
+        1054
+      ]
+    },
+    {
+      "key": "goblin_king",
+      "prompt": "Use case: stylized-concept. Original Japanese fantasy tactical RPG full-body enemy illustration: huge imposing moss-green goblin warlord, jagged iron crown, red hide cape and heavy battered plate armor, enormous two-handed warhammer, intimidating shouting face. Character name concept Goblin King, but NO text in image. Fine expressive ink linework with layered watercolor and gouache, muted natural materials with luminous magic accents, richly designed yet readable silhouette at tiny board-card size. Whole body including feet and held equipment entirely visible, generous transparent margins. Single character only, actual transparent alpha background. No ground, scenery, UI, borders, lettering, logos, watermarks or 3D render. Native dimensions at least 1024 pixels on each side.",
+      "transparent_background": true,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-09b26059-7cb7-40ee-ab39-d463b12573da.png",
+      "path": "assets/art/campaign_20261019/goblin_king.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "eb192e1cf4f3a060f30670f9bf6b970da93e0f83860d6ccecb450861fa7ac684",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "portrait_crop": [
+        95,
+        0,
+        1065,
+        1065
+      ]
+    },
+    {
+      "key": "goblin_mage_king",
+      "prompt": "Use case: stylized-concept. Original Japanese fantasy tactical RPG full-body enemy illustration: cunning elderly goblin sorcerer king, tall violet-gold ritual crown, flowing dark purple robes, floating mind-control crystal and ivory healing talisman, confident calculating expression. Character name concept Goblin Mage King, but NO text in image. Fine expressive ink linework with layered watercolor and gouache, muted natural materials with luminous magic accents, richly designed yet readable silhouette at tiny board-card size. Whole body including feet and held equipment entirely visible, generous transparent margins. Single character only, actual transparent alpha background. No ground, scenery, UI, borders, lettering, logos, watermarks or 3D render. Native dimensions at least 1024 pixels on each side.",
+      "transparent_background": true,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-52a9af6a-42d4-4167-af7c-5a66ddda3986.png",
+      "path": "assets/art/campaign_20261019/goblin_mage_king.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "da52af80f8d40e7ce08f128fb8e3b3eab56cc225a6e19c3f52883ccca05b2bc3",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "portrait_crop": [
+        93,
+        0,
+        1050,
+        1050
+      ]
+    },
+    {
+      "key": "cinder_ossuary",
+      "prompt": "Use case: stylized-concept. Original hand-painted Japanese fantasy tactical RPG background, portrait 2:3 composition. Charred ancient burial hall courtyard, blackened stone floor, ruined skeletal burial arches at edges, dim warm furnace cracks and ember braziers, ash drifting through cool moonlight, atmospheric distant ossuary. Readable broad open central area occupying most image for six by eight tile board overlay, modest perspective, detailed ink watercolor gouache illustration with layered atmospheric depth. Natural colors, bright enough central battlefield and darker framing corners. No characters, monsters, skeleton figures, UI, grid, text, watermarks or 3D render.",
+      "transparent_background": false,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-e9756ac6-5919-4330-b67d-127024d10305.png",
+      "path": "assets/art/campaign_20261019/cinder_ossuary.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "1a2bcf191c27477d34db32e4dd42bcbf493c7c5272660a43a17d3e7e8e1719d0"
+    },
+    {
+      "key": "ironfang_stockade",
+      "prompt": "Use case: stylized-concept. Original hand-painted Japanese fantasy tactical RPG background, portrait 2:3 composition. Goblin war camp training yard in a rugged wooded ravine, rough timber palisades, red cloth standards, wooden huts at edges, ochre dirt central arena, bright late-afternoon natural light. Readable broad open central area occupying most image for six by eight tile board overlay, modest perspective, detailed ink watercolor gouache illustration with layered atmospheric depth. Natural colors, bright enough central battlefield and darker framing corners. No characters, monsters, skeleton figures, UI, grid, text, watermarks or 3D render.",
+      "transparent_background": false,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-05bc5047-04d7-4986-af78-6af6def37e80.png",
+      "path": "assets/art/campaign_20261019/ironfang_stockade.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "6a785a40541ea1a8c9bc915abfe59cb2c1df140b6ccd921d1957dbfc61a25d79"
+    },
+    {
+      "key": "hexroot_sanctum",
+      "prompt": "Use case: stylized-concept. Original hand-painted Japanese fantasy tactical RPG background, portrait 2:3 composition. Secret goblin ritual sanctuary in an ancient forest ruin, violet arcane carvings and pale gold holy pools around edges, broad weathered stone central courtyard, twisted mossy roots and distant shrine, atmospheric blue twilight. Readable broad open central area occupying most image for six by eight tile board overlay, modest perspective, detailed ink watercolor gouache illustration with layered atmospheric depth. Natural colors, bright enough central battlefield and darker framing corners. No characters, monsters, skeleton figures, UI, grid, text, watermarks or 3D render.",
+      "transparent_background": false,
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-ac040989-9ec0-4ef4-9ddb-fe5d51528639.png",
+      "path": "assets/art/campaign_20261019/hexroot_sanctum.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "6eac2bab897b8091356a70776740e91fe2667b77a095979a84e21cb70fb5446d"
+    }
+  ]
+}

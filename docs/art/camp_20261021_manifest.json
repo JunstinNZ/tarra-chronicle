@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-21",
+  "tool": "built-in image_gen; no external image stock",
+  "purpose": "User-approved camp mockup implementation",
+  "approved_concept": "docs/previews/camp-approved-concept.png",
+  "assets": [
+    {
+      "file": "assets/art/camp_20261021/travelers_camp.png",
+      "sha256": "d501ea9ae07f7d5747fd2479f91bcabce0e64eeb2934bd0ac9ee15abcb27176c",
+      "bytes": 2657145,
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "prompt": "Create a production game background illustration only, tall portrait 9:16 for a mobile fantasy tactical RPG home camp. High fidelity painterly fantasy environment, hand-painted detailed yet soft, warm morning light, restrained natural colors. Upper half: canvas expedition tents under a broad tree at left, small golden campfire and traveling supplies, wooden tables and stools, a calm marsh lake at right, distant elegant ruined pale stone cathedral towers rising from the lake, forest and blue hills. This is a peaceful travelers camp. Upper area provides visible sky and tree canopy where UI title will overlay. Bottom half transitions into softly shaded dark forest grass and defocused camp ground so ivory/teal UI panels can overlay with excellent legibility. Strongest crisp scenery detail in top 40 percent; bottom quiet shadowed greenery. Match elegant muted teal, ivory and antique gold fantasy mobile RPG menus. No characters, no human figures, no creatures, no words, no text, no letters, no UI, no frames, no icons, no watermark. Full bleed finished artwork, not a device mockup. Scene should feel inviting, calm, lived in, daytime, with realistic coherent tent construction. Output one portrait image.",
+      "import_size_limit": 2048
+    },
+    {
+      "file": "assets/art/camp_20261021/training_book.png",
+      "sha256": "ae6f26b7448de9ffa95778b649f9dda73ec63d3fdd7ce0e534baede4efd7b26c",
+      "bytes": 1296345,
+      "size": [
+        1312,
+        1199
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "prompt": "Use case: stylized-concept. One small production mobile fantasy RPG shop item icon on truly transparent background: a beautiful closed dark navy-blue experience training spellbook, viewed at gentle three-quarter angle, aged ivory pages, simple antique gold reinforced corners and thin gold embossed compass on cover, a short brown leather strap. Hand-painted fantasy illustration with softly shaded edges, elegant muted palette, legible silhouette at 90px size. Center the whole object with generous transparent padding, no ground, no drop shadow beyond subtle immediate contact shadow, no text, no letters, no interface, no other objects. Only one closed book. Match an understated warm ivory and deep teal fantasy camp menu.",
+      "import_size_limit": 256
+    },
+    {
+      "file": "assets/art/camp_20261021/skill_crystal.png",
+      "sha256": "e42959112b102d16b3736eb3808dde42000cc4ea6197efa114aede75609fd682",
+      "bytes": 1027882,
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "prompt": "Use case: stylized-concept. One production mobile fantasy RPG shop item icon on truly transparent background: three faceted pale violet magical crystal fragments, one larger upright slanted crystal at center and two small chips at its base. Hand-painted fantasy illustration with elegant restrained glow along the crystal edges, soft cool lavender highlights, legible silhouette at 90px size, thin tasteful gold holder at base if needed. Full object centered, generous transparent padding, no ground, no square backing, no text, no letters, no UI. Match a warm ivory and deep teal understated fantasy camp shop. Do not create a currency coin; these are purchasable skill fragments.",
+      "import_size_limit": 256
+    }
+  ],
+  "ui": "Real editable Godot Controls; no baked-in text or buttons",
+  "icons": "Original code-authored SVG coin and compass; existing party art reused"
+}

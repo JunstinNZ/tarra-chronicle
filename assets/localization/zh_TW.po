@@ -1,0 +1,1452 @@
+# Tarra Chronicle. English lookup keys remain unchanged.
+msgid ""
+msgstr ""
+"Language: zh_TW\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "PAUSED"
+msgstr "暫停"
+
+msgid "Battle Log"
+msgstr "戰鬥紀錄"
+
+msgid "Options"
+msgstr "選項"
+
+msgid "Audio"
+msgstr "音效"
+
+msgid "Help"
+msgstr "說明"
+
+msgid "Language"
+msgstr "語言"
+
+msgid "Music Volume"
+msgstr "音樂音量"
+
+msgid "Sound Effects Volume"
+msgstr "音效音量"
+
+msgid "Changes apply immediately and save automatically."
+msgstr "變更立即生效並自動儲存。"
+
+msgid "Language, audio settings and battle logs save automatically."
+msgstr "語言、音效設定及戰鬥紀錄會自動儲存。"
+
+msgid "Copy Battle Log"
+msgstr "複製戰鬥紀錄"
+
+msgid "Restart Battle"
+msgstr "重新開始戰鬥"
+
+msgid "Resume / Esc"
+msgstr "繼續 / Esc"
+
+msgid "Pause / Escape"
+msgstr "暫停 / Escape"
+
+msgid "Combat speed: 1x / 2x (movement time stays 6 seconds)"
+msgstr "戰鬥速度：1x / 2x（移動時間仍為 6 秒）"
+
+msgid "MOVE"
+msgstr "移動"
+
+msgid "PINCER / LINK"
+msgstr "夾擊 / 連結"
+
+msgid "ROLE BASIC ACTIONS"
+msgstr "職業基本行動"
+
+msgid "AFFINITIES"
+msgstr "相剋"
+
+msgid "Use the top-right 1x/2x button to change combat playback speed; movement still lasts 6 seconds. While dragging, cyan cells show basic attack range, green cells healing range, and green arrows Linker connections. Enemy actions show red range cells before landing. Drag an ally to reposition your party. Moving through allies swaps their positions. The 6-second timer starts on the first move. Release to finish."
+msgstr "使用右上角的 1x/2x 按鈕切換戰鬥速度；移動時間仍為 6 秒。拖曳時，青色格表示基本攻擊範圍，綠色格表示治療範圍，綠色箭頭表示連結者的連線。敵人行動前會以紅色格預告範圍。拖曳我方單位調整陣形，經過友軍會交換位置。首次移動後開始計算 6 秒，放開即結束。"
+
+msgid "Place two allies on opposite sides of an enemy to attack. Allies in a straight line from either attacker can join the chain, even across empty cells. Enemies block links. Count Linkers separately for each Attacker; exclude both Attackers and the opposite side. A Linker uses its owning Attacker's count. 1 extra link unlocks skill 1; 2 unlock skills 1 and 2; 3+ unlock all three. Unlocks are cumulative, and existing skill conditions still apply. Without extra links, no active link skill is used. Equipped role skill 1 is centered on the caster's assigned Attacker, using caster stats. Holy heals the Attacker and its adjacent cross, plus a separate cross around the caster; overlapping zones heal twice."
+msgstr "將兩名友軍置於敵人的兩側即可夾擊。任一攻擊者直線上的友軍可跨越空格加入連結，敵人會阻斷連線。每名攻擊者分別計算連結者，不包含兩名攻擊者及另一側的成員。連結者使用所屬攻擊者的連結數。1 名額外連結者解鎖技能 1；2 名解鎖技能 1、2；3 名以上解鎖全部。解鎖可累加，仍須符合技能條件。沒有額外連結者時，不會使用主動連結技能。職業連結技能 1 以所屬攻擊者為中心，依施法者能力計算。神聖會治療攻擊者及鄰接十字範圍，並另治療施法者周圍十字範圍；重疊時分別治療兩次。"
+
+msgid "Basic actions are centered on each unit, not the pincered enemy. Sword: up/down 2 each. Axe: left/right 2 each. Bow: four directions 1 each. Fire: up/down 2 each (magic). Water: left/right 2 each (magic). Lightning: four directions 1 each (magic). Holy: four directions 2 each (healing, MATK x1.0, no self-heal). Only units within these patterns are affected. Only allied Attackers (the two direct pincer units) use basic actions; Linkers use link skills only. Enemy attackers act independently on their countdown, without a pincer partner or Linker. No link slot is used."
+msgstr "基本行動以單位自身為中心，而非被夾擊的敵人。劍：上下各 2 格。斧：左右各 2 格。弓：四方向各 1 格。火：上下各 2 格魔法。水：左右各 2 格魔法。雷：四方向各 1 格魔法。神聖：四方向各 2 格治療（魔攻 x1.0，不治療自身）。只影響範圍內單位。我方僅兩名直接攻擊者使用基本行動；連結者只使用連結技能。敵人依倒數獨立行動，不需夾擊搭檔或連結者。基本行動不占技能欄。"
+
+msgid "Follow the arrows for x1.5 damage. Reverse the arrows for x0.5 damage. Other matchups are neutral (x1.0). Holy and healing are excluded."
+msgstr "順著箭頭攻擊造成 x1.5 傷害，逆向則為 x0.5。其他組合為一般傷害（x1.0）。神聖與治療不受相剋影響。"
+
+msgid "ARROW: STRONG x1.5  |  REVERSE: WEAK x0.5"
+msgstr "順向：強勢 x1.5 ｜ 逆向：弱勢 x0.5"
+
+msgid "Holy: neutral"
+msgstr "神聖：中立"
+
+msgid "WEAPONS"
+msgstr "武器"
+
+msgid "MAGIC"
+msgstr "魔法"
+
+msgid "Sword"
+msgstr "劍"
+
+msgid "Axe"
+msgstr "斧"
+
+msgid "Bow"
+msgstr "弓"
+
+msgid "Fire"
+msgstr "火"
+
+msgid "Water"
+msgstr "水"
+
+msgid "Lightning"
+msgstr "雷"
+
+msgid "Holy"
+msgstr "神聖"
+
+msgid "None"
+msgstr "無"
+
+msgid "Unknown"
+msgstr "未知"
+
+msgid "WAVE %02d"
+msgstr "波次 %02d"
+
+msgid "TURN %02d /"
+msgstr "回合 %02d /"
+
+msgid "DONE"
+msgstr "完成"
+
+msgid "WAIT"
+msgstr "等待"
+
+msgid "%.1fs"
+msgstr "%.1f秒"
+
+msgid "Incoming: %s"
+msgstr "即將發動：%s"
+
+msgid "DEFEAT"
+msgstr "戰敗"
+
+msgid "VICTORY"
+msgstr "勝利"
+
+msgid "Ashen Ruins"
+msgstr "灰燼遺跡"
+
+msgid "Fallen Halls"
+msgstr "殞落大廳"
+
+msgid "Gate of the Dead"
+msgstr "亡者之門"
+
+msgid "Dragon's Lair"
+msgstr "巨龍巢穴"
+
+msgid "Argon, the Ember Dragon"
+msgstr "餘燼巨龍亞爾貢"
+
+msgid "Kain"
+msgstr "凱因"
+
+msgid "Lena"
+msgstr "蕾娜"
+
+msgid "Walter"
+msgstr "華特"
+
+msgid "Lucian"
+msgstr "路西安"
+
+msgid "Erin"
+msgstr "艾琳"
+
+msgid "Garr"
+msgstr "加爾"
+
+msgid "Ashen Soldier"
+msgstr "灰燼士兵"
+
+msgid "Undead Sentinel"
+msgstr "不死哨兵"
+
+msgid "Ruins Archer"
+msgstr "遺跡弓手"
+
+msgid "Flash Slash"
+msgstr "閃光斬"
+
+msgid "Axe Cleave"
+msgstr "裂斧"
+
+msgid "Wind Arrow"
+msgstr "風之箭"
+
+msgid "Flame Burst"
+msgstr "烈焰爆發"
+
+msgid "Water Pulse"
+msgstr "水之脈衝"
+
+msgid "Thunderbolt"
+msgstr "雷擊"
+
+msgid "Healing Prayer"
+msgstr "治癒祈禱"
+
+msgid "Extend Chain"
+msgstr "延伸連結"
+
+msgid "Fire Burst"
+msgstr "火焰爆發"
+
+msgid "Fire Wave"
+msgstr "火焰波"
+
+msgid "Water Wave"
+msgstr "水波"
+
+msgid "Water Burst"
+msgstr "水流爆發"
+
+msgid "Lightning Burst"
+msgstr "雷電爆發"
+
+msgid "Lightning Wave"
+msgstr "雷電波"
+
+msgid "Holy Restore"
+msgstr "神聖復甦"
+
+msgid "Heal All"
+msgstr "全體治療"
+
+msgid "Focused Strike"
+msgstr "集中打擊"
+
+msgid "Sweeping Strike"
+msgstr "橫掃打擊"
+
+msgid "Shield Bash"
+msgstr "盾擊"
+
+msgid "Piercing Spear"
+msgstr "貫穿之矛"
+
+msgid "Rend"
+msgstr "撕裂"
+
+msgid "Reaper's Strike"
+msgstr "死神之擊"
+
+msgid "Ember Flame"
+msgstr "餘燼烈焰"
+
+msgid "U N I T   D E T A I L S"
+msgstr "單 位 資 訊"
+
+msgid "STATS"
+msgstr "能力值"
+
+msgid "SKILLS  /  SELECT TO INSPECT"
+msgstr "技能 / 選擇以查看"
+
+msgid "HP"
+msgstr "生命"
+
+msgid "ATK"
+msgstr "物攻"
+
+msgid "DEF"
+msgstr "物防"
+
+msgid "MATK"
+msgstr "魔攻"
+
+msgid "MDEF"
+msgstr "魔防"
+
+msgid "Back to Battle"
+msgstr "返回戰鬥"
+
+msgid "ALLY"
+msgstr "我方"
+
+msgid "ENEMY"
+msgstr "敵方"
+
+msgid "1 tile"
+msgstr "1 格"
+
+msgid "%d × %d tiles"
+msgstr "%d × %d 格"
+
+msgid "Knocked out"
+msgstr "無法戰鬥"
+
+msgid "Weapon: %s · Element: %s"
+msgstr "武器：%s · 屬性：%s"
+
+msgid "Link Skill %d (%d+ extra links)\n"
+msgstr "連結技能 %d（%d 名以上額外連結者）\n"
+
+msgid "No equipped skills."
+msgstr "未裝備技能。"
+
+msgid "Skill Details"
+msgstr "技能詳情"
+
+msgid "Select a skill above to see its effect and activation conditions."
+msgstr "選擇上方技能，查看效果與發動條件。"
+
+msgid "Stored skill: enemy activation is not enabled.\n\n"
+msgstr "已儲存技能：敵方發動尚未啟用。\n\n"
+
+msgid "No skill assigned to this slot. Never activates and has no effect."
+msgstr "此欄未指派技能。永不發動，也無任何效果。"
+
+msgid "%s\nEmpty slot"
+msgstr "%s\n空欄"
+
+msgid "No skill assigned; never activates"
+msgstr "未指派技能；永不發動"
+
+msgid "Passive"
+msgstr "被動"
+
+msgid "Pincer"
+msgstr "夾擊"
+
+msgid "Chain"
+msgstr "連結"
+
+msgid "Equip"
+msgstr "裝備"
+
+msgid "View skill details"
+msgstr "查看技能詳情"
+
+msgid "%d LINK"
+msgstr "%d 連結"
+
+msgid "up/down"
+msgstr "上下"
+
+msgid "left/right"
+msgstr "左右"
+
+msgid "up/down/left/right"
+msgstr "上下左右"
+
+msgid "targets %s %d tile(s) each from the linked Attacker"
+msgstr "以連結的攻擊者為中心，%s各 %d 格"
+
+msgid ", including that Attacker"
+msgstr "，包含該攻擊者"
+
+msgid "; also allies up/down/left/right %d tile(s) each from the caster. Each zone applies separately, including overlap"
+msgstr "；另治療施法者周圍十字方向各 %d 格的友軍。每個範圍分別生效，重疊亦然"
+
+msgid ". Range is centered on the assigned Attacker; power uses the caster's stats"
+msgstr "。範圍以所屬攻擊者為中心；威力依施法者能力計算"
+
+msgid "pincered enemies"
+msgstr "被夾擊的敵人"
+
+msgid "members of this chain"
+msgstr "此連結的成員"
+
+msgid "all living allies"
+msgstr "所有存活友軍"
+
+msgid "all enemies"
+msgstr "所有敵人"
+
+msgid "the caster"
+msgstr "施法者"
+
+msgid "pincered enemies and nearby enemies"
+msgstr "被夾擊的敵人與附近敵人"
+
+msgid "pincered rows and the rows beside them"
+msgstr "被夾擊的橫列及相鄰橫列"
+
+msgid "pincered columns and the columns beside them"
+msgstr "被夾擊的直行及相鄰直行"
+
+msgid "Pincer only: activates when this unit directly pincers an enemy."
+msgstr "僅夾擊：此單位直接夾擊敵人時才能發動。"
+
+msgid "Chain: can activate while pincering or joining a chain."
+msgstr "連結：夾擊或加入連結時皆可發動。"
+
+msgid "Equip: always active while this unit is alive."
+msgstr "裝備：此單位存活時持續生效。"
+
+msgid " Activation chance: %d%%."
+msgstr " 發動機率：%d%%。"
+
+msgid " Requires at least %d participants (including pincer leaders)."
+msgstr " 至少需要 %d 名參與者（含直接攻擊者）。"
+
+msgid " Caster HP: %.0f%% to %.0f%%."
+msgstr " 施法者生命：%.0f%% 至 %.0f%%。"
+
+msgid " Allies only."
+msgstr " 僅限我方。"
+
+msgid "Deal ×%.1f physical damage to %s. Uses ATK against DEF."
+msgstr "造成 ×%.1f 物理傷害，目標：%s。以物攻對物防計算。"
+
+msgid "Deal ×%.1f magic damage to %s. Uses MATK against MDEF."
+msgstr "造成 ×%.1f 魔法傷害，目標：%s。以魔攻對魔防計算。"
+
+msgid "Restore HP to %s. Healing scales with MATK (×%.1f), up to %d HP per target."
+msgstr "為%s恢復生命，依魔攻 ×%.1f 計算，每名目標上限 %d。"
+
+msgid "Extend this side of the chain through the holder and later participants. Enemies and obstacles still block links."
+msgstr "經由持有者及後續參與者延伸此側連結。敵人與障礙物仍會阻斷連線。"
+
+msgid " Element: %s."
+msgstr " 屬性：%s。"
+
+msgid "caster's weapon"
+msgstr "施法者的武器"
+
+msgid " Weapon: %s. Advantage ×1.5; disadvantage ×0.5."
+msgstr " 武器：%s。優勢 ×1.5；劣勢 ×0.5。"
+
+msgid " Elemental advantage ×1.5; disadvantage ×0.5. Holy is neutral."
+msgstr " 屬性優勢 ×1.5；劣勢 ×0.5。神聖為中立。"
+
+msgid " Passive chain extension is evaluated while building links, before active slot gates."
+msgstr " 建立連結時會先判定被動延伸，再判定主動技能欄解鎖。"
+
+msgid "\n\nSlot gates count only Linkers assigned to this Attacker: 1 unlocks slot 1; 2 unlock slots 1-2; 3+ unlock all three. Attackers and the opposite side are excluded. A Linker uses its owning Attacker's count. Existing conditions still apply."
+msgstr "\n\n技能欄僅計算此攻擊者所屬的連結者：1 名解鎖欄 1；2 名解鎖欄 1、2；3 名以上解鎖全部。不計兩名攻擊者及另一側成員。連結者使用所屬攻擊者的數量，仍須符合原有條件。"
+
+msgid "Basic Action (No Slot)"
+msgstr "基本行動（不占欄位）"
+
+msgid "Action Countdown"
+msgstr "行動倒數"
+
+msgid "Stored Link Skills"
+msgstr "已儲存連結技能"
+
+msgid "Acts in %d enemy phase(s), then repeats every %d phase(s)."
+msgstr "於 %d 次敵方階段後行動，之後每 %d 次階段重複。"
+
+msgid "Three skill slots are editable in the content library. Enemy skill activation is not enabled; this enemy still uses its ordinary attack only."
+msgstr "可在內容庫編輯三個技能欄。敵方技能發動尚未啟用；此敵人目前僅使用一般攻擊。"
+
+msgid "Flame · 2 Columns"
+msgstr "烈焰 · 兩直行"
+
+msgid "Flame · 2 Rows"
+msgstr "烈焰 · 兩橫列"
+
+msgid "Meteor · Entire Board"
+msgstr "隕石 · 全場"
+
+msgid "On odd-numbered turns, deals %d base damage before elemental affinity to allies in the two columns occupied by this boss. The highlighted cells show the next attack."
+msgstr "奇數回合，對首領占據的兩直行內友軍造成相剋計算前 %d 基礎傷害。亮格顯示下次攻擊範圍。"
+
+msgid "On even-numbered turns, deals %d base damage before elemental affinity to allies in the two rows occupied by this boss. Attacks before moving."
+msgstr "偶數回合，對首領占據的兩橫列內友軍造成相剋計算前 %d 基礎傷害。先攻擊再移動。"
+
+msgid "Below half HP, every third turn deals %d base damage before elemental affinity to all allies on the board. Next attack: %s."
+msgstr "生命低於一半時，每三回合對全場友軍造成相剋計算前 %d 基礎傷害。下次攻擊：%s。"
+
+msgid "up/down 2 tiles each"
+msgstr "上下各 2 格"
+
+msgid "left/right 2 tiles each"
+msgstr "左右各 2 格"
+
+msgid "up/down/left/right 1 tile each"
+msgstr "上下左右各 1 格"
+
+msgid "up/down/left/right 2 tiles each"
+msgstr "上下左右各 2 格"
+
+msgid "Physical damage: ATK against DEF."
+msgstr "物理傷害：以物攻對物防計算。"
+
+msgid "%s magic damage: MATK against MDEF."
+msgstr "%s魔法傷害：以魔攻對魔防計算。"
+
+msgid "Restore nearby allies by MATK x1.0 (no self-heal)."
+msgstr "以魔攻 x1.0 治療附近友軍（不治療自身）。"
+
+msgid "Centered on this unit: %s. %s Uses no link skill slot. Only allied Attackers (the two direct pincer units) use basic actions; Linkers use link skills only. Enemy attackers act independently on their countdown and need neither a pincer partner nor a Linker. Targets outside this pattern are not hit, even if pincered. Each target is affected once per action; units do not block the area."
+msgstr "以此單位為中心：%s。%s 不占連結技能欄。我方僅兩名直接攻擊者使用基本行動；連結者只用連結技能。敵方依倒數獨立行動，不需夾擊搭檔或連結者。即使被夾擊，範圍外目標也不會命中。每次行動對每個目標生效一次，其他單位不會阻擋範圍。"
+
+msgid "Damage and healing show HP before -> after."
+msgstr "傷害與治療顯示變化前後的生命。"
+
+msgid "STAGE %02d / WAVE %02d / TURN %02d"
+msgstr "關卡 %02d / 波次 %02d / 回合 %02d"
+
+msgid "[Undone] "
+msgstr "[已撤銷] "
+
+msgid "Battle restarted."
+msgstr "戰鬥已重新開始。"
+
+msgid " Boss practice."
+msgstr " 首領練習。"
+
+msgid "Wave begins: %s."
+msgstr "波次開始：%s。"
+
+msgid "\nYOUR ATTACKS"
+msgstr "\n我方攻擊"
+
+msgid "\nENEMY ACTIONS"
+msgstr "\n敵方行動"
+
+msgid "%s uses %s (%d %s)."
+msgstr "%s 使用 %s（%d 名%s）。"
+
+msgid "Linker"
+msgstr "連結者"
+
+msgid "Linkers"
+msgstr "連結者"
+
+msgid "%s: %s did not activate."
+msgstr "%s：%s 未發動。"
+
+msgid "%s -> %s: %d damage [%s]\n  HP %d -> %d%s"
+msgstr "%s → %s：%d 傷害 [%s]\n  生命 %d → %d%s"
+
+msgid " — defeated"
+msgstr " — 已擊倒"
+
+msgid "%s -> %s: +%d HP [%s]\n  HP %d -> %d%s"
+msgstr "%s → %s：+%d 生命 [%s]\n  生命 %d → %d%s"
+
+msgid " (already full)"
+msgstr " （生命已滿）"
+
+msgid "%s recovers %d HP between waves. HP %d -> %d"
+msgstr "%s 在波次間恢復 %d 生命。生命 %d → %d"
+
+msgid "%s waits: acts next turn."
+msgstr "%s 等待：下回合行動。"
+
+msgid "%s waits: acts in %d turns."
+msgstr "%s 等待：%d 回合後行動。"
+
+msgid "%s acts."
+msgstr "%s 行動。"
+
+msgid "Undo: returned to the saved position. Actions marked [Undone] were reversed."
+msgstr "已撤銷：返回儲存的位置。標示 [已撤銷] 的行動已回復。"
+
+msgid "Attack"
+msgstr "攻擊"
+
+msgid "Healing"
+msgstr "治療"
+
+msgid "Holy basic heal"
+msgstr "神聖基本治療"
+
+msgid "Sword basic"
+msgstr "劍基本攻擊"
+
+msgid "Axe basic"
+msgstr "斧基本攻擊"
+
+msgid "Bow basic"
+msgstr "弓基本攻擊"
+
+msgid "Fire basic"
+msgstr "火基本攻擊"
+
+msgid "Water basic"
+msgstr "水基本攻擊"
+
+msgid "Lightning basic"
+msgstr "雷基本攻擊"
+
+msgid "Holy basic"
+msgstr "神聖基本行動"
+
+msgid "Unit"
+msgstr "單位"
+
+msgid "Skill"
+msgstr "技能"
+
+msgid "Target"
+msgstr "目標"
+
+msgid "Ally"
+msgstr "友軍"
+
+msgid "Enemy"
+msgstr "敵人"
+
+msgid "Battle"
+msgstr "戰鬥"
+
+msgid "Watch the attack warning and form a pincer."
+msgstr "留意攻擊預告，組成夾擊。"
+
+msgid "Drag an ally to pincer an enemy."
+msgstr "拖曳友軍，夾擊敵人。"
+
+msgid "Pincer enemies. Allies in line join the chain."
+msgstr "夾擊敵人，直線上的友軍會加入連結。"
+
+msgid "Resolving pincers..."
+msgstr "夾擊結算中……"
+
+msgid "Enemies are moving into attack positions."
+msgstr "敵人正移動至攻擊位置。"
+
+msgid "Turn restored. Try a different route."
+msgstr "已回復回合，試試不同路線。"
+
+msgid "Use Undo Turn to try a different move."
+msgstr "使用撤銷回合，嘗試其他走法。"
+
+msgid "VICTORY · Dawn of the Ruins"
+msgstr "勝利 · 遺跡的黎明"
+
+msgid "You defeated Argon, the Ember Dragon!"
+msgstr "你擊敗了餘燼巨龍亞爾貢！"
+
+msgid "Enemy phases until this unit acts"
+msgstr "距此單位行動的敵方階段數"
+
+msgid "View unit details"
+msgstr "查看單位資訊"
+
+msgid "Ready for battle"
+msgstr "準備戰鬥"
+
+msgid "Select a skill to view its effect."
+msgstr "選擇技能以查看效果。"
+
+msgid "KO"
+msgstr "倒下"
+
+msgid "Next Stage"
+msgstr "下一關"
+
+msgid "Level %d"
+msgstr "等級 %d"
+
+msgid "Learn at level %d"
+msgstr "等級 %d 習得"
+
+msgid "Requires level %d."
+msgstr "需要等級 %d。"
+
+msgid " (entire line to both board edges)"
+msgstr " （整行延伸至兩側邊界）"
+
+msgid "Poison: %d turns"
+msgstr "中毒：%d 回合"
+
+msgid "Poison"
+msgstr "中毒"
+
+msgid "Summon"
+msgstr "召喚"
+
+msgid "Language and audio settings save automatically."
+msgstr "語言與音效設定會自動儲存。"
+
+msgid "Verdant Blight"
+msgstr "翠綠瘟疫"
+
+msgid "Sunken Sanctum"
+msgstr "沉沒聖所"
+
+msgid "Storm Foundry"
+msgstr "風暴鑄造廠"
+
+msgid "Eclipse Citadel"
+msgstr "蝕日要塞"
+
+msgid "Thorn Stalker"
+msgstr "荊棘潛行者"
+
+msgid "Tide Acolyte"
+msgstr "潮汐侍僧"
+
+msgid "Storm Weaver"
+msgstr "風暴織者"
+
+msgid "Iron Breaker"
+msgstr "鋼鐵破壞者"
+
+msgid "Veyra, the Thorn Matron"
+msgstr "荊棘主母薇拉"
+
+msgid "Neris, the Tidemaw"
+msgstr "潮噬者涅莉絲"
+
+msgid "Orun, the Storm Titan"
+msgstr "風暴泰坦歐倫"
+
+msgid "Nyx, the Eclipse Regent"
+msgstr "蝕日攝政妮克絲"
+
+msgid "Blade Horizon"
+msgstr "劍刃天際"
+
+msgid "Earth Splitter"
+msgstr "裂地斬"
+
+msgid "Wind Compass"
+msgstr "風之羅盤"
+
+msgid "Inferno Column"
+msgstr "煉獄之柱"
+
+msgid "Tidal Horizon"
+msgstr "潮汐天際"
+
+msgid "Thunder Cross"
+msgstr "雷霆十字"
+
+msgid "Sanctuary Cross"
+msgstr "聖域十字"
+
+msgid "Venom Cross"
+msgstr "毒液十字"
+
+msgid "Thorn Ring"
+msgstr "荊棘環"
+
+msgid "Tidal Rows"
+msgstr "潮汐橫列"
+
+msgid "Tidal Columns"
+msgstr "潮汐直行"
+
+msgid "Thunder Lanes"
+msgstr "雷霆通道"
+
+msgid "Storm Cross"
+msgstr "風暴十字"
+
+msgid "Eclipse Lanes"
+msgstr "蝕日通道"
+
+msgid "Gravity Rows"
+msgstr "重力橫列"
+
+msgid "Spore Approach"
+msgstr "孢子之徑"
+
+msgid "Thorn Ambush"
+msgstr "荊棘伏擊"
+
+msgid "Venom Crossing"
+msgstr "毒液渡口"
+
+msgid "Blighted Grove"
+msgstr "枯萎林地"
+
+msgid "Drowned Steps"
+msgstr "沉沒階梯"
+
+msgid "Flooded Choir"
+msgstr "淹沒唱詩班"
+
+msgid "Undertow Guard"
+msgstr "暗流守衛"
+
+msgid "Iron Ascent"
+msgstr "鋼鐵攀升"
+
+msgid "Charged Engines"
+msgstr "蓄能引擎"
+
+msgid "Thunder Bastion"
+msgstr "雷霆堡壘"
+
+msgid "Fallen Ramparts"
+msgstr "殞落城牆"
+
+msgid "Twilight Hunters"
+msgstr "暮光獵手"
+
+msgid "Regent Vanguard"
+msgstr "攝政先鋒"
+
+msgid "Black Sun Gate"
+msgstr "黑日之門"
+
+msgid "Your party grows stronger. Continue to the next stage."
+msgstr "隊伍成長了，繼續前往下一關。"
+
+msgid "The Eclipse Regent has fallen. The five-stage chronicle is complete."
+msgstr "蝕日攝政已倒下，五關篇章就此完成。"
+
+msgid "Attacks the highlighted cells before moving. Push: %d tile(s). Poison: %d turns. Repositions after attacking."
+msgstr "先攻擊亮格再移動。擊退：%d 格。中毒：%d 回合。攻擊後重新站位。"
+
+msgid "Summons %d unit(s) every %d actions, up to %d enemies on the board. New summons wait until a later enemy phase."
+msgstr "召喚 %d 名單位，每 %d 次行動一次，場上最多 %d 名敵人。新召喚單位須等之後的敵方階段才能行動。"
+
+msgid "Stage 2 Clear"
+msgstr "第 2 關通關"
+
+msgid "Stage 3 Clear"
+msgstr "第 3 關通關"
+
+msgid "Stage 4 Clear"
+msgstr "第 4 關通關"
+
+msgid "Stage 5 Clear"
+msgstr "第 5 關通關"
+
+msgid "Boss Skill"
+msgstr "首領技能"
+
+msgid "LEVELS AND LINK 2"
+msgstr "等級與連結 2"
+
+msgid "Defeating enemies and clearing waves awards EXP to the deployed party. Levels and EXP are saved even after defeat. Link skill 2 is learned at level 4 and still requires two Linkers on that Attacker side. It reaches both board edges in its vertical, horizontal or cross pattern. After a stage victory, use Next Stage. Boss warnings show the next attack before movement; avoid poison, pushing waves and summoned reinforcements. Committed EXP rewards cannot be undone."
+msgstr "擊敗敵人與完成波次會讓出戰隊伍獲得經驗。即使戰敗，等級與經驗也會儲存。連結技能 2 於等級 4 習得，仍需同側攻擊者有兩名連結者。其直線、橫線或十字範圍延伸至兩側邊界。勝利後使用下一關。首領移動前會預告下次攻擊；留意中毒、擊退及召喚援軍。已結算經驗獎勵無法撤銷。"
+
+msgid "UNIT DETAILS"
+msgstr "單位資訊"
+
+msgid "Maximum level"
+msgstr "最高等級"
+
+msgid "Link Skill %d"
+msgstr "連結技能 %d"
+
+msgid "%d+ Linkers"
+msgstr "%d 名以上連結者"
+
+msgid "Remaining health. At zero HP this unit is knocked out and cannot act."
+msgstr "剩餘生命。降至 0 時，此單位倒下且無法行動。"
+
+msgid "Physical attack. Increases sword, axe and bow damage against the target's physical defense."
+msgstr "物理攻擊力。提高劍、斧與弓對目標物防造成的傷害。"
+
+msgid "Physical defense. Reduces damage received from physical attacks."
+msgstr "物理防禦力。降低受到的物理攻擊傷害。"
+
+msgid "Magic attack. Increases elemental spell damage and the power of healing skills."
+msgstr "魔法攻擊力。提高屬性魔法傷害與治療技能威力。"
+
+msgid "Magic defense. Reduces damage received from magical attacks."
+msgstr "魔法防禦力。降低受到的魔法攻擊傷害。"
+
+msgid "Mage"
+msgstr "法師"
+
+msgid "Mage basic"
+msgstr "法師基本攻擊"
+
+msgid "Allied basic actions reach one tile up, down, left and right from the acting unit. Sword, Axe and Bow deal physical damage; Mage deals magic damage; Holy heals adjacent allies (MATK x1.0, no self-heal). Mage is one class; learned skills and elemental affinity can differ. Only the two direct pincer Attackers use basic actions; Linkers use link skills only. Enemy attackers keep their own attack patterns and act on their countdown. No link slot is used."
+msgstr "我方基本行動影響自身上下左右各 1 格。劍、斧、弓造成物理傷害；法師造成魔法傷害；神聖治療鄰接友軍（魔攻 x1.0，不治療自身）。法師為同一職業，但技能與屬性可不同。只有兩名直接攻擊者使用基本行動；連結者只用連結技能。敵人保留自己的攻擊範圍，依倒數行動。基本行動不占技能欄。"
+
+msgid "Place two allies on opposite sides of an enemy to attack. Straight links remain visible, but all current non-boss link skill slots are None. Linkers do not perform basic attacks."
+msgstr "將兩名友軍置於敵人兩側即可夾擊。直線連結仍會顯示，但目前所有非首領的連結技能欄皆為無。連結者不使用基本攻擊。"
+
+msgid "All non-boss allies and enemies attack one adjacent tile up, down, left and right. Sword, Axe and Bow deal physical damage using ATK against DEF. Mage and Holy deal magic damage using MATK against MDEF. Holy basic attacks do not heal. Only the two direct allied pincer Attackers use basics. Enemies act independently on their countdown. Ordinary enemies have no poison or push effects."
+msgstr "所有非首領的友軍與敵人皆攻擊鄰接上下左右各 1 格。劍、斧、弓以物攻對物防造成物理傷害；法師與神聖以魔攻對魔防造成魔法傷害。神聖基本攻擊不治療。僅兩名我方直接攻擊者使用基本攻擊。敵人依倒數獨立行動，一般敵人沒有中毒或擊退效果。"
+
+msgid "Defeating enemies and clearing waves awards EXP to the deployed party. Levels and EXP persist after defeat. All current non-boss skill slots are None; level 4 does not equip a skill. After victory, use Next Stage. Boss patterns, poison, pushing and summons remain active."
+msgstr "擊敗敵人及完成波次會讓出戰隊伍獲得經驗，戰敗後亦會保留。所有非首領技能欄目前皆為無；等級 4 不會裝備技能。勝利後使用下一關。首領招式、中毒、擊退與召喚仍然有效。"
+
+msgid "Rising Slash"
+msgstr "上挑斬"
+
+msgid "Sword Mastery"
+msgstr "劍術精通"
+
+msgid "Blade Column"
+msgstr "縱貫劍刃"
+
+msgid "Cleave"
+msgstr "橫斬"
+
+msgid "Axe Mastery"
+msgstr "斧術精通"
+
+msgid "Axe Horizon"
+msgstr "斧刃橫掃"
+
+msgid "Cross Shot"
+msgstr "十字射擊"
+
+msgid "Bow Mastery"
+msgstr "弓術精通"
+
+msgid "Crossfire"
+msgstr "交叉火力"
+
+msgid "Arcane Field"
+msgstr "魔力領域"
+
+msgid "Arcane Mastery"
+msgstr "魔力精通"
+
+msgid "Cross Mend"
+msgstr "十字治療"
+
+msgid "Renewal"
+msgstr "新生"
+
+msgid "Radiant Cross"
+msgstr "光輝十字"
+
+msgid "square"
+msgstr "方形"
+
+msgid "a %d x %d square centered on the linked Attacker"
+msgstr "以連結攻擊者為中心的 %d x %d 方形"
+
+msgid "Increase the caster's ATK and MATK by %d%% for this pincer only, including its basic attack and damage link skills. Does not boost the owning Attacker or other Linkers."
+msgstr "僅在此次夾擊中，使施法者物攻與魔攻提高 %d%%，包含自身基本攻擊及傷害連結技能。不會強化所屬攻擊者或其他連結者。"
+
+msgid "Convert this caster's link healing into %d recovery ticks with the same total healing. First tick is at the end of this player resolution; later ticks occur after later player resolutions. Independent applications stack. Basic attacks remain magic damage."
+msgstr "將施法者的連結治療轉為 %d 次持續恢復，總治療量不變。首次於本次我方行動結束時恢復，之後在後續我方行動結束時恢復。不同施放可疊加。基本攻擊仍造成魔法傷害。"
+
+msgid " Uses the caster's elemental affinity."
+msgstr " 使用施法者的屬性相性。"
+
+msgid "Allied role links unlock cumulatively with 1 / 2 / 3 Linkers on the same Attacker side. All current role links are available at level 1. Slot 2 boosts only its caster for that pincer: Sword/Axe +10%, Bow/Mage +5%. Holy slot 2 converts link healing into three equal-total recovery ticks, starting at the end of this player resolution. Reapplications stack. Mage slot 3 is None. Enemies retain basic attacks only; bosses retain their patterns."
+msgstr "我方職業連結技能依同側攻擊者的 1／2／3 名連結者累加解鎖，目前等級 1 即可使用。欄 2 僅於此次夾擊強化施法者：劍／斧 +10%，弓／法師 +5%。神聖欄 2 將連結治療轉為總量相同的三次恢復，自此次我方行動結束時開始，可重複疊加。法師欄 3 為無。敵人僅保留基本攻擊，首領保留其招式。"
+
+msgid "Defeating enemies and clearing waves awards EXP to the deployed party. Levels and EXP persist after defeat. Allied role skills unlock with Linker counts at level 1; level 4 has no separate skill unlock. After victory, use Next Stage. Boss patterns, poison, pushing and summons remain active."
+msgstr "擊敗敵人與完成波次會讓出戰隊伍獲得經驗，戰敗亦會保留。職業技能於等級 1 即依連結者數量解鎖；等級 4 沒有額外技能解鎖。勝利後使用下一關。首領招式、中毒、擊退與召喚仍然有效。"
+
+msgid "LEVELS AND ROLE LINKS"
+msgstr "等級與職業連結"
+
+msgid "Blue Slime"
+msgstr "藍色史萊姆"
+
+msgid "Green Slime"
+msgstr "綠色史萊姆"
+
+msgid "Red Slime"
+msgstr "紅色史萊姆"
+
+msgid "Skeleton Swordsman"
+msgstr "骷髏劍士"
+
+msgid "Skeleton Axeman"
+msgstr "骷髏斧手"
+
+msgid "Skeleton Archer"
+msgstr "骷髏弓手"
+
+msgid "Skeleton Fire Mage"
+msgstr "骷髏火法師"
+
+msgid "Goblin Swordsman"
+msgstr "哥布林劍士"
+
+msgid "Goblin Axeman"
+msgstr "哥布林斧手"
+
+msgid "Goblin Archer"
+msgstr "哥布林弓手"
+
+msgid "Goblin Holy Shaman"
+msgstr "哥布林神聖薩滿"
+
+msgid "Burn"
+msgstr "灼傷"
+
+msgid "Stun"
+msgstr "暈眩"
+
+msgid "Burn: %d turns"
+msgstr "灼傷：%d 回合"
+
+msgid "Stun: %d turns"
+msgstr "暈眩：%d 回合"
+
+msgid "This unit is stunned and cannot be dragged this turn."
+msgstr "此單位暈眩中，本回合無法拖曳。"
+
+msgid "All allies are stunned. Passing this turn."
+msgstr "所有友軍皆暈眩，自動略過本回合。"
+
+msgid "Burn on Hit"
+msgstr "命中附加灼傷"
+
+msgid "Stun on Hit"
+msgstr "命中附加暈眩"
+
+msgid "Each surviving target hit has a %.0f%% chance of Burn for %d turn(s), dealing %.0f%% of maximum HP per turn after the next player action. Reapplication refreshes the duration without stacking damage."
+msgstr "每個命中且存活的目標有 %.0f%% 機率灼傷 %d 回合，於下次我方行動後每回合受到最大生命 %.0f%% 傷害。重複施加會更新持續時間，但不疊加傷害。"
+
+msgid "Each surviving target hit has a %.0f%% chance of Stun for %d player turn(s). Stunned allies cannot be dragged directly, but can swap positions and participate in pincers and links."
+msgstr "每個命中且存活的目標有 %.0f%% 機率暈眩 %d 個我方回合。暈眩友軍不能直接拖曳，但可交換位置及參與夾擊、連結。"
+
+msgid "Burn: %d turn(s) remaining, %d HP damage after each committed player action."
+msgstr "灼傷：剩餘 %d 回合，每次我方行動結束後受到 %d 生命傷害。"
+
+msgid "Stun: cannot be dragged for %d player turn(s). Pincer and link participation remain available."
+msgstr "暈眩：%d 個我方回合內不能直接拖曳，仍可參與夾擊與連結。"
+
+msgid "Allied basics reach one adjacent cell up/down/left/right. Sword, Axe and Bow use ATK against DEF; Mage and Holy use MATK against MDEF. Only the two direct allied pincer Attackers use basics. Slimes and armed goblins attack a one-cell cross; skeletons attack a two-cell cross. Fire skeletons have a 20% chance to inflict one-turn Burn for 4% maximum HP. Armed goblins have a 20% chance to inflict one-turn Stun, preventing direct dragging but allowing swaps and pincer/link participation. The Holy goblin staff user heals adjacent enemies instead of attacking. Enemies act independently on their countdown."
+msgstr "我方基本攻擊影響鄰接上下左右各 1 格。劍、斧、弓以物攻對物防計算；法師、神聖以魔攻對魔防計算。僅兩名直接攻擊者使用基本攻擊。史萊姆與持武器哥布林攻擊十字 1 格，骷髏攻擊十字 2 格。火骷髏有 20% 機率施加 1 回合灼傷，造成最大生命 4% 傷害；持武器哥布林有 20% 機率施加 1 回合暈眩，禁止直接拖曳但仍可交換、夾擊與連結。神聖哥布林持杖者治療鄰接敵軍，不會攻擊。敵人依倒數獨立行動。"
+
+msgid "Slime King"
+msgstr "史萊姆王"
+
+msgid "Skeleton King"
+msgstr "骷髏王"
+
+msgid "Royal Charge"
+msgstr "王者衝撞"
+
+msgid "Royal Summoning"
+msgstr "王者召喚"
+
+msgid "Royal Cleave"
+msgstr "王者橫斬"
+
+msgid "Royal Fireburst"
+msgstr "王者烈焰爆發"
+
+msgid "Royal Cleave + Royal Fireburst"
+msgstr "王者橫斬＋王者烈焰爆發"
+
+msgid "The Slime King has fallen!"
+msgstr "史萊姆王倒下了！"
+
+msgid "The Skeleton King has fallen!"
+msgstr "骷髏王倒下了！"
+
+msgid "Every enemy phase, moves %d-%d cells in a random cardinal direction. Contacted allies take physical damage once per charge and have a %.0f%% chance of one-turn Stun. Allies are pushed ahead; if blocked, they move to the nearest empty cell so the boss can continue. Summoned enemies in the path relocate without damage."
+msgstr "每個敵方階段，隨機朝上下左右移動 %d-%d 格。每次衝撞對接觸友軍造成一次物理傷害，並有 %.0f%% 機率施加 1 回合暈眩。友軍會被向前推；受阻則移往最近空格，讓首領繼續前進。路上的召喚敵人會移位但不受傷。"
+
+msgid "Every %d boss turns, summons %s in random empty cells. New summons cannot act immediately. Limited only by the configured enemy cap and available space."
+msgstr "每 %d 個首領回合，在隨機空格召喚%s。新召喚單位不能立刻行動，僅受設定的敵人上限及可用空間限制。"
+
+msgid "Every %d boss turns, alternates full-length vertical two-column and horizontal two-row physical strikes. Surviving targets always receive one-turn Stun. The boss stays in place."
+msgstr "每 %d 個首領回合，交替使出全長兩直行及兩橫列的物理攻擊。存活目標必定暈眩 1 回合。首領不移動。"
+
+msgid "Every boss turn, marks a random living ally and deals fire magic damage in a 3 x 3 square centered on that ally. All surviving targets receive one-turn Burn for %.0f%% maximum HP. The mark follows its target; magic resolves before the physical strike."
+msgstr "每個首領回合，標記一名隨機存活友軍，對其周圍 3 x 3 方形造成火魔法傷害。存活目標必定灼傷 1 回合，傷害為最大生命 %.0f%%。標記會跟隨目標，先結算魔法再結算物理攻擊。"
+
+msgid "Dewdrop Marsh"
+msgstr "露珠沼澤"
+
+msgid "Crownless Crypt"
+msgstr "無冕墓穴"
+
+msgid "Ripples of Charge"
+msgstr "衝撞漣漪"
+
+msgid "The Budding Colony"
+msgstr "萌芽群落"
+
+msgid "Colony in Motion"
+msgstr "移動中的群落"
+
+msgid "Crypt Threshold"
+msgstr "墓穴門檻"
+
+msgid "Crossed Blades"
+msgstr "交錯刀刃"
+
+msgid "Embers of the Crypt"
+msgstr "墓穴餘燼"
+
+msgid "The Royal Guard"
+msgstr "王家守衛"
+
+msgid "Charging Blue Slime"
+msgstr "衝撞藍史萊姆"
+
+msgid "Budding Green Slime"
+msgstr "萌芽綠史萊姆"
+
+msgid "Short Charge"
+msgstr "短距衝撞"
+
+msgid "Slime Budding"
+msgstr "史萊姆萌芽"
+
+msgid "Marked Fireburst"
+msgstr "標記烈焰爆發"
+
+msgid "Vertical Strike"
+msgstr "縱向打擊"
+
+msgid "Horizontal Strike"
+msgstr "橫向打擊"
+
+msgid "Every %d enemy phases, charges one cell in the highlighted direction. Contact deals physical damage once and has a %.0f%% chance of one-turn Stun. Blocked allies relocate to the nearest empty cell, exactly as with the Slime King."
+msgstr "每 %d 個敵方階段，沿亮格方向衝撞 1 格。接觸造成一次物理傷害，並有 %.0f%% 機率施加 1 回合暈眩。受阻友軍會移往最近空格，與史萊姆王的規則相同。"
+
+msgid "Every %d enemy phases, attacks nearby enemies and summons one Blue Slime in a random empty cell. The new slime cannot act immediately. Maximum %d enemies on the board."
+msgstr "每 %d 個敵方階段，攻擊附近敵軍並在隨機空格召喚一隻藍史萊姆。新史萊姆不能立刻行動，場上最多 %d 名敵人。"
+
+msgid "Every %d enemy phases, strikes the marked ally and its surrounding 3 x 3 square with fire magic. The mark follows that ally. Surviving targets receive one-turn Burn for %.0f%% maximum HP after the next player action."
+msgstr "每 %d 個敵方階段，以火魔法攻擊標記友軍及周圍 3 x 3 範圍。標記會跟隨友軍。存活目標於下次我方行動後受到最大生命 %.0f%% 的 1 回合灼傷。"
+
+msgid "Three skill slots are editable in the content library. Enemy link skill activation is not enabled; authored enemy techniques are separate from these slots."
+msgstr "內容庫可編輯三個技能欄。敵方連結技能發動尚未啟用；已設定的敵方招式與這些欄位分開管理。"
+
+msgid "Cinder Ossuary"
+msgstr "燼骨納骨堂"
+
+msgid "Ironfang Stockade"
+msgstr "鐵牙營寨"
+
+msgid "Hexroot Sanctum"
+msgstr "咒根聖所"
+
+msgid "Skeleton Flame Warden"
+msgstr "骷髏烈焰守衛"
+
+msgid "Skeleton Bone Caller"
+msgstr "骷髏喚骨者"
+
+msgid "Goblin Brute"
+msgstr "哥布林蠻兵"
+
+msgid "Goblin War Drummer"
+msgstr "哥布林戰鼓手"
+
+msgid "Goblin Rally Caller"
+msgstr "哥布林集結者"
+
+msgid "Goblin Self-Mender"
+msgstr "哥布林自癒者"
+
+msgid "Goblin Hexbinder"
+msgstr "哥布林咒縛者"
+
+msgid "Goblin Formation Breaker"
+msgstr "哥布林破陣者"
+
+msgid "Goblin Caster Guard"
+msgstr "哥布林施法護衛"
+
+msgid "Skeleton Mage King"
+msgstr "骷髏法師王"
+
+msgid "Goblin King"
+msgstr "哥布林王"
+
+msgid "Goblin Mage King"
+msgstr "哥布林法師王"
+
+msgid "Ashen Spellcasters"
+msgstr "灰燼施法者"
+
+msgid "The Burning Lanes"
+msgstr "燃燒通道"
+
+msgid "Call of the Ossuary"
+msgstr "納骨堂的呼喚"
+
+msgid "The Training Yard"
+msgstr "演武場"
+
+msgid "Drums of Fear"
+msgstr "恐懼戰鼓"
+
+msgid "The Rallying Horde"
+msgstr "集結的部落"
+
+msgid "Healing Rituals"
+msgstr "治癒儀式"
+
+msgid "Chains of the Mind"
+msgstr "心靈枷鎖"
+
+msgid "Broken Formation"
+msgstr "崩潰陣形"
+
+msgid "The Inner Circle"
+msgstr "核心密會"
+
+msgid "Flame Lanes"
+msgstr "烈焰通道"
+
+msgid "Call Reinforcements"
+msgstr "呼叫援軍"
+
+msgid "Heavy Smash"
+msgstr "重擊"
+
+msgid "War Cry"
+msgstr "戰吼"
+
+msgid "Domination"
+msgstr "精神支配"
+
+msgid "Self-Mend"
+msgstr "自我治癒"
+
+msgid "Formation Break"
+msgstr "破壞陣形"
+
+msgid "Arcane Bolt"
+msgstr "秘法箭"
+
+msgid "Fear"
+msgstr "恐懼"
+
+msgid "Fear Mark"
+msgstr "恐懼標記"
+
+msgid "Domination Mark"
+msgstr "支配標記"
+
+msgid "Control Immunity"
+msgstr "控制免疫"
+
+msgid "Chain Broken"
+msgstr "鎖鏈已斷"
+
+msgid "Preparing"
+msgstr "準備中"
+
+msgid "The Skeleton Mage King has fallen!"
+msgstr "骷髏法師王倒下了！"
+
+msgid "The Goblin King has fallen!"
+msgstr "哥布林王倒下了！"
+
+msgid "The Goblin Mage King has fallen!"
+msgstr "哥布林法師王倒下了！"
+
+msgid "This unit cannot be controlled this turn."
+msgstr "此單位本回合無法操控。"
+
+msgid "Tracked 3 x 3 fire magic and one-turn Burn."
+msgstr "追蹤目標的 3 x 3 火魔法與 1 回合灼傷。"
+
+msgid "Full-length fire lanes and one-turn Burn."
+msgstr "全長烈焰通道與 1 回合灼傷。"
+
+msgid "Summon familiar guards at warned empty cells; newborns wait."
+msgstr "在預告空格召喚熟悉的守衛；新召喚單位須等待。"
+
+msgid "Physical damage to the warned adjacent cross."
+msgstr "對預告的鄰接十字範圍造成物理傷害。"
+
+msgid "One-turn Fear: no direct dragging; one random free step before enemy attacks. Two-turn control immunity after release."
+msgstr "1 回合恐懼：不能直接拖曳，敵人攻擊前隨機移動至鄰接空格。解除後獲得 2 回合控制免疫。"
+
+msgid "One-turn Domination: no allied pincer or link participation. Damaging the caster breaks the chain. At least two uncontrolled allies remain."
+msgstr "1 回合支配：不能參與我方夾擊或連結。攻擊施法者可斷開控制，至少保留兩名未受控友軍。"
+
+msgid "Recover a percentage of own maximum HP. No revival."
+msgstr "恢復自身最大生命的一定比例，不會復活。"
+
+msgid "Physical cross hit and one-cell shove. Blocked allies relocate to the nearest empty cell."
+msgstr "十字物理攻擊並擊退 1 格，受阻友軍移至最近空格。"
+
+msgid "Magic damage to one marked ally."
+msgstr "對一名標記友軍造成魔法傷害。"
+
+msgid "First phase %d; repeats every %d enemy phases. Power %.2f; targets %d; heal %.0f%%. %s"
+msgstr "首次於第 %d 階段發動，之後每 %d 個敵方階段重複。威力 %.2f；目標 %d；治療 %.0f%%。%s"
+
+msgid "%s: %d turn(s) remaining."
+msgstr "%s：剩餘 %d 回合。"
+
+msgid "Attack the controlling caster to release this ally before its forced basic attack."
+msgstr "在此友軍被迫基本攻擊前，攻擊控制者以解除支配。"
+
+msgid "First acts after %d enemy phase(s), then every %d phase(s). %s"
+msgstr "首次於 %d 個敵方階段後行動，之後每 %d 階段行動。%s"
+
+msgid "Restores %.0f%% of maximum HP."
+msgstr "恢復最大生命的 %.0f%%。"
+
+msgid "Summons %d %s; at most %d ordinary enemies."
+msgstr "召喚 %d 名%s；一般敵人最多 %d 名。"
+
+msgid "Up to %d marked allies."
+msgstr "最多標記 %d 名友軍。"
+
+msgid "Damage multiplier: %.2f."
+msgstr "傷害倍率：%.2f。"
+
+msgid "Affected lanes: %d."
+msgstr "影響通道：%d。"
+
+msgid "Burn: %.0f%% maximum HP after the next player action."
+msgstr "灼傷：下次我方行動後受到最大生命 %.0f%% 傷害。"
+
+msgid "Cast Interrupted"
+msgstr "施法中斷"
+
+msgid "At the marsh border, Garr raised his staff. Six pale lights answered: one from each traveler.\n\nGarr: \"Resonance is a promise. Two people hold the line; the others lend their strength.\""
+msgstr "沼澤邊緣，加爾舉起法杖。六道微光回應了他，每位旅人各有一道。\n\n加爾：「共鳴是一個承諾。兩人守住戰線，其他人借出力量。」"
+
+msgid "A distant bell rang beneath the water. The slimes along the road turned toward it as one.\n\nKain: \"Something is calling them.\"\nWalter: \"Then let us find who is asking for help.\""
+msgstr "水下傳來遠方的鐘聲。路邊的史萊姆同時轉向聲音的方向。\n\n凱因：「有什麼在呼喚牠們。」\n華特：「那就去看看，是誰在求救。」"
+
+msgid "The Slime King dissolved into clear water. Beneath it lay a black shard, pulsing to the rhythm of the distant bell.\n\nErin: \"The little ones gathered around it. They were frightened, too.\""
+msgstr "史萊姆王化為清水，露出底下一塊黑色碎片，隨著遠方鐘聲的節奏跳動。\n\n艾琳：「小傢伙們圍著它……牠們也在害怕。」"
+
+msgid "Garr recognized a broken wardstone: part of the seal that once sheltered the valley. Its call now pulled living creatures together without their consent.\n\nBeyond the reeds, the same black light flickered in an abandoned ossuary."
+msgstr "加爾認出那是破碎的守護石，曾保護山谷的封印之一。如今，它的呼喚違背生靈意願，強行將牠們聚在一起。\n\n蘆葦彼端，一座廢棄納骨堂閃爍著同樣的黑光。"
+
+msgid "The Skeleton King lowered its broken blade. For a moment, the burning light in its eyes became a human gaze.\n\nWalter: \"They were guardians. Even death did not release them from their orders.\""
+msgstr "骷髏王放下斷劍。剎那間，眼中燃燒的光芒化作人類的目光。\n\n華特：「他們曾是守衛。連死亡，都沒能讓他們擺脫命令。」"
+
+msgid "Lena broke the iron chain around the throne. Behind it, a scorched inscription named the keeper of the eastern furnace.\n\nLucian: \"These flames are being fed from somewhere else. We stop the furnace, or the dead will rise again.\""
+msgstr "蕾娜斬斷王座周圍的鐵鏈，後方燒焦的銘文記載著東方熔爐守護者的名字。\n\n路西安：「這些火焰的力量來自別處。不關掉熔爐，亡者還會再次站起。」"
+
+msgid "As the three walls of fire faded, the Skeleton Mage King touched an empty socket in its staff.\n\nGarr: \"The seal was not destroyed here. Its heart was taken.\"\n\nThe freed bones settled at last. No new flames followed."
+msgstr "三道火牆漸漸熄滅，骷髏法師王摸向法杖上的空凹槽。\n\n加爾：「封印不是在這裡被摧毀的。它的核心被奪走了。」\n\n解放的白骨終於安歇，再沒有新的火焰燃起。"
+
+msgid "Small footprints led from the furnace toward the goblin stockade. Along the trail lay medicine bottles and hurriedly wrapped bandages.\n\nErin: \"A thief carrying medicine? There is more to this than an invasion.\""
+msgstr "小小的腳印從熔爐一路延伸至哥布林營寨。沿途散落藥瓶，以及匆忙包好的繃帶。\n\n艾琳：「帶著藥的小偷？這事情不只是入侵那麼簡單。」"
+
+msgid "The Goblin King fell to one knee. Without its roar, the drums fell silent. Frightened goblins finally stopped fighting.\n\nLena: \"They were obeying because they were afraid. That is no army.\""
+msgstr "哥布林王單膝跪地。失去牠的怒吼，戰鼓也沉寂了。驚恐的哥布林終於停止戰鬥。\n\n蕾娜：「牠們只是害怕才服從，這算什麼軍隊。」"
+
+msgid "The king pointed toward the healing shrine. Their mage had stolen the seal to save a dying tribe. Now his voice spoke inside every goblin's head.\n\nWalter: \"Healing cannot begin by taking away the right to say no.\""
+msgstr "國王指向治癒神殿。牠們的法師為了拯救瀕死的部落，偷走了封印。如今，牠的聲音在每個哥布林的腦中響起。\n\n華特：「治療不該從剝奪拒絕的權利開始。」"
+
+msgid "The Goblin Mage King's command reached for the six travelers. Their resonance held: each voice answering freely, none drowning out another.\n\nKain: \"We fight together because we choose to.\"\n\nThe stolen seal slipped from the mage's hands."
+msgstr "哥布林法師王的命令伸向六位旅人。共鳴堅守不搖，每個聲音都自由回應，沒有誰蓋過誰。\n\n凱因：「我們並肩作戰，是因為我們自己選擇。」\n\n被奪走的封印從法師手中滑落。"
+
+msgid "Walter tended the fallen goblins while Garr quieted the seal. The mage, freed from its whisper, could only watch the people he had tried to save.\n\nGarr: \"A bond shares a burden. It does not become a chain.\""
+msgstr "華特照料倒下的哥布林，加爾則安撫封印。法師擺脫低語後，只能望著自己曾想拯救的族人。\n\n加爾：「羈絆是分擔重擔，不該變成鎖鏈。」"
+
+msgid "By dawn, the valley bell had fallen silent. Five roads were safe again, but faint cracks still crossed the seal's heart.\n\nThe six travelers set out together. This valley was saved. Their journey had only begun.\n\nTo be continued."
+msgstr "黎明時，山谷鐘聲終於沉寂。五條道路恢復平安，但封印核心仍有細微裂痕。\n\n六位旅人再度並肩踏上旅途。這座山谷得救了，而他們的冒險才剛開始。\n\n未完待續。"
+
+msgid "Echoes of the Broken Seal"
+msgstr "破碎封印的回聲"
+
+msgid "First Resonance"
+msgstr "初次共鳴"
+
+msgid "Training Echo"
+msgstr "訓練回聲"
+
+msgid "Prologue"
+msgstr "序章"
+
+msgid "Chapter %d"
+msgstr "第 %d 章"
+
+msgid "New Game"
+msgstr "新遊戲"
+
+msgid "Continue"
+msgstr "繼續"
+
+msgid "Tutorial"
+msgstr "教學"
+
+msgid "Title Screen"
+msgstr "標題畫面"
+
+msgid "Quit"
+msgstr "離開"
+
+msgid "Next"
+msgstr "下一頁"
+
+msgid "Return to Title"
+msgstr "返回標題"
+
+msgid "Continue Journey"
+msgstr "繼續旅程"
+
+msgid "Next Lesson"
+msgstr "下一課"
+
+msgid "Retry Lesson"
+msgstr "重試本課"
+
+msgid "Begin Adventure"
+msgstr "開始冒險"
+
+msgid "A new journey awaits."
+msgstr "新的旅程正等著你。"
+
+msgid "Stages cleared: %d / 5"
+msgstr "已通關：%d / 5 關"
+
+msgid "Start a new journey? This replaces saved levels and stage progress."
+msgstr "開始新旅程？此操作將取代已儲存的等級與關卡進度。"
+
+msgid "Well done! Continue when you are ready."
+msgstr "做得好！準備好後繼續。"
+
+msgid "Movement"
+msgstr "移動"
+
+msgid "Two Attackers"
+msgstr "兩名攻擊者"
+
+msgid "Drag Kain onto the green tile. Hold and move smoothly; release to finish. Dragging through an ally swaps your positions."
+msgstr "將凱因拖至綠色格。按住並平順移動，放開即結束。經過友軍時會交換位置。"
+
+msgid "Drag Lena onto the green tile, to the right of the echo. Kain and Lena surround it on opposite sides and attack together."
+msgstr "將蕾娜拖至回聲右側的綠色格。凱因與蕾娜會從兩側包圍回聲，一同攻擊。"
+
+msgid "Drag Garr onto the green tile below Kain. An unobstructed straight line links Garr to Kain. His link magic attacks around Kain; Garr does not make a basic attack."
+msgstr "將加爾拖至凱因下方的綠色格。無障礙的直線將兩人連結。加爾的連結魔法會攻擊凱因周圍；加爾不會使用基本攻擊。"
+
+msgid "Centered on this unit: %s. %s Acts independently when its countdown reaches zero. Units do not block the area."
+msgstr "以此單位為中心：%s。%s 倒數歸零時獨立行動，其他單位不會阻擋範圍。"
+
+msgid "Acts in %d phase(s)"
+msgstr "%d 階段後行動"
+
+msgid "Basic Attack"
+msgstr "基本攻擊"
+
+msgid "Start New Journey"
+msgstr "開始新旅程"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Increase only the caster's MATK by %d%% for this pincer, including magic basic attacks and magic link damage. ATK is unchanged. Does not boost the owning Attacker or other Linkers."
+msgstr "在此次夾擊中，僅使施法者的魔攻提高 %d%%，適用於自身魔法基本攻擊及魔法連結傷害。物攻不變，不會強化所屬攻擊者或其他連結者。"
+
+msgid "Increase only the caster's ATK by %d%% for this pincer, including physical basic attacks and physical link damage. MATK is unchanged. Does not boost the owning Attacker or other Linkers."
+msgstr "在此次夾擊中，僅使施法者的物攻提高 %d%%，適用於自身物理基本攻擊及物理連結傷害。魔攻不變，不會強化所屬攻擊者或其他連結者。"
+
+msgid "Loading..."
+msgstr "載入中……"
+
+msgid "Preparing adventure"
+msgstr "準備冒險中"
+
+msgid "Loading campaign"
+msgstr "載入關卡中"
+
+msgid "Loading battlefield"
+msgstr "載入戰場資料中"
+
+msgid "Entering battlefield"
+msgstr "準備進入戰場"
+
+msgid "Could not load the adventure. Please try again."
+msgstr "無法載入冒險，請再試一次。"
+
+msgid "Music Credits\n'In This Moment' by Scott Buckley — released under CC-BY 4.0.\nwww.scottbuckley.com.au\nhttps://creativecommons.org/licenses/by/4.0/\nUsed unmodified as the ordinary battle theme."
+msgstr "音樂出處\n'In This Moment' by Scott Buckley — released under CC-BY 4.0.\nwww.scottbuckley.com.au\nhttps://creativecommons.org/licenses/by/4.0/\n原始音樂未修改，用作一般戰鬥主題。"

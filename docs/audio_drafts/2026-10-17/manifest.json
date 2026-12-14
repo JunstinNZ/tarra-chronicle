@@ -1,0 +1,2696 @@
+{
+  "created": "2026-10-17",
+  "reference_file": "1111.mp3",
+  "reference_duration_seconds": 46.4863492063492,
+  "reference_sha256": "436ede12980d6d1059f1547c409e15be2b13515403499277fa314db629271d07",
+  "method": "New procedural score and synthesized one-shots. No reference audio samples, melody transcription, stems, or extraction used.",
+  "listening_limit": "Direct audio audition is unavailable to the assistant. Reference was analyzed numerically; resemblance and musical quality require user listening.",
+  "analysis": {
+    "tempo_candidates_bpm": [
+      89.1,
+      172.3,
+      136.0
+    ],
+    "tempo_warning": "Effects and half/double-time ambiguity make the estimate uncertain."
+  },
+  "composition": {
+    "title": "Glassbound March",
+    "tempo_bpm": 90,
+    "bars": 24,
+    "seconds": 64.0,
+    "tonality": "B minor / modal",
+    "voices": [
+      "synthetic bowed strings",
+      "plucked harp",
+      "flute-like lead",
+      "bells",
+      "bass",
+      "low drums",
+      "shaker"
+    ]
+  },
+  "files": [
+    {
+      "file": "bgm_glassbound_march_loop.wav",
+      "seconds": 64.0,
+      "peak_dbfs": -2.16,
+      "rms_dbfs": -15.95,
+      "channels": 2,
+      "sample_rate": 44100
+    },
+    {
+      "file": "bgm_listening_preview.wav",
+      "seconds": 21.3333,
+      "peak_dbfs": -2.16,
+      "rms_dbfs": -15.63,
+      "channels": 2,
+      "sample_rate": 44100
+    },
+    {
+      "file": "sfx/ui_confirm.wav",
+      "seconds": 0.25,
+      "peak_dbfs": -3.84,
+      "rms_dbfs": -15.02,
+      "channels": 2,
+      "sample_rate": 44100
+    },
+    {
+      "file": "sfx/ui_cancel.wav",
+      "seconds": 0.22,
+      "peak_dbfs": -11.45,
+      "rms_dbfs": -21.8,
+      "channels": 2,
+      "sample_rate": 44100
+    },
+    {
+      "file": "sfx/unit_pickup.wav",
+      "seconds": 0.16,
+      "peak_dbfs": -13.88,
+      "rms_dbfs": -28.15,
+      "channels": 2,
+      "sample_rate": 44100
+    },
+    {
+      "file": "sfx/unit_place.wav",
+      "seconds": 0.23,
+      "peak_dbfs": -5.75,
+      "rms_dbfs": -17.52,
+      "channels": 2,
+      "sample_rate": 44100
+    },
+    {
+      "file": "sfx/sword_slash.wav",
+      "seconds": 0.34,
+      "peak_dbfs": -5.75,
+      "rms_dbfs": -24.58,
+      "channels": 2,
+      "sample_rate": 44100
+    },
+    {
+      "file": "sfx/axe_impact.wav",
+      "seconds": 0.55,
+      "peak_dbfs": -1.41,
+      "rms_dbfs": -18.23,
+      "channels": 2,
+      "sample_rate": 44100
+    },
+    {
+      "file": "sfx/arrow_release.wav",
+      "seconds": 0.38,
+      "peak_dbfs": -10.01,
+      "rms_dbfs": -27.34,
+      "channels": 2,
+      "sample_rate": 44100
+    },
+    {
+      "file": "sfx/fire_burst.wav",
+      "seconds": 0.8,
+      "peak_dbfs": -2.94,
+      "rms_dbfs": -21.87,
+      "channels": 2,
+      "sample_rate": 44100
+    },
+    {
+      "file": "sfx/water_pulse.wav",
+      "seconds": 0.9,
+      "peak_dbfs": -8.67,
+      "rms_dbfs": -20.95,
+      "channels": 2,
+      "sample_rate": 44100
+    },
+    {
+      "file": "sfx/lightning_crack.wav",
+      "seconds": 0.65,
+      "peak_dbfs": -3.98,
+      "rms_dbfs": -25.64,
+      "channels": 2,
+      "sample_rate": 44100
+    },
+    {
+      "file": "sfx/holy_heal.wav",
+      "seconds": 1.2,
+      "peak_dbfs": -6.66,
+      "rms_dbfs": -20.83,
+      "channels": 2,
+      "sample_rate": 44100
+    },
+    {
+      "file": "sfx/link_activate.wav",
+      "seconds": 0.7,
+      "peak_dbfs": -5.42,
+      "rms_dbfs": -19.02,
+      "channels": 2,
+      "sample_rate": 44100
+    },
+    {
+      "file": "sfx_listening_reel.wav",
+      "seconds": 12.38,
+      "peak_dbfs": -1.41,
+      "rms_dbfs": -23.39,
+      "channels": 2,
+      "sample_rate": 44100
+    }
+  ],
+  "sfx_reel_timeline": [
+    {
+      "effect": "ui_confirm",
+      "start_seconds": 0
+    },
+    {
+      "effect": "ui_cancel",
+      "start_seconds": 0.75
+    },
+    {
+      "effect": "unit_pickup",
+      "start_seconds": 1.47
+    },
+    {
+      "effect": "unit_place",
+      "start_seconds": 2.13
+    },
+    {
+      "effect": "sword_slash",
+      "start_seconds": 2.86
+    },
+    {
+      "effect": "axe_impact",
+      "start_seconds": 3.7
+    },
+    {
+      "effect": "arrow_release",
+      "start_seconds": 4.75
+    },
+    {
+      "effect": "fire_burst",
+      "start_seconds": 5.63
+    },
+    {
+      "effect": "water_pulse",
+      "start_seconds": 6.93
+    },
+    {
+      "effect": "lightning_crack",
+      "start_seconds": 8.33
+    },
+    {
+      "effect": "holy_heal",
+      "start_seconds": 9.48
+    },
+    {
+      "effect": "link_activate",
+      "start_seconds": 11.18
+    }
+  ],
+  "score": [
+    {
+      "beat": 0,
+      "midi": 47,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 0,
+      "midi": 54,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 0,
+      "midi": 61,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 0,
+      "midi": 66,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 0.0,
+      "midi": 59,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 0.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 1.0,
+      "midi": 73,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 1.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 2.0,
+      "midi": 78,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 2.525,
+      "midi": 73,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 3.0,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 3.525,
+      "midi": 73,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 0,
+      "midi": 35,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 2.5,
+      "midi": 42,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 4,
+      "midi": 43,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 4,
+      "midi": 50,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 4,
+      "midi": 57,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 4,
+      "midi": 62,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 4.0,
+      "midi": 55,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 4.525,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 5.0,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 5.525,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 6.0,
+      "midi": 74,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 6.525,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 7.0,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 7.525,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 4,
+      "midi": 31,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 6.5,
+      "midi": 38,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 7,
+      "midi": 81,
+      "duration_beats": 2.1,
+      "voice": "bell"
+    },
+    {
+      "beat": 8,
+      "midi": 50,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 8,
+      "midi": 57,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 8,
+      "midi": 64,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 8,
+      "midi": 69,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 8.0,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 8.525,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 9.0,
+      "midi": 76,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 9.525,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 10.0,
+      "midi": 81,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 10.525,
+      "midi": 76,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 11.0,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 11.525,
+      "midi": 76,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 8,
+      "midi": 38,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 10.5,
+      "midi": 45,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 8.0,
+      "midi": 76,
+      "duration_beats": 1.4,
+      "voice": "flute"
+    },
+    {
+      "beat": 9.75,
+      "midi": 78,
+      "duration_beats": 0.5,
+      "voice": "flute"
+    },
+    {
+      "beat": 10.5,
+      "midi": 81,
+      "duration_beats": 1.1,
+      "voice": "flute"
+    },
+    {
+      "beat": 12,
+      "midi": 45,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 12,
+      "midi": 52,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 12,
+      "midi": 59,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 12,
+      "midi": 64,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 12.0,
+      "midi": 57,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 12.525,
+      "midi": 64,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 13.0,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 13.525,
+      "midi": 64,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 14.0,
+      "midi": 76,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 14.525,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 15.0,
+      "midi": 64,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 15.525,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 12,
+      "midi": 33,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 14.5,
+      "midi": 45,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 12.25,
+      "midi": 78,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 13.5,
+      "midi": 76,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 14.75,
+      "midi": 73,
+      "duration_beats": 0.8,
+      "voice": "flute"
+    },
+    {
+      "beat": 15,
+      "midi": 83,
+      "duration_beats": 2.1,
+      "voice": "bell"
+    },
+    {
+      "beat": 16,
+      "midi": 40,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 16,
+      "midi": 47,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 16,
+      "midi": 54,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 16,
+      "midi": 59,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 16.0,
+      "midi": 52,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 16.525,
+      "midi": 59,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 17.0,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 17.525,
+      "midi": 59,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 18.0,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 18.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 19.0,
+      "midi": 59,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 19.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 16,
+      "midi": 28,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 18.5,
+      "midi": 35,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 16.5,
+      "midi": 71,
+      "duration_beats": 1.0,
+      "voice": "flute"
+    },
+    {
+      "beat": 18.0,
+      "midi": 69,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 19.0,
+      "midi": 66,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 20,
+      "midi": 43,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 20,
+      "midi": 50,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 20,
+      "midi": 57,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 20,
+      "midi": 62,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 20.0,
+      "midi": 55,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 20.525,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 21.0,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 21.525,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 22.0,
+      "midi": 74,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 22.525,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 23.0,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 23.525,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 20,
+      "midi": 31,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 22.5,
+      "midi": 38,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 20.0,
+      "midi": 67,
+      "duration_beats": 1.0,
+      "voice": "flute"
+    },
+    {
+      "beat": 21.5,
+      "midi": 71,
+      "duration_beats": 0.5,
+      "voice": "flute"
+    },
+    {
+      "beat": 22.5,
+      "midi": 74,
+      "duration_beats": 1.0,
+      "voice": "flute"
+    },
+    {
+      "beat": 23,
+      "midi": 81,
+      "duration_beats": 2.1,
+      "voice": "bell"
+    },
+    {
+      "beat": 24,
+      "midi": 42,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 24,
+      "midi": 49,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 24,
+      "midi": 54,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 24,
+      "midi": 61,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 24.0,
+      "midi": 54,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 24.525,
+      "midi": 61,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 25.0,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 25.525,
+      "midi": 61,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 26.0,
+      "midi": 73,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 26.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 27.0,
+      "midi": 61,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 27.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 24,
+      "midi": 30,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 26.5,
+      "midi": 37,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 24.0,
+      "midi": 73,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 25.25,
+      "midi": 70,
+      "duration_beats": 0.5,
+      "voice": "flute"
+    },
+    {
+      "beat": 26.0,
+      "midi": 73,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 27.0,
+      "midi": 78,
+      "duration_beats": 0.5,
+      "voice": "flute"
+    },
+    {
+      "beat": 28,
+      "midi": 47,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 28,
+      "midi": 54,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 28,
+      "midi": 59,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 28,
+      "midi": 66,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 28.0,
+      "midi": 59,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 28.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 29.0,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 29.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 30.0,
+      "midi": 78,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 30.525,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 31.0,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 31.525,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 28,
+      "midi": 35,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 30.5,
+      "midi": 47,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 28.0,
+      "midi": 76,
+      "duration_beats": 0.7,
+      "voice": "flute"
+    },
+    {
+      "beat": 29.0,
+      "midi": 74,
+      "duration_beats": 1.0,
+      "voice": "flute"
+    },
+    {
+      "beat": 30.5,
+      "midi": 71,
+      "duration_beats": 1.0,
+      "voice": "flute"
+    },
+    {
+      "beat": 31,
+      "midi": 83,
+      "duration_beats": 2.1,
+      "voice": "bell"
+    },
+    {
+      "beat": 32,
+      "midi": 47,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 32,
+      "midi": 54,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 32,
+      "midi": 61,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 32,
+      "midi": 66,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 32.0,
+      "midi": 59,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 32.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 33.0,
+      "midi": 73,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 33.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 34.0,
+      "midi": 78,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 34.525,
+      "midi": 73,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 35.0,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 35.525,
+      "midi": 73,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 32,
+      "midi": 35,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 34.5,
+      "midi": 42,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 32.0,
+      "midi": 74,
+      "duration_beats": 1.0,
+      "voice": "flute"
+    },
+    {
+      "beat": 33.5,
+      "midi": 78,
+      "duration_beats": 0.5,
+      "voice": "flute"
+    },
+    {
+      "beat": 34.0,
+      "midi": 76,
+      "duration_beats": 1.0,
+      "voice": "flute"
+    },
+    {
+      "beat": 35.25,
+      "midi": 73,
+      "duration_beats": 0.6,
+      "voice": "flute"
+    },
+    {
+      "beat": 36,
+      "midi": 43,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 36,
+      "midi": 50,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 36,
+      "midi": 57,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 36,
+      "midi": 62,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 36.0,
+      "midi": 55,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 36.525,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 37.0,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 37.525,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 38.0,
+      "midi": 74,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 38.525,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 39.0,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 39.525,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 36,
+      "midi": 31,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 38.5,
+      "midi": 38,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 36.5,
+      "midi": 71,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 37.5,
+      "midi": 74,
+      "duration_beats": 0.5,
+      "voice": "flute"
+    },
+    {
+      "beat": 38.5,
+      "midi": 78,
+      "duration_beats": 1.1,
+      "voice": "flute"
+    },
+    {
+      "beat": 39,
+      "midi": 81,
+      "duration_beats": 2.1,
+      "voice": "bell"
+    },
+    {
+      "beat": 40,
+      "midi": 50,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 40,
+      "midi": 57,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 40,
+      "midi": 64,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 40,
+      "midi": 69,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 40.0,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 40.525,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 41.0,
+      "midi": 76,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 41.525,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 42.0,
+      "midi": 81,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 42.525,
+      "midi": 76,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 43.0,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 43.525,
+      "midi": 76,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 40,
+      "midi": 38,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 42.5,
+      "midi": 45,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 40.0,
+      "midi": 76,
+      "duration_beats": 1.4,
+      "voice": "flute"
+    },
+    {
+      "beat": 41.75,
+      "midi": 78,
+      "duration_beats": 0.5,
+      "voice": "flute"
+    },
+    {
+      "beat": 42.5,
+      "midi": 81,
+      "duration_beats": 1.1,
+      "voice": "flute"
+    },
+    {
+      "beat": 44,
+      "midi": 45,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 44,
+      "midi": 52,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 44,
+      "midi": 59,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 44,
+      "midi": 64,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 44.0,
+      "midi": 57,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 44.525,
+      "midi": 64,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 45.0,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 45.525,
+      "midi": 64,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 46.0,
+      "midi": 76,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 46.525,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 47.0,
+      "midi": 64,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 47.525,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 44,
+      "midi": 33,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 46.5,
+      "midi": 45,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 44.25,
+      "midi": 78,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 45.5,
+      "midi": 76,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 46.75,
+      "midi": 73,
+      "duration_beats": 0.8,
+      "voice": "flute"
+    },
+    {
+      "beat": 47,
+      "midi": 83,
+      "duration_beats": 2.1,
+      "voice": "bell"
+    },
+    {
+      "beat": 48,
+      "midi": 40,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 48,
+      "midi": 47,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 48,
+      "midi": 54,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 48,
+      "midi": 59,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 48.0,
+      "midi": 52,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 48.525,
+      "midi": 59,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 49.0,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 49.525,
+      "midi": 59,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 50.0,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 50.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 51.0,
+      "midi": 59,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 51.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 48,
+      "midi": 28,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 50.5,
+      "midi": 35,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 48.5,
+      "midi": 83,
+      "duration_beats": 1.0,
+      "voice": "flute"
+    },
+    {
+      "beat": 50.0,
+      "midi": 69,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 51.0,
+      "midi": 66,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 52,
+      "midi": 43,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 52,
+      "midi": 50,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 52,
+      "midi": 57,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 52,
+      "midi": 62,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 52.0,
+      "midi": 55,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 52.525,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 53.0,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 53.525,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 54.0,
+      "midi": 74,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 54.525,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 55.0,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 55.525,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 52,
+      "midi": 31,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 54.5,
+      "midi": 38,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 52.0,
+      "midi": 79,
+      "duration_beats": 1.0,
+      "voice": "flute"
+    },
+    {
+      "beat": 53.5,
+      "midi": 71,
+      "duration_beats": 0.5,
+      "voice": "flute"
+    },
+    {
+      "beat": 54.5,
+      "midi": 74,
+      "duration_beats": 1.0,
+      "voice": "flute"
+    },
+    {
+      "beat": 55,
+      "midi": 81,
+      "duration_beats": 2.1,
+      "voice": "bell"
+    },
+    {
+      "beat": 56,
+      "midi": 42,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 56,
+      "midi": 49,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 56,
+      "midi": 54,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 56,
+      "midi": 61,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 56.0,
+      "midi": 54,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 56.525,
+      "midi": 61,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 57.0,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 57.525,
+      "midi": 61,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 58.0,
+      "midi": 73,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 58.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 59.0,
+      "midi": 61,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 59.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 56,
+      "midi": 30,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 58.5,
+      "midi": 37,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 56.0,
+      "midi": 85,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 57.25,
+      "midi": 70,
+      "duration_beats": 0.5,
+      "voice": "flute"
+    },
+    {
+      "beat": 58.0,
+      "midi": 73,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 59.0,
+      "midi": 78,
+      "duration_beats": 0.5,
+      "voice": "flute"
+    },
+    {
+      "beat": 60,
+      "midi": 47,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 60,
+      "midi": 54,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 60,
+      "midi": 59,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 60,
+      "midi": 66,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 60.0,
+      "midi": 59,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 60.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 61.0,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 61.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 62.0,
+      "midi": 78,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 62.525,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 63.0,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 63.525,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 60,
+      "midi": 35,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 62.5,
+      "midi": 47,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 60.0,
+      "midi": 88,
+      "duration_beats": 0.7,
+      "voice": "flute"
+    },
+    {
+      "beat": 61.0,
+      "midi": 74,
+      "duration_beats": 1.0,
+      "voice": "flute"
+    },
+    {
+      "beat": 62.5,
+      "midi": 71,
+      "duration_beats": 1.0,
+      "voice": "flute"
+    },
+    {
+      "beat": 63,
+      "midi": 83,
+      "duration_beats": 2.1,
+      "voice": "bell"
+    },
+    {
+      "beat": 64,
+      "midi": 47,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 64,
+      "midi": 54,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 64,
+      "midi": 61,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 64,
+      "midi": 66,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 64.0,
+      "midi": 59,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 64.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 65.0,
+      "midi": 73,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 65.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 66.0,
+      "midi": 78,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 66.525,
+      "midi": 73,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 67.0,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 67.525,
+      "midi": 73,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 64,
+      "midi": 35,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 66.5,
+      "midi": 42,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 68,
+      "midi": 43,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 68,
+      "midi": 50,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 68,
+      "midi": 57,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 68,
+      "midi": 62,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 68.0,
+      "midi": 55,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 68.525,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 69.0,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 69.525,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 70.0,
+      "midi": 74,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 70.525,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 71.0,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 71.525,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 68,
+      "midi": 31,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 70.5,
+      "midi": 38,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 68.5,
+      "midi": 71,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 69.5,
+      "midi": 74,
+      "duration_beats": 0.5,
+      "voice": "flute"
+    },
+    {
+      "beat": 70.5,
+      "midi": 78,
+      "duration_beats": 1.1,
+      "voice": "flute"
+    },
+    {
+      "beat": 71,
+      "midi": 81,
+      "duration_beats": 2.1,
+      "voice": "bell"
+    },
+    {
+      "beat": 72,
+      "midi": 50,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 72,
+      "midi": 57,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 72,
+      "midi": 64,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 72,
+      "midi": 69,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 72.0,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 72.525,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 73.0,
+      "midi": 76,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 73.525,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 74.0,
+      "midi": 81,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 74.525,
+      "midi": 76,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 75.0,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 75.525,
+      "midi": 76,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 72,
+      "midi": 38,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 74.5,
+      "midi": 45,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 72.0,
+      "midi": 76,
+      "duration_beats": 1.4,
+      "voice": "flute"
+    },
+    {
+      "beat": 73.75,
+      "midi": 78,
+      "duration_beats": 0.5,
+      "voice": "flute"
+    },
+    {
+      "beat": 74.5,
+      "midi": 81,
+      "duration_beats": 1.1,
+      "voice": "flute"
+    },
+    {
+      "beat": 76,
+      "midi": 45,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 76,
+      "midi": 52,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 76,
+      "midi": 59,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 76,
+      "midi": 64,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 76.0,
+      "midi": 57,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 76.525,
+      "midi": 64,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 77.0,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 77.525,
+      "midi": 64,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 78.0,
+      "midi": 76,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 78.525,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 79.0,
+      "midi": 64,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 79.525,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 76,
+      "midi": 33,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 78.5,
+      "midi": 45,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 76.25,
+      "midi": 78,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 77.5,
+      "midi": 76,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 78.75,
+      "midi": 73,
+      "duration_beats": 0.8,
+      "voice": "flute"
+    },
+    {
+      "beat": 79,
+      "midi": 83,
+      "duration_beats": 2.1,
+      "voice": "bell"
+    },
+    {
+      "beat": 80,
+      "midi": 40,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 80,
+      "midi": 47,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 80,
+      "midi": 54,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 80,
+      "midi": 59,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 80.0,
+      "midi": 52,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 80.525,
+      "midi": 59,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 81.0,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 81.525,
+      "midi": 59,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 82.0,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 82.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 83.0,
+      "midi": 59,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 83.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 80,
+      "midi": 28,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 82.5,
+      "midi": 35,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 80.5,
+      "midi": 71,
+      "duration_beats": 1.0,
+      "voice": "flute"
+    },
+    {
+      "beat": 82.0,
+      "midi": 69,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 83.0,
+      "midi": 66,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 84,
+      "midi": 43,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 84,
+      "midi": 50,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 84,
+      "midi": 57,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 84,
+      "midi": 62,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 84.0,
+      "midi": 55,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 84.525,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 85.0,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 85.525,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 86.0,
+      "midi": 74,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 86.525,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 87.0,
+      "midi": 62,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 87.525,
+      "midi": 69,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 84,
+      "midi": 31,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 86.5,
+      "midi": 38,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 84.0,
+      "midi": 67,
+      "duration_beats": 1.0,
+      "voice": "flute"
+    },
+    {
+      "beat": 85.5,
+      "midi": 71,
+      "duration_beats": 0.5,
+      "voice": "flute"
+    },
+    {
+      "beat": 86.5,
+      "midi": 74,
+      "duration_beats": 1.0,
+      "voice": "flute"
+    },
+    {
+      "beat": 87,
+      "midi": 81,
+      "duration_beats": 2.1,
+      "voice": "bell"
+    },
+    {
+      "beat": 88,
+      "midi": 42,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 88,
+      "midi": 49,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 88,
+      "midi": 54,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 88,
+      "midi": 61,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 88.0,
+      "midi": 54,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 88.525,
+      "midi": 61,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 89.0,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 89.525,
+      "midi": 61,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 90.0,
+      "midi": 73,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 90.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 91.0,
+      "midi": 61,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 91.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 88,
+      "midi": 30,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 90.5,
+      "midi": 37,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 88.0,
+      "midi": 73,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 89.25,
+      "midi": 70,
+      "duration_beats": 0.5,
+      "voice": "flute"
+    },
+    {
+      "beat": 90.0,
+      "midi": 73,
+      "duration_beats": 0.75,
+      "voice": "flute"
+    },
+    {
+      "beat": 91.0,
+      "midi": 78,
+      "duration_beats": 0.5,
+      "voice": "flute"
+    },
+    {
+      "beat": 92,
+      "midi": 47,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 92,
+      "midi": 54,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 92,
+      "midi": 59,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 92,
+      "midi": 66,
+      "duration_beats": 4.25,
+      "voice": "string"
+    },
+    {
+      "beat": 92.0,
+      "midi": 59,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 92.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 93.0,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 93.525,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 94.0,
+      "midi": 78,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 94.525,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 95.0,
+      "midi": 66,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 95.525,
+      "midi": 71,
+      "duration_beats": 1.45,
+      "voice": "harp"
+    },
+    {
+      "beat": 92,
+      "midi": 35,
+      "duration_beats": 1.55,
+      "voice": "bass"
+    },
+    {
+      "beat": 94.5,
+      "midi": 47,
+      "duration_beats": 1.2,
+      "voice": "bass"
+    },
+    {
+      "beat": 92.0,
+      "midi": 76,
+      "duration_beats": 0.7,
+      "voice": "flute"
+    },
+    {
+      "beat": 93.0,
+      "midi": 74,
+      "duration_beats": 1.0,
+      "voice": "flute"
+    },
+    {
+      "beat": 94.5,
+      "midi": 71,
+      "duration_beats": 1.0,
+      "voice": "flute"
+    },
+    {
+      "beat": 95,
+      "midi": 83,
+      "duration_beats": 2.1,
+      "voice": "bell"
+    }
+  ]
+}

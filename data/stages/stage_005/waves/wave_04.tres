@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="WaveDefinition" format=3 uid="uid://bpl72pxrrv5mu"]
+
+[ext_resource type="Resource" uid="uid://c05ke7pgnvkbr" path="res://data/units/enemies/new_roster/goblin_sword.tres" id="crowd6"]
+[ext_resource type="Resource" uid="uid://6psmm1jqqwj7" path="res://data/units/enemies/new_roster/goblin_axe.tres" id="crowd7"]
+[ext_resource type="Resource" uid="uid://ce4kd23fa6rq0" path="res://data/units/enemies/new_roster/goblin_bow.tres" id="crowd8"]
+[ext_resource type="Resource" uid="uid://dg3ewtcck0k8r" path="res://data/units/enemies/campaign/goblin_self_mender.tres" id="e0"]
+[ext_resource type="Resource" uid="uid://da1qopb7gsiob" path="res://data/units/enemies/campaign/goblin_hexbinder.tres" id="e1"]
+[ext_resource type="Resource" uid="uid://c0lqee2uvigtk" path="res://data/units/enemies/campaign/goblin_formation_breaker.tres" id="e2"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="u"]
+[ext_resource type="Script" uid="uid://dh24iihetndhj" path="res://scripts/content/wave_definition.gd" id="w"]
+
+[resource]
+script = ExtResource("w")
+enemy_level = 7
+reward_xp = 180
+wave_key = &"stage_005_wave_04"
+title = "The Inner Circle"
+enemies = Array[ExtResource("u")]([ExtResource("e0"), ExtResource("e1"), ExtResource("e2"), ExtResource("crowd6"), ExtResource("crowd7"), ExtResource("crowd8"), ExtResource("crowd6"), ExtResource("crowd7"), ExtResource("crowd8"), ExtResource("crowd6"), ExtResource("crowd7"), ExtResource("crowd8")])
+positions = Array[Vector2i]([Vector2i(0, 0), Vector2i(2, 0), Vector2i(3, 0), Vector2i(5, 0), Vector2i(0, 2), Vector2i(2, 2), Vector2i(3, 2), Vector2i(5, 2), Vector2i(0, 4), Vector2i(2, 4), Vector2i(3, 4), Vector2i(5, 4)])
+random_spawn_patterns = 31
+action_intervals = Array[int]([0, 0, 0, 3, 3, 3, 3, 3, 3, 3, 3, 3])
+hp_multiplier = 0.7
+offense_multiplier = 1.2

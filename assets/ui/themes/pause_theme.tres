@@ -1,0 +1,78 @@
+[gd_resource type="Theme" format=3 uid="uid://cvg2wauf7hk2g"]
+
+[ext_resource type="FontVariation" uid="uid://c02s1jwo48wkb" path="res://assets/ui/themes/body_font.tres" id="body"]
+
+[ext_resource type="Texture2D" path="res://assets/ui/frames/plaque.png" id="fr_plaque"]
+[ext_resource type="Texture2D" path="res://assets/ui/frames/plaque_hover.png" id="fr_hover"]
+[ext_resource type="Texture2D" path="res://assets/ui/frames/plaque_pressed.png" id="fr_pressed"]
+[ext_resource type="Texture2D" path="res://assets/ui/frames/plaque_disabled.png" id="fr_disabled"]
+[sub_resource type="StyleBoxTexture" id="disabled"]
+content_margin_left = 20.0
+content_margin_top = 12.0
+content_margin_right = 20.0
+content_margin_bottom = 12.0
+texture = ExtResource("fr_disabled")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="hover"]
+content_margin_left = 20.0
+content_margin_top = 12.0
+content_margin_right = 20.0
+content_margin_bottom = 12.0
+texture = ExtResource("fr_hover")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="normal"]
+content_margin_left = 20.0
+content_margin_top = 12.0
+content_margin_right = 20.0
+content_margin_bottom = 12.0
+texture = ExtResource("fr_plaque")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="pressed"]
+content_margin_left = 20.0
+content_margin_top = 12.0
+content_margin_right = 20.0
+content_margin_bottom = 12.0
+texture = ExtResource("fr_pressed")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxEmpty" id="tab_panel"]
+content_margin_left = 12.0
+content_margin_top = 18.0
+content_margin_right = 12.0
+content_margin_bottom = 12.0
+
+[resource]
+default_font = ExtResource("body")
+default_font_size = 24
+Button/font_sizes/font_size = 28
+Button/styles/disabled = SubResource("disabled")
+Button/styles/hover = SubResource("hover")
+Button/styles/normal = SubResource("normal")
+Button/styles/pressed = SubResource("pressed")
+Label/colors/font_color = Color(0.87, 0.86, 0.8, 1)
+OptionButton/constants/arrow_margin = 14
+OptionButton/font_sizes/font_size = 28
+OptionButton/styles/disabled = SubResource("disabled")
+OptionButton/styles/hover = SubResource("hover")
+OptionButton/styles/normal = SubResource("normal")
+OptionButton/styles/pressed = SubResource("pressed")
+PopupMenu/constants/v_separation = 18
+PopupMenu/font_sizes/font_size = 28
+TabBar/constants/h_separation = 28
+TabBar/font_sizes/font_size = 28
+TabContainer/styles/panel = SubResource("tab_panel")

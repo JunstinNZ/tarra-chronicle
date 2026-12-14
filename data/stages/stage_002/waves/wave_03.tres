@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="WaveDefinition" format=3 uid="uid://enqacmw4rom2"]
+
+[ext_resource type="Resource" uid="uid://dswt4oiiemla3" path="res://data/units/enemies/new_roster/skeleton_mage.tres" id="roster_0"]
+[ext_resource type="Resource" uid="uid://c25a8m6jcu38q" path="res://data/units/enemies/new_roster/skeleton_bow.tres" id="roster_1"]
+[ext_resource type="Resource" uid="uid://d1ovydrbktq1e" path="res://data/units/enemies/new_roster/skeleton_sword.tres" id="roster_2"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="u"]
+[ext_resource type="Script" uid="uid://dh24iihetndhj" path="res://scripts/content/wave_definition.gd" id="w"]
+
+[resource]
+script = ExtResource("w")
+enemy_level = 3
+reward_xp = 65
+wave_key = &"stage_002_wave_03"
+title = "Embers of the Crypt"
+enemies = Array[ExtResource("u")]([ExtResource("roster_0"), ExtResource("roster_1"), ExtResource("roster_2")])
+positions = Array[Vector2i]([Vector2i(1, 1), Vector2i(4, 1), Vector2i(2, 3)])
+random_spawn_patterns = 31
+hp_multiplier = 1.15
+offense_multiplier = 1.15

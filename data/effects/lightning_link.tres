@@ -1,0 +1,54 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://we5xm4835a1g"]
+
+[ext_resource type="Texture2D" uid="uid://bowwkpkmdmcv0" path="res://assets/art/effects/calinou/0.png" id="f0"]
+[ext_resource type="Texture2D" uid="uid://bipoi1lxvxahw" path="res://assets/art/effects/calinou/1.png" id="f1"]
+[ext_resource type="Texture2D" uid="uid://cj7p6rrrfersw" path="res://assets/art/effects/calinou/2.png" id="f2"]
+[ext_resource type="Texture2D" uid="uid://c04gma1jhum87" path="res://assets/art/effects/calinou/3.png" id="f3"]
+[ext_resource type="Texture2D" uid="uid://dkt6ay7xylwx7" path="res://assets/art/effects/calinou/4.png" id="f4"]
+[ext_resource type="Texture2D" uid="uid://b0quwmcxo6g6w" path="res://assets/art/effects/calinou/5.png" id="f5"]
+[ext_resource type="Texture2D" uid="uid://b7ood41rq1fkb" path="res://assets/art/effects/calinou/6.png" id="f6"]
+[ext_resource type="Texture2D" uid="uid://bdrn12ngi7cev" path="res://assets/art/effects/calinou/7.png" id="f7"]
+[ext_resource type="Texture2D" uid="uid://cj70x7btnd3yf" path="res://assets/art/effects/calinou/8.png" id="f8"]
+[ext_resource type="Texture2D" uid="uid://0vaf5v0bxua1" path="res://assets/art/effects/calinou/9.png" id="f9"]
+[ext_resource type="Texture2D" uid="uid://dmshhep1pmpcg" path="res://assets/art/effects/calinou/10.png" id="f10"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("f0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("f10")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 24.0
+}]

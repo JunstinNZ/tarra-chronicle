@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="UnitDefinition" format=3 uid="uid://6psmm1jqqwj7"]
+
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="1_2o5ru"]
+[ext_resource type="Texture2D" uid="uid://c6n5n1f5anvcu" path="res://assets/art/enemies_20261019/goblin_axe.png" id="art"]
+[ext_resource type="Resource" uid="uid://dwjfru8a07tef" path="res://data/skills/none.tres" id="none"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="u"]
+
+[sub_resource type="AtlasTexture" id="Portrait"]
+atlas = ExtResource("art")
+region = Rect2(208, 0, 806, 806)
+filter_clip = true
+
+[resource]
+script = ExtResource("u")
+role = 7
+allegiance = 1
+weapon = 2
+action_interval = 2
+unit_key = &"goblin_axe"
+display_name = "Goblin Axeman"
+max_hp = 180
+attack = 20
+magic_attack = 8
+link_skill_1 = ExtResource("none")
+link_skill_2 = ExtResource("none")
+link_skill_3 = ExtResource("none")
+portrait = SubResource("Portrait")
+full_body = ExtResource("art")
+hp_growth = 0.08
+basic_action = 1
+allowed_stages = Array[int]([4, 5, 16, 18, 19, 20])
+stun_chance = 20.0

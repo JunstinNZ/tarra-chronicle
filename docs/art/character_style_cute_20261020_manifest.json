@@ -1,0 +1,17 @@
+{
+  "mode": "built-in image_gen edit",
+  "date": "2026-10-20",
+  "output": "docs\\previews\\character-style-mage-cute-20261020.png",
+  "size": [
+    1024,
+    1536
+  ],
+  "alpha": [
+    0,
+    254
+  ],
+  "sha256": "a9333042eb26a8bff70e6e8bc90f4827d64b5fc11039bbd4f5c3624a83e645be",
+  "prompt_file": "docs/art/character_style_cute_20261020_prompt.txt",
+  "status": "approval sample; no runtime integration",
+  "direction": "Fewer lines, plain trim, clean cel shading and cute 5-6-head proportions"
+}

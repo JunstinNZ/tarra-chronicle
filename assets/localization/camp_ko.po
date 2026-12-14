@@ -1,0 +1,202 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Summoning stops at %d living enemies, including bosses."
+msgstr "보스를 포함해 살아 있는 적이 %d마리이면 추가 소환하지 않습니다."
+
+msgid "Gold : %d"
+msgstr "골드 : %d"
+
+msgid "Stage %d · Wave %d"
+msgstr "%d스테이지 · %d웨이브"
+
+msgid "Stage %d cleared!"
+msgstr "%d스테이지를 클리어했습니다!"
+
+msgid "Enemy rewards: +%d G"
+msgstr "몬스터 처치: +%d G"
+
+msgid "Wave rewards: +%d G"
+msgstr "웨이브 완료: +%d G"
+
+msgid "Clear reward: +%d G"
+msgstr "스테이지 클리어: +%d G"
+
+msgid "First-clear bonus: +%d G"
+msgstr "첫 클리어 보너스: +%d G"
+
+msgid "Gold earned this run: +%d G"
+msgstr "이번 출격 획득: +%d G"
+
+msgid "Gold owned: %d G"
+msgstr "현재 보유 골드: %d G"
+
+msgid "Go to Camp"
+msgstr "거점으로 이동"
+
+msgid " (width: %d tiles)"
+msgstr " (폭 %d칸)"
+
+msgid "Radiant Blessing"
+msgstr "빛의 축복"
+
+msgid "Inferno Cross"
+msgstr "화염 십자"
+
+msgid "Tidal Cross"
+msgstr "해일 십자"
+
+msgid "Buy with Gold"
+msgstr "골드 구입"
+
+msgid "When this Cleric is an Attacker or Linker in a pincer, restores allies one cell up/down/left/right from the Cleric using MATK x1.0. No self-heal, revival or enemy damage. Uses no skill slot; link healing keeps its separate area."
+msgstr "성직자가 협공의 공격자 또는 링커로 참여하면, 성직자 자신 기준 상하좌우 1칸의 아군을 마법공격력 ×1로 즉시 회복합니다. 자신은 회복하지 않으며 부활하거나 적에게 피해를 주지 않습니다. 스킬 슬롯을 사용하지 않고, 링크 회복은 별도의 범위를 유지합니다."
+
+msgid "When two allies enclose a continuous row or column of enemies, each Attacker hits every enemy between them once. Empty cells and obstacles prevent forming that pincer. %s Linkers do not use damaging basics; Clerics instead heal around themselves. Uses no link skill slot."
+msgstr "아군 두 명이 가로 또는 세로로 연속된 적의 양끝을 막으면, 각 공격자가 그 사이의 적 모두에게 한 번씩 기본공격을 합니다. 빈칸이나 장애물이 끼어 있으면 협공이 성립하지 않습니다. %s 링커는 피해를 주는 기본공격을 하지 않고, 성직자는 자신 주변을 회복합니다. 링크 스킬 슬롯을 사용하지 않습니다."
+
+msgid "Pincer basics hit every enclosed enemy. Sword, Axe and Bow use ATK against DEF; Mage uses MATK against MDEF. A Cleric participating as Attacker or Linker heals allies one cell around himself instead, without self-healing or enemy damage. Enemies retain their own independent attack patterns."
+msgstr "협공 기본공격은 두 공격자 사이의 적 모두를 타격합니다. 검·도끼·활은 물리공격과 물리방어, 법사는 마법공격과 마법방어로 피해를 계산합니다. 성직자는 공격자나 링커로 참여할 때 자신 기준 상하좌우 1칸의 아군을 회복하며, 자신을 회복하거나 적에게 피해를 주지 않습니다. 적은 각자 고유 패턴에 따라 단독 행동합니다."
+
+msgid "Learned link skills activate cumulatively with 1 / 2 / 3 Linkers on the same Attacker side. Learn additional skills at camp. Link 2 boosts its caster for that pincer; Cleric Link 2 converts link healing into three recovery ticks. Cleric basic recovery remains immediate. Mage Link 3 deals elemental magic damage along a full cross centered on the linked Attacker."
+msgstr "같은 공격자 측 링커가 1·2·3명일 때 배운 링크 스킬이 누적 발동합니다. 추가 스킬은 야영지에서 배웁니다. 링크 2는 해당 협공 동안 사용자 자신을 강화하며, 성직자의 링크 2는 링크 회복을 3회 지속 회복으로 바꿉니다. 성직자의 기본 회복은 즉시 적용됩니다. 법사의 링크 3은 공격자 중심 상하좌우 끝까지 속성 마법 피해를 줍니다."
+
+msgid "Cleric"
+msgstr "성직자"
+
+msgid "Shop"
+msgstr "상점"
+
+msgid "Travelers’ Camp"
+msgstr "여행자의 야영지"
+
+msgid "Next Journey"
+msgstr "다음 여정"
+
+msgid "Expedition Party"
+msgstr "원정대"
+
+msgid "Experience Training"
+msgstr "경험치 훈련"
+
+msgid "Skill Fragments"
+msgstr "스킬 조각"
+
+msgid "Detailed Stats"
+msgstr "상세 능력치"
+
+msgid "Depart for Next Stage"
+msgstr "다음 스테이지 출발"
+
+msgid "Return to Camp"
+msgstr "야영지로 돌아가기"
+
+msgid "Loading camp"
+msgstr "야영지 준비 중"
+
+msgid "Entering camp"
+msgstr "야영지로 이동 중"
+
+msgid "Replay Stage %d"
+msgstr "스테이지 %d 다시 도전"
+
+msgid "Begin Prologue"
+msgstr "프롤로그 시작"
+
+msgid "Train the selected ally"
+msgstr "선택한 동료를 성장시킵니다"
+
+msgid "Learn Link Skills 2 and 3"
+msgstr "링크 스킬 2·3을 배웁니다"
+
+msgid "From %d G"
+msgstr "%d G부터"
+
+msgid "Gain %d EXP for %d G."
+msgstr "%d 경험치를 %d G에 구매합니다."
+
+msgid "Buy for %d G"
+msgstr "%d G에 구매"
+
+msgid "Collect %d fragments to learn a link skill. Link 1 is available from the start."
+msgstr "조각 %d개를 모으면 해당 링크 스킬을 배웁니다. 링크 1은 처음부터 사용할 수 있습니다."
+
+msgid "Learned"
+msgstr "습득 완료"
+
+msgid "Not learned"
+msgstr "미습득"
+
+msgid "Purchase complete."
+msgstr "구매했습니다."
+
+msgid "Purchase failed. Check your gold and try again."
+msgstr "구매하지 못했습니다. 골드를 확인하고 다시 시도해 주세요."
+
+msgid "Could not save. Please try again."
+msgstr "저장하지 못했습니다. 다시 시도해 주세요."
+
+msgid "Earn gold in battle. Train your allies here before the next journey."
+msgstr "전투에서 골드를 모아 동료를 강화하고 다음 여정을 준비하세요."
+
+msgid "Start a new journey? This replaces saved levels, gold, skills and stage progress."
+msgstr "새 여정을 시작할까요? 저장된 레벨, 골드, 습득 스킬과 스테이지 진행 상황이 초기화됩니다."
+
+msgid "Details"
+msgstr "자세히"
+
+msgid "Hide"
+msgstr "접기"
+
+msgid "Basic"
+msgstr "기본"
+
+msgid "Self"
+msgstr "자신"
+
+msgid "Rows"
+msgstr "가로줄"
+
+msgid "Columns"
+msgstr "세로줄"
+
+msgid "Nearby"
+msgstr "주변 적"
+
+msgid "Pincered"
+msgstr "협공 대상"
+
+msgid "Chain members"
+msgstr "체인 전원"
+
+msgid "All allies"
+msgstr "아군 전체"
+
+msgid "All enemies"
+msgstr "적 전체"
+
+msgid "Lv.%d"
+msgstr "Lv.%d"
+
+msgid "Physical ×%.1f"
+msgstr "물리 ×%.1f"
+
+msgid "Magic ×%.1f"
+msgstr "마법 ×%.1f"
+
+msgid "Heal ×%.1f"
+msgstr "회복 ×%.1f"
+
+msgid "Regen %d turns"
+msgstr "지속 회복 %d턴"
+
+msgid "%s %d tiles"
+msgstr "%s %d칸"
+
+msgid "%s full line"
+msgstr "%s 끝까지"
+
+msgid "Width %d"
+msgstr "폭 %d"

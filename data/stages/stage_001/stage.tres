@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="StageDefinition" format=3]
+[ext_resource type="Texture2D" path="res://assets/art/backgrounds/slime_marsh_v1.png" id="background"]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="stage_type"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="wave_type"]
+[ext_resource type="Resource" path="res://data/stages/stage_001/waves/wave_01.tres" id="wave1"]
+[ext_resource type="Resource" path="res://data/stages/stage_001/waves/wave_02.tres" id="wave2"]
+[ext_resource type="Resource" path="res://data/stages/stage_001/waves/wave_03.tres" id="wave3"]
+[ext_resource type="Resource" path="res://data/stages/stage_001/waves/wave_04.tres" id="wave4"]
+[ext_resource type="Resource" path="res://data/stages/stage_001/waves/wave_05.tres" id="wave5"]
+[resource]
+script = ExtResource("stage_type")
+stage_key = &"stage_001"
+stage_number = 1
+display_name = "Dewdrop Marsh"
+waves = Array[ExtResource("wave_type")]([ExtResource("wave1"), ExtResource("wave2"), ExtResource("wave3"), ExtResource("wave4"), ExtResource("wave5")])
+
+background = ExtResource("background")
+
+random_rock_count = 0
+victory_message = "The Slime King has fallen!"
+
+victory_title = "Stage 1 Clear"
+
+story_pages = PackedStringArray("The Slime King dissolved into clear water. Beneath it lay a black shard, pulsing to the rhythm of the distant bell.\n\nErin: \"The little ones gathered around it. They were frightened, too.\"", "Garr recognized a broken wardstone: part of the seal that once sheltered the valley. Its call now pulled living creatures together without their consent.\n\nBeyond the reeds, the same black light flickered in an abandoned ossuary.")

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="WaveDefinition" format=3]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="wave"]
+[ext_resource type="Script" path="res://scripts/content/unit_definition.gd" id="unit"]
+[ext_resource type="Resource" path="res://data/tutorial/training_dummy.tres" id="dummy"]
+[resource]
+script = ExtResource("wave")
+wave_key = &"tutorial_03"
+title = "First Resonance"
+enemies = Array[ExtResource("unit")]([ExtResource("dummy"), ExtResource("dummy"), ExtResource("dummy")])
+positions = Array[Vector2i]([Vector2i(3,4), Vector2i(3,5), Vector2i(3,6)])
+tutorial_title = "Linkers"
+tutorial_text = "Drag Garr onto the green tile below Kain. An unobstructed straight line links Garr to Kain. His link magic attacks around Kain; Garr does not make a basic attack."
+tutorial_unit_id = 5
+tutorial_goal = Vector2i(2,7)

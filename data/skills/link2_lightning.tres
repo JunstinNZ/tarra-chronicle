@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="SkillDefinition" format=3]
+[ext_resource type="Script" path="res://scripts/content/skill_definition.gd" id="s"]
+[resource]
+script = ExtResource("s")
+skill_key = &"link2_lightning"
+display_name = "Thunder Cross"
+effect = 1
+target = 7
+area_pattern = 2
+full_line = true
+include_attacker = false
+allies_only = true
+minimum_level = 4
+minimum_participants = 4
+power = 1.35
+heal_multiplier = 1.6
+heal_cap = 999
+weapon = 0
+element = 3

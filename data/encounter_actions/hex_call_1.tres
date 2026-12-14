@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EncounterAction" format=3 uid="uid://byl3iwoyul01i"]
+
+[ext_resource type="Script" uid="uid://dbrwuj1qe3wck" path="res://scripts/content/encounter_action.gd" id="a"]
+[ext_resource type="Resource" uid="uid://ce4kd23fa6rq0" path="res://data/units/enemies/new_roster/goblin_bow.tres" id="summon"]
+
+[resource]
+script = ExtResource("a")
+action_key = &"hex_call_1"
+display_name = "Call Reinforcements"
+kind = 2
+first_phase = 6
+target_count = 3
+summon_definition = ExtResource("summon")
+spawn_pattern = 1

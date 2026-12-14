@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="WaveDefinition" format=3 uid="uid://bgr0t0pwpdafc"]
+
+[ext_resource type="Resource" uid="uid://c6qskwejk2sxm" path="res://data/units/enemies/campaign/skeleton_mage_king.tres" id="e0"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="u"]
+[ext_resource type="Script" uid="uid://dh24iihetndhj" path="res://scripts/content/wave_definition.gd" id="w"]
+
+[resource]
+script = ExtResource("w")
+enemy_level = 6
+reward_xp = 220
+wave_key = &"stage_003_wave_04"
+title = "Skeleton Mage King"
+enemies = Array[ExtResource("u")]([ExtResource("e0")])
+positions = Array[Vector2i]([Vector2i(2, 1)])
+random_spawn_patterns = 31
+hp_multiplier = 1.2
+offense_multiplier = 1.2

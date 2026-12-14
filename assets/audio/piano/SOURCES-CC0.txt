@@ -1,0 +1,33 @@
+Piano music sources (CC0 1.0 Universal)
+
+Pursuit / Vicegrip of Pursuit — Sudocolon
+https://opengameart.org/content/pursuit
+https://opengameart.org/sites/default/files/Vicegrip%20of%20Pursuit.mp3
+Uploader describes this as tense solo piano chase/battle music, intended to loop.
+
+Forget Me Not — Kistol
+https://opengameart.org/content/forget-me-not
+https://opengameart.org/sites/default/files/forget_me_not_in_f_major_looped.ogg
+Music by Kistol. Uses the author's looped Ogg version.
+
+Both source pages list CC0:
+https://creativecommons.org/publicdomain/zero/1.0/
+Retrieved 2026-10-20. Original downloaded audio bytes retained unmodified.
+Godot imports enable looping at offset 0. No claim of exclusive/original composition.
+
+Active ordinary battle music (replaces Pursuit):
+Mystical Piano — Indieteur — CC0
+https://opengameart.org/content/mystical-piano
+https://opengameart.org/sites/default/files/Mystical%20Piano.Wav
+Author specifies cutting at 1:35 for looping. Runtime version is trimmed to 95s and encoded Ogg Vorbis quality 5 with FFmpeg. Source WAV retained outside runtime assets under docs/audio_sources/piano. Attribution appreciated, not required.
+
+Active boss music:
+Final Stand, phase 3.3 piano version — Centurion_of_war — CC0
+https://opengameart.org/content/final-stand-0
+https://opengameart.org/sites/default/files/final_stand_phase_3.3.piano__0.ogg
+Downloaded Ogg is unmodified. Dedicated boss encounter track; not claimed solo piano.
+
+Retrieved 2026-10-20. Prior Pursuit is retained but unassigned. Title/story retain Forget Me Not.
+
+Superseded ordinary assignment: Mystical Piano and Pursuit are unassigned. Current ordinary theme is In This Moment, CC-BY-4.0; see ScottBuckley-CC-BY-4.0.txt. Do not mislabel the current track CC0.
+

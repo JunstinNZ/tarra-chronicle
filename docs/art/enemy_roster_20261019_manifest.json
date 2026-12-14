@@ -1,0 +1,304 @@
+{
+  "date": "2026-10-19",
+  "generator": "Built-in image_gen",
+  "transparent_background": true,
+  "assets": [
+    {
+      "key": "slime_blue",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-15cce8fa-9d56-48b9-a576-43d874858e1e.png",
+      "prompt": "Use case: stylized-concept. Asset: original fantasy tactical RPG full-body enemy illustration and board portrait source. One BLUE SLIME monster: translucent sapphire jelly body, expressive tiny amber eyes, a few internal crystal flecks, low asymmetric wobbling silhouette, lively hostile but charming. Elegant hand-painted Japanese fantasy RPG concept art, delicate ink contours, rich watercolor and gouache shading, muted natural materials and jewel accents, refined creature design, polished collectible character illustration. Entire creature centered, isolated on genuinely TRANSPARENT background, generous clear margin around all extremities, full body occupies ~80% of image. No frame, no UI, no text, no labels, no ground plane or scenery. Only ONE character. Original design, not a copy of an existing character.",
+      "path": "assets/art/enemies_20261019/slime_blue.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "subject_bbox": [
+        110,
+        49,
+        1438,
+        976
+      ],
+      "portrait_region": [
+        262,
+        0,
+        1024,
+        1024
+      ],
+      "sha256": "beb854314bfce4e3b15150c3d6961683632a671d546631d617cd3eb3c61451c1"
+    },
+    {
+      "key": "slime_green",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-a37e0b0c-a9d5-43b5-885d-9f869023df54.png",
+      "prompt": "Use case: stylized-concept. Asset: original fantasy tactical RPG full-body enemy illustration and board portrait source. Subject: One GREEN SLIME monster: translucent emerald moss-green jelly, curious golden eyes, organic leaf-like folds and bubbles, a round low wobbling silhouette; no weapons. Elegant hand-painted Japanese fantasy RPG concept art, delicate ink contours, rich watercolor and gouache shading, muted natural materials with jewel accents, refined creature design, polished collectible character illustration. Entire character centered, all limbs and complete weapon inside image, isolated on genuinely TRANSPARENT background, generous clear margins; creature occupies about 80% of image. No frame, no UI, no text, no labels, no ground plane or scenery. Only ONE character. Original design, not a copy of an existing character.",
+      "path": "assets/art/enemies_20261019/slime_green.png",
+      "size": [
+        1374,
+        1145
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "subject_bbox": [
+        43,
+        83,
+        1345,
+        1090
+      ],
+      "portrait_region": [
+        122,
+        0,
+        1145,
+        1145
+      ],
+      "sha256": "f634583fc11284d4a9b56c576e393f308fa05514f2560b51f40b7b7824bbf57c"
+    },
+    {
+      "key": "slime_red",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-6d8efa4c-1294-4181-bd2a-2f89cebf51b9.png",
+      "prompt": "Use case: stylized-concept. Asset: original fantasy tactical RPG full-body enemy illustration and board portrait source. Subject: One RED SLIME monster: translucent ruby scarlet jelly, tiny amber eyes, warm inner glow and small suspended mineral shards, a jagged asymmetrical jelly crest; no weapons. Elegant hand-painted Japanese fantasy RPG concept art, delicate ink contours, rich watercolor and gouache shading, muted natural materials with jewel accents, refined creature design, polished collectible character illustration. Entire character centered, all limbs and complete weapon inside image, isolated on genuinely TRANSPARENT background, generous clear margins; creature occupies about 80% of image. No frame, no UI, no text, no labels, no ground plane or scenery. Only ONE character. Original design, not a copy of an existing character.",
+      "path": "assets/art/enemies_20261019/slime_red.png",
+      "size": [
+        1374,
+        1145
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "subject_bbox": [
+        13,
+        7,
+        1361,
+        1135
+      ],
+      "portrait_region": [
+        114,
+        0,
+        1145,
+        1145
+      ],
+      "sha256": "f3387170505f85cdd456bd89611cd1d940fc0c624e453b752a9ce88e5353f2ab"
+    },
+    {
+      "key": "skeleton_sword",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-3bf08446-a5d7-4634-8338-0ae4adc0048a.png",
+      "prompt": "Use case: stylized-concept. Asset: original fantasy tactical RPG full-body enemy illustration and board portrait source. Subject: One SWORD-WIELDING SKELETON enemy: ivory bones, weathered steel longsword and small buckler, torn ochre sash, sparse worn armor, dynamic readable stance. Skull face and full weapon visible. Elegant hand-painted Japanese fantasy RPG concept art, delicate ink contours, rich watercolor and gouache shading, muted natural materials with jewel accents, refined creature design, polished collectible character illustration. Entire character centered, all limbs and complete weapon inside image, isolated on genuinely TRANSPARENT background, generous clear margins; creature occupies about 80% of image. No frame, no UI, no text, no labels, no ground plane or scenery. Only ONE character. Original design, not a copy of an existing character.",
+      "path": "assets/art/enemies_20261019/skeleton_sword.png",
+      "size": [
+        1145,
+        1374
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "subject_bbox": [
+        17,
+        27,
+        1127,
+        1354
+      ],
+      "portrait_region": [
+        195,
+        0,
+        755,
+        755
+      ],
+      "sha256": "4983f47f3aadd6ad194f09773b704ab68312223d519d085a05f0e0584b46ad15"
+    },
+    {
+      "key": "skeleton_axe",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-79d2e1c2-ca9d-4302-ae02-b3b33b381306.png",
+      "prompt": "Use case: stylized-concept. Asset: original fantasy tactical RPG full-body enemy illustration and board portrait source. Subject: One AXE-WIELDING SKELETON enemy: ivory bones, large clearly recognizable single-bladed battle axe, torn dark burgundy cloth, broad shoulders and sparse battered armor, forceful stance. Skull face and full axe visible. Elegant hand-painted Japanese fantasy RPG concept art, delicate ink contours, rich watercolor and gouache shading, muted natural materials with jewel accents, refined creature design, polished collectible character illustration. Entire character centered, all limbs and complete weapon inside image, isolated on genuinely TRANSPARENT background, generous clear margins; creature occupies about 80% of image. No frame, no UI, no text, no labels, no ground plane or scenery. Only ONE character. Original design, not a copy of an existing character.",
+      "path": "assets/art/enemies_20261019/skeleton_axe.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "subject_bbox": [
+        16,
+        9,
+        1020,
+        1523
+      ],
+      "portrait_region": [
+        174,
+        0,
+        675,
+        675
+      ],
+      "sha256": "fd7ccf1a23bde10ae3942e93aba45ddc6751b0b711e9c5fc188d6d2292d3e427"
+    },
+    {
+      "key": "skeleton_bow",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-178c507f-d490-4584-a6fe-8e34d69a6712.png",
+      "prompt": "Use case: stylized-concept. Asset: original fantasy tactical RPG full-body enemy illustration and board portrait source. Subject: One BOW-WIELDING SKELETON enemy: ivory bones, large curved wooden bow held diagonally, quiver, ragged desaturated olive hood and wraps, lean archer silhouette. Skull and complete bow clearly visible. Elegant hand-painted Japanese fantasy RPG concept art, delicate ink contours, rich watercolor and gouache shading, muted natural materials with jewel accents, refined creature design, polished collectible character illustration. Entire character centered, all limbs and complete weapon inside image, isolated on genuinely TRANSPARENT background, generous clear margins; creature occupies about 80% of image. No frame, no UI, no text, no labels, no ground plane or scenery. Only ONE character. Original design, not a copy of an existing character.",
+      "path": "assets/art/enemies_20261019/skeleton_bow.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "subject_bbox": [
+        79,
+        0,
+        1015,
+        1531
+      ],
+      "portrait_region": [
+        174,
+        0,
+        675,
+        675
+      ],
+      "sha256": "4fa22860f1c60555c4dd381665bd2e3cbd01a627ad37af54f3cc73af5d83faac"
+    },
+    {
+      "key": "skeleton_mage",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-5612e1fe-6110-4318-805f-7a64a1ec8ed3.png",
+      "prompt": "Use case: stylized-concept. Asset: original fantasy tactical RPG full-body enemy illustration and board portrait source. Subject: One FIRE STAFF SKELETON MAGE enemy: ivory bones and visible skull, tattered charcoal and copper-red sorcerer robes, carved staff crowned with a compact orange fire crystal, small controlled flame, expressive angular pose. Elegant hand-painted Japanese fantasy RPG concept art, delicate ink contours, rich watercolor and gouache shading, muted natural materials with jewel accents, refined creature design, polished collectible character illustration. Entire character centered, all limbs and complete weapon inside image, isolated on genuinely TRANSPARENT background, generous clear margins; creature occupies about 80% of image. No frame, no UI, no text, no labels, no ground plane or scenery. Only ONE character. Original design, not a copy of an existing character.",
+      "path": "assets/art/enemies_20261019/skeleton_mage.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "subject_bbox": [
+        12,
+        16,
+        1015,
+        1516
+      ],
+      "portrait_region": [
+        174,
+        0,
+        675,
+        675
+      ],
+      "sha256": "11e96cbf8f730442ad363cc6b94bbf30c79475d481ddb01b0925f67625d8712a"
+    },
+    {
+      "key": "goblin_sword",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-a9a0b91e-8072-4f8b-9571-d05cb73b16fa.png",
+      "prompt": "Use case: stylized-concept. Asset: original fantasy tactical RPG full-body enemy illustration and board portrait source. Subject: One SWORD-WIELDING GOBLIN enemy: short wiry olive-green goblin, expressive pointed ears and sharp mischievous face, patched leather armor, curved steel sword and small shield, ochre sash, agile hostile stance. Elegant hand-painted Japanese fantasy RPG concept art, delicate ink contours, rich watercolor and gouache shading, muted natural materials with jewel accents, refined creature design, polished collectible character illustration. Entire character centered, all limbs and complete weapon inside image, isolated on genuinely TRANSPARENT background, generous clear margins; creature occupies about 80% of image. No frame, no UI, no text, no labels, no ground plane or scenery. Only ONE character. Original design, not a copy of an existing character.",
+      "path": "assets/art/enemies_20261019/goblin_sword.png",
+      "size": [
+        1199,
+        1312
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "subject_bbox": [
+        21,
+        15,
+        1181,
+        1298
+      ],
+      "portrait_region": [
+        204,
+        0,
+        791,
+        791
+      ],
+      "sha256": "3ec8629f7fba3a86548ce5e71cc07e23a05944a4bea9779cd1fd7e8a772e20c9"
+    },
+    {
+      "key": "goblin_axe",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-a45ff3eb-6a0d-4c98-8c13-7d65563e9122.png",
+      "prompt": "Use case: stylized-concept. Asset: original fantasy tactical RPG full-body enemy illustration and board portrait source. Subject: One AXE-WIELDING GOBLIN enemy: short stocky moss-green goblin with pointed ears, determined expressive face, fur shoulder wrap and battered leather, large single-bladed iron axe, rust-red sash, broad dynamic silhouette. Elegant hand-painted Japanese fantasy RPG concept art, delicate ink contours, rich watercolor and gouache shading, muted natural materials with jewel accents, refined creature design, polished collectible character illustration. Entire character centered, all limbs and complete weapon inside image, isolated on genuinely TRANSPARENT background, generous clear margins; creature occupies about 80% of image. No frame, no UI, no text, no labels, no ground plane or scenery. Only ONE character. Original design, not a copy of an existing character.",
+      "path": "assets/art/enemies_20261019/goblin_axe.png",
+      "size": [
+        1222,
+        1287
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "subject_bbox": [
+        27,
+        4,
+        1219,
+        1286
+      ],
+      "portrait_region": [
+        208,
+        0,
+        806,
+        806
+      ],
+      "sha256": "aee8ed6b8d515a66f7e2219657ab7f1a6cb5b9ca5fa7dd8a37620f913574f737"
+    },
+    {
+      "key": "goblin_bow",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-d956492e-28ee-4106-bbe2-759005baf0f5.png",
+      "prompt": "Use case: stylized-concept. Asset: original fantasy tactical RPG full-body enemy illustration and board portrait source. Subject: One BOW-WIELDING GOBLIN enemy: short nimble sage-green goblin, pointed ears, alert expressive face, muted teal hood and patched leather, clearly curved wooden bow and quiver, compact stalking pose. Elegant hand-painted Japanese fantasy RPG concept art, delicate ink contours, rich watercolor and gouache shading, muted natural materials with jewel accents, refined creature design, polished collectible character illustration. Entire character centered, all limbs and complete weapon inside image, isolated on genuinely TRANSPARENT background, generous clear margins; creature occupies about 80% of image. No frame, no UI, no text, no labels, no ground plane or scenery. Only ONE character. Original design, not a copy of an existing character.",
+      "path": "assets/art/enemies_20261019/goblin_bow.png",
+      "size": [
+        1233,
+        1275
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "subject_bbox": [
+        27,
+        8,
+        1230,
+        1246
+      ],
+      "portrait_region": [
+        210,
+        0,
+        813,
+        813
+      ],
+      "sha256": "ddd45f856667e47283a7891196bb90edfccda5cf2babcbb4f604cf222367da83"
+    },
+    {
+      "key": "goblin_healer",
+      "source": "C:\\Users\\krjus\\.codex\\generated_images\\01a13938-2476-77a2-9b0a-884ebee20fa2\\exec-15af938f-584b-469b-8609-ceba54f925a5.png",
+      "prompt": "Use case: stylized-concept. Asset: original fantasy tactical RPG full-body enemy illustration and board portrait source. Subject: One HOLY HEALER GOBLIN enemy: short slender pale-olive goblin, expressive long ears and kindly sly face, ivory and muted sage robes, complete slender wooden staff with radiant ivory crystal and small golden halo, subtle restorative light around one hand. No fire or aggressive weapon. Elegant hand-painted Japanese fantasy RPG concept art, delicate ink contours, rich watercolor and gouache shading, muted natural materials with jewel accents, refined creature design, polished collectible character illustration. Entire character centered, all limbs and complete weapon inside image, isolated on genuinely TRANSPARENT background, generous clear margins; creature occupies about 80% of image. No frame, no UI, no text, no labels, no ground plane or scenery. Only ONE character. Original design, not a copy of an existing character.",
+      "path": "assets/art/enemies_20261019/goblin_healer.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "subject_bbox": [
+        17,
+        4,
+        1004,
+        1517
+      ],
+      "portrait_region": [
+        174,
+        0,
+        675,
+        675
+      ],
+      "sha256": "03e9061d2c69128c12c9b8c791651d3fcabd562b698d37b17d23dc108db3b933"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "runtime": "Water splash and green recovery ring use 16 frames; lightning rotates and removes black via a shader. All use existing visual time, fade, cell onset offsets; no gameplay RNG. Attack magic excludes all leader footprints; healing preserves authored cells.",
+  "downloaded": "2026-10-21",
+  "sources": [
+    {
+      "author": "Soluna Software",
+      "page": "https://opengameart.org/content/explosion-effects-and-more",
+      "layout": "4 columns x 4 rows; 128x128 frames",
+      "files": [
+        "Effect47.png",
+        "Effect95.png"
+      ]
+    },
+    {
+      "author": "Calinou",
+      "page": "https://opengameart.org/content/lightning-animation",
+      "archive": "https://opengameart.org/sites/default/files/lightning_1.zip",
+      "layout": "11 individual 1024x512 frames; numerical order 0-10"
+    }
+  ],
+  "license": "CC0-1.0",
+  "assets": [
+    {
+      "path": "assets/art/effects/soluna/Effect47.png",
+      "sha256": "B5B3B09EF064BD863150B9D7F6AD4F0C2C52E767A3D6D38C93ED07E7405401B0"
+    },
+    {
+      "path": "assets/art/effects/soluna/Effect95.png",
+      "sha256": "A545B0B0C6E4777114C7AAF3B8425D1C06F1530F86C642D7F8BFDCA2A1F3797B"
+    },
+    {
+      "path": "assets/art/effects/calinou/0.png",
+      "sha256": "60B019CF51EFAA5F02A911DFCF5182E1C1CE51E79B9952FFD1DD2FA09E85DABF"
+    },
+    {
+      "path": "assets/art/effects/calinou/1.png",
+      "sha256": "9555DC9E1833666B16B61355B15A8A0D43ACD06509C5A359E8D3332350F5485B"
+    },
+    {
+      "path": "assets/art/effects/calinou/10.png",
+      "sha256": "093FFAACBD5E89D486CAF25F5DE1780711D5E95C51F16CA8540F478543326921"
+    },
+    {
+      "path": "assets/art/effects/calinou/2.png",
+      "sha256": "67121210DB4100929A4A6E0EA3CEEDA7A65E8BDA673D8A4EAC27B94A67E6F797"
+    },
+    {
+      "path": "assets/art/effects/calinou/3.png",
+      "sha256": "C67ECC722DF33744AFB958726B3F46ED5734EF839CB29D6946BE58789C28B610"
+    },
+    {
+      "path": "assets/art/effects/calinou/4.png",
+      "sha256": "0CF44D34B8EC2330FFAAA927D8B3336B745CE4F49C3CD80C8335602A43F46124"
+    },
+    {
+      "path": "assets/art/effects/calinou/5.png",
+      "sha256": "FBD475FE6161AE5EBF9EEBF23B3F9233ADEABF052D6690CAF4EA9299A7DFD1CD"
+    },
+    {
+      "path": "assets/art/effects/calinou/6.png",
+      "sha256": "30B1EE129B2F84DFCA5BAABF806FED7D25B14DBB2F77BE91BC261D25EC28B47C"
+    },
+    {
+      "path": "assets/art/effects/calinou/7.png",
+      "sha256": "4C8BFD26172CE1C0A6D452D8FD47ACCFE8F821F2C4D7D7461951CF6A3E8285CA"
+    },
+    {
+      "path": "assets/art/effects/calinou/8.png",
+      "sha256": "256BE6FB12AB67E2A913F6B8A0C3097824CD3B096F45A3D1FE25D53E839BAB1E"
+    },
+    {
+      "path": "assets/art/effects/calinou/9.png",
+      "sha256": "1074C1A52E8EAAC1789ECFE375822FB394E65E2D354EF4976A88DCABC21B44BA"
+    }
+  ],
+  "source_images_modified": false
+}

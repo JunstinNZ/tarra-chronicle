@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SkillDefinition" format=3 uid="uid://kfhxcjtsyvp5"]
+
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="script"]
+
+[resource]
+script = ExtResource("script")
+skill_key = &"fire"
+element = 1
+display_name = "Flame Burst"
+effect = 1
+target = 7
+allies_only = true
+minimum_participants = 3

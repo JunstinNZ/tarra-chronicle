@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-22",
+  "tool": "built-in image_gen",
+  "status": "user-approved concept integrated",
+  "source": "C:/Users/krjus/.codex/generated_images/01a13938-2476-77a2-9b0a-884ebee20fa2/exec-c752dd21-a23d-459d-a15f-70c4d0f38f52.png",
+  "asset": "assets/art/title_20261022/party_title_v2.png",
+  "sha256": "81887ae812ccec3ce80738e7e9aaab1cb800ceccc9b86cf93d909e1021c71ae1",
+  "references": [
+    "assets/art/party_20261020/kain.png",
+    "assets/art/party_20261020/lena.png",
+    "assets/art/party_20261020/erin.png",
+    "assets/art/party_20261020/sera.png",
+    "assets/art/party_20261020/lucian.png"
+  ],
+  "prompt_summary": "Single portrait 2:3 fantasy RPG title key visual; exactly six existing heroes with distinct base outfits and compact 5.5–6-head proportions. Kain center, Lena axe, Erin elf archer, Garr silver-haired elf water mage (described in text), stern elderly human Walter and silver wolf fire mage Lucian. Cohesive clean ink/soft cel-shading, ancient arches and green valley at ivory-teal dawn, violet fissure in distant tower. TARRA CHRONICLE gold serif lettering, Korean subtitle 부서진 봉인의 메아리; no buttons or UI in raster. Full request retained in chat image generation call.",
+  "notes": "Built-in image_gen text-removal edit. English title only; no baked Korean subtitle. Original v1 retained as historical source.",
+  "previous_asset": "assets/art/title_20261022/party_title_v1.png",
+  "edit_prompt": "Remove ONLY the Korean subtitle 부서진 봉인의 메아리 below CHRONICLE and its flanking divider lines; fill with matching dawn sky/clouds. Preserve English logo, six characters, background and composition. No replacement text."
+}

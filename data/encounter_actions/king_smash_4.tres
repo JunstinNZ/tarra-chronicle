@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="EncounterAction" format=3]
+[ext_resource type="Script" path="res://scripts/content/encounter_action.gd" id="a"]
+[resource]
+script = ExtResource("a")
+action_key = &"king_smash_4"
+display_name = "Heavy Smash"
+kind = 3
+first_phase = 4
+repeat_phases = 6
+power = 1.5
+target_count = 1

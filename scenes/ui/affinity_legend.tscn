@@ -1,0 +1,234 @@
+[gd_scene format=3]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/roles/sword.svg" id="affinity_sword"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/roles/axe.svg" id="affinity_axe"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/roles/bow.svg" id="affinity_bow"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/roles/fire.svg" id="affinity_fire"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/roles/water.svg" id="affinity_water"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/roles/lightning.svg" id="affinity_lightning"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/roles/holy.svg" id="affinity_holy"]
+[node name="AffinityLegend" type="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_constants/separation = 5
+
+[node name="Key" type="HBoxContainer" parent="."]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="Direction" type="Label" parent="Key"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.85,0.78,0.60,1)
+text = "ARROW: STRONG x1.5  |  REVERSE: WEAK x0.5"
+
+[node name="Holy" type="TextureRect" parent="Key"]
+custom_minimum_size = Vector2(21,21)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("affinity_holy")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="HolyNeutral" type="Label" parent="Key"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Holy: neutral"
+
+[node name="Weapons" type="HBoxContainer" parent="."]
+custom_minimum_size = Vector2(0,32)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="Title" type="Label" parent="Weapons"]
+custom_minimum_size = Vector2(72,0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.54,0.80,0.83,1)
+text = "WEAPONS"
+
+[node name="Sword" type="TextureRect" parent="Weapons"]
+custom_minimum_size = Vector2(24,24)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("affinity_sword")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SwordLabel" type="Label" parent="Weapons"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Sword"
+
+[node name="Arrow1" type="Label" parent="Weapons"]
+custom_minimum_size = Vector2(20,0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.86,0.76,0.53,1)
+text = "→"
+horizontal_alignment = 1
+
+[node name="Axe" type="TextureRect" parent="Weapons"]
+custom_minimum_size = Vector2(24,24)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("affinity_axe")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="AxeLabel" type="Label" parent="Weapons"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Axe"
+
+[node name="Arrow2" type="Label" parent="Weapons"]
+custom_minimum_size = Vector2(20,0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.86,0.76,0.53,1)
+text = "→"
+horizontal_alignment = 1
+
+[node name="Bow" type="TextureRect" parent="Weapons"]
+custom_minimum_size = Vector2(24,24)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("affinity_bow")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BowLabel" type="Label" parent="Weapons"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Bow"
+
+[node name="Arrow3" type="Label" parent="Weapons"]
+custom_minimum_size = Vector2(20,0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.86,0.76,0.53,1)
+text = "→"
+horizontal_alignment = 1
+
+[node name="SwordReturn" type="TextureRect" parent="Weapons"]
+custom_minimum_size = Vector2(24,24)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("affinity_sword")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SwordReturnLabel" type="Label" parent="Weapons"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Sword"
+
+[node name="Elements" type="HBoxContainer" parent="."]
+custom_minimum_size = Vector2(0,32)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="Title" type="Label" parent="Elements"]
+custom_minimum_size = Vector2(72,0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.54,0.80,0.83,1)
+text = "MAGIC"
+
+[node name="Lightning" type="TextureRect" parent="Elements"]
+custom_minimum_size = Vector2(24,24)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("affinity_lightning")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="LightningLabel" type="Label" parent="Elements"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Lightning"
+
+[node name="Arrow1" type="Label" parent="Elements"]
+custom_minimum_size = Vector2(20,0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.86,0.76,0.53,1)
+text = "→"
+horizontal_alignment = 1
+
+[node name="Water" type="TextureRect" parent="Elements"]
+custom_minimum_size = Vector2(24,24)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("affinity_water")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="WaterLabel" type="Label" parent="Elements"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Water"
+
+[node name="Arrow2" type="Label" parent="Elements"]
+custom_minimum_size = Vector2(20,0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.86,0.76,0.53,1)
+text = "→"
+horizontal_alignment = 1
+
+[node name="Fire" type="TextureRect" parent="Elements"]
+custom_minimum_size = Vector2(24,24)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("affinity_fire")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="FireLabel" type="Label" parent="Elements"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Fire"
+
+[node name="Arrow3" type="Label" parent="Elements"]
+custom_minimum_size = Vector2(20,0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.86,0.76,0.53,1)
+text = "→"
+horizontal_alignment = 1
+
+[node name="LightningReturn" type="TextureRect" parent="Elements"]
+custom_minimum_size = Vector2(24,24)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("affinity_lightning")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="LightningReturnLabel" type="Label" parent="Elements"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Lightning"

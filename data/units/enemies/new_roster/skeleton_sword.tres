@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="UnitDefinition" format=3 uid="uid://d1ovydrbktq1e"]
+
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="1_oxqq7"]
+[ext_resource type="Texture2D" uid="uid://qxyhyuc4acac" path="res://assets/art/enemies_20261019/skeleton_sword.png" id="art"]
+[ext_resource type="Resource" uid="uid://dwjfru8a07tef" path="res://data/skills/none.tres" id="none"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="u"]
+
+[sub_resource type="AtlasTexture" id="Portrait"]
+atlas = ExtResource("art")
+region = Rect2(195, 0, 755, 755)
+filter_clip = true
+
+[resource]
+script = ExtResource("u")
+allegiance = 1
+weapon = 1
+action_interval = 2
+unit_key = &"skeleton_sword"
+display_name = "Skeleton Swordsman"
+max_hp = 175
+attack = 14
+magic_attack = 8
+link_skill_1 = ExtResource("none")
+link_skill_2 = ExtResource("none")
+link_skill_3 = ExtResource("none")
+portrait = SubResource("Portrait")
+full_body = ExtResource("art")
+hp_growth = 0.08
+basic_action = 1
+basic_reach = 2
+enemy_technique = 4
+basic_shape = 1
+allowed_stages = Array[int]([2, 3, 16, 17, 20])
+stun_chance = 100.0

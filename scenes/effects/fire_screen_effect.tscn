@@ -1,0 +1,32 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://scripts/effects/fire_screen_effect.gd" id="1"]
+[ext_resource type="Shader" path="res://assets/shaders/fire_screen.gdshader" id="2"]
+[ext_resource type="Texture2D" path="res://assets/art/effects/fire_engulf_v1.png" id="fire_art"]
+[ext_resource type="Texture2D" path="res://assets/art/effects/ultimate_20261022/water.png" id="water_art"]
+[ext_resource type="Texture2D" path="res://assets/art/effects/ultimate_20261022/heal.png" id="heal_art"]
+[ext_resource type="Texture2D" path="res://assets/art/effects/ultimate_20261022/sword.png" id="sword_art"]
+[ext_resource type="Texture2D" path="res://assets/art/effects/ultimate_20261022/axe.png" id="axe_art"]
+[ext_resource type="Texture2D" path="res://assets/art/effects/ultimate_20261022/bow.png" id="bow_art"]
+[sub_resource type="ShaderMaterial" id="FireMaterial"]
+resource_local_to_scene = true
+shader = ExtResource("2")
+shader_parameter/fire_texture = ExtResource("fire_art")
+[node name="FireScreenEffect" type="CanvasLayer"]
+layer = 2
+process_mode = 1
+script = ExtResource("1")
+fire_texture = ExtResource("fire_art")
+water_texture = ExtResource("water_art")
+healing_texture = ExtResource("heal_art")
+sword_texture = ExtResource("sword_art")
+axe_texture = ExtResource("axe_art")
+bow_texture = ExtResource("bow_art")
+[node name="Flames" type="ColorRect" parent="."]
+visible = false
+material = SubResource("FireMaterial")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="SkillDefinition" format=3 uid="uid://cod04yge6fwgh"]
+
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skill_key = &"lightning"
+element = 3
+display_name = "Thunderbolt"
+effect = 1
+target = 7
+area_pattern = 2
+area_reach = 1
+allies_only = true
+minimum_participants = 3

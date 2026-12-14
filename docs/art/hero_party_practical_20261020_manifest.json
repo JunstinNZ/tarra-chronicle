@@ -1,0 +1,127 @@
+{
+  "mode": "built-in image_gen edit",
+  "date": "2026-10-20",
+  "status": "Approved and integrated as the six base illustrations; ornate variants reserved as future upgrade art candidates, no upgrade system implemented",
+  "prompts": [
+    "docs/art/hero_party_practical_20261020_prompts_1.json",
+    "docs/art/hero_party_practical_20261020_prompts_2.json"
+  ],
+  "characters": [
+    {
+      "key": "kain",
+      "path": "assets/art/party_20261020/kain.png",
+      "source": "C:/Users/krjus/.codex/generated_images/01a13938-2476-77a2-9b0a-884ebee20fa2/exec-f0393ddc-faf6-4802-abe2-b7ebc18e75d3.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "sha256": "223356fcb8aa0ecf097659c12d3c302ac833ac115e3c4297444d5d39ce429503",
+      "portrait_rect": "450, 0, 470, 470",
+      "future_upgrade_candidate": "docs/art/hero_party_ornate_20261020/kain.png",
+      "pose_prompt": "docs/art/pose_studies_20261020/kain_prompt.txt",
+      "previous_base": "docs/art/party_base_previous_20261020/kain.png"
+    },
+    {
+      "key": "lena",
+      "path": "assets/art/party_20261020/lena.png",
+      "source": "C:/Users/krjus/.codex/generated_images/01a13938-2476-77a2-9b0a-884ebee20fa2/exec-ff7508bf-38c7-4034-8dcc-29698b0ee4f1.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "sha256": "ce86516b9162ac915832aeef649659aab37e38a05225cb6cdb45c6c31aac8438",
+      "portrait_rect": "410, 0, 380, 380",
+      "future_upgrade_candidate": "docs/art/hero_party_ornate_20261020/lena.png",
+      "pose_prompt": "docs/art/pose_studies_20261020/lena_prompt.txt",
+      "previous_base": "docs/art/party_base_previous_20261020/lena.png"
+    },
+    {
+      "key": "erin",
+      "path": "assets/art/party_20261020/erin.png",
+      "source": "C:/Users/krjus/.codex/generated_images/01a13938-2476-77a2-9b0a-884ebee20fa2/exec-4065860c-9bde-4e06-9e53-aba81789ba67.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "sha256": "f979d0040f05900b86660556b8385953a51b47cdddb0e06e3884cd292fceb993",
+      "portrait_rect": "440, 150, 440, 440",
+      "future_upgrade_candidate": "docs/art/hero_party_ornate_20261020/erin.png",
+      "pose_prompt": "docs/art/pose_studies_20261020/erin_prompt.txt",
+      "previous_base": "docs/art/party_base_previous_20261020/erin.png"
+    },
+    {
+      "key": "garr",
+      "path": "assets/art/party_20261020/garr.png",
+      "source": "C:/Users/krjus/.codex/generated_images/01a13938-2476-77a2-9b0a-884ebee20fa2/exec-9bcea9bb-be25-4030-a721-69d8d931d6b2.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "sha256": "104317314ed4c2ffa85d17912f217f2fbb52fc417c94c89a5349d05fbb98133b",
+      "portrait_rect": "420, 70, 370, 370",
+      "future_upgrade_candidate": "docs/art/hero_party_ornate_20261020/garr.png",
+      "pose_prompt": "docs/art/pose_studies_20261020/garr_prompt.txt",
+      "previous_base": "docs/art/party_base_previous_20261020/garr.png"
+    },
+    {
+      "key": "sera",
+      "path": "assets/art/party_20261020/sera.png",
+      "source": "C:/Users/krjus/.codex/generated_images/01a13938-2476-77a2-9b0a-884ebee20fa2/exec-ed44d5cc-5b08-435a-8cdc-731367e1fee0.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "sha256": "509256dee91382f05ed5e28469ffe773c2fece00a9248d7191b0f5c8ae510ac8",
+      "portrait_rect": "410, 50, 390, 390",
+      "future_upgrade_candidate": "docs/art/hero_party_ornate_20261020/sera.png",
+      "pose_prompt": "docs/art/pose_studies_20261020/sera-stern-prompt.txt",
+      "previous_base": "docs/art/party_base_previous_20261020/sera.png",
+      "expression_reference": "docs/art/pose_studies_20261020/sera-kind-previous.png",
+      "display_name": "Walter"
+    },
+    {
+      "key": "lucian",
+      "path": "assets/art/party_20261020/lucian.png",
+      "source": "C:/Users/krjus/.codex/generated_images/01a13938-2476-77a2-9b0a-884ebee20fa2/exec-9a228ca7-00ef-4d66-b116-5bdf897b9734.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "sha256": "d30f8b7c8f6edd4b2616e556b22b3c631f28bc9a6b0fb0accc18996377917a7a",
+      "portrait_rect": "400, 90, 430, 430",
+      "future_upgrade_candidate": "docs/art/hero_party_ornate_20261020/lucian.png",
+      "pose_prompt": "docs/art/pose_studies_20261020/lucian_prompt.txt",
+      "previous_base": "docs/art/party_base_previous_20261020/lucian.png"
+    }
+  ],
+  "contact_sheet": "docs/previews/hero-party-20261020.png",
+  "import_settings": {
+    "compression": "VRAM Compressed",
+    "mipmaps": true,
+    "size_limit": 0
+  }
+}

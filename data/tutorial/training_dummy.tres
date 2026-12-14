@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UnitDefinition" format=3 uid="uid://cojy8hkors2i4"]
+
+[ext_resource type="Script" uid="uid://bfvp7a1yhnm4v" path="res://scripts/content/skill_definition.gd" id="1_pb3pu"]
+[ext_resource type="Texture2D" uid="uid://couhw1empmufo" path="res://assets/art/enemies_20261019/slime_blue.png" id="art"]
+[ext_resource type="Resource" uid="uid://dwjfru8a07tef" path="res://data/skills/none.tres" id="none"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="unit"]
+
+[sub_resource type="AtlasTexture" id="Portrait"]
+atlas = ExtResource("art")
+region = Rect2(262, 0, 1024, 1024)
+
+[resource]
+script = ExtResource("unit")
+role = -1
+allegiance = 1
+action_interval = 99
+unit_key = &"training_dummy"
+display_name = "Training Echo"
+max_hp = 100
+attack = 0
+magic_attack = 0
+link_skill_1 = ExtResource("none")
+link_skill_2 = ExtResource("none")
+link_skill_3 = ExtResource("none")
+portrait = SubResource("Portrait")
+full_body = ExtResource("art")
+xp_reward = 0
+allowed_stages = Array[int]([0])

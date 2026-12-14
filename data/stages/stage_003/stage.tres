@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="StageDefinition" format=3]
+[ext_resource type="Texture2D" path="res://assets/art/campaign_20261019/cinder_ossuary.png" id="background"]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="s"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/stages/stage_003/waves/wave_01.tres" id="w0"]
+[ext_resource type="Resource" path="res://data/stages/stage_003/waves/wave_02.tres" id="w1"]
+[ext_resource type="Resource" path="res://data/stages/stage_003/waves/wave_03.tres" id="w2"]
+[ext_resource type="Resource" path="res://data/stages/stage_003/waves/wave_04.tres" id="w3"]
+[resource]
+script = ExtResource("s")
+stage_key = &"stage_003"
+stage_number = 3
+display_name = "Cinder Ossuary"
+recommended_level = 6
+victory_title = "Stage 3 Clear"
+victory_message = "The Skeleton Mage King has fallen!"
+waves = Array[ExtResource("w")]([ExtResource("w0"), ExtResource("w1"), ExtResource("w2"), ExtResource("w3")])
+
+background = ExtResource("background")
+
+story_pages = PackedStringArray("As the three walls of fire faded, the Skeleton Mage King touched an empty socket in its staff.\n\nGarr: \"The seal was not destroyed here. Its heart was taken.\"\n\nThe freed bones settled at last. No new flames followed.", "Small footprints led from the furnace toward the goblin stockade. Along the trail lay medicine bottles and hurriedly wrapped bandages.\n\nErin: \"A thief carrying medicine? There is more to this than an invasion.\"")

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="StageDefinition" format=3]
+[ext_resource type="Texture2D" path="res://assets/art/backgrounds/storm_cliffs_v1.png" id="background"]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="s"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/stages/stage_014/waves/wave_01.tres" id="w0"]
+[ext_resource type="Resource" path="res://data/stages/stage_014/waves/wave_02.tres" id="w1"]
+[ext_resource type="Resource" path="res://data/stages/stage_014/waves/wave_03.tres" id="w2"]
+[ext_resource type="Resource" path="res://data/stages/stage_014/waves/wave_04.tres" id="w3"]
+
+[resource]
+script = ExtResource("s")
+stage_key = &"stage_014"
+stage_number = 14
+display_name = "Stormspire Cliffs"
+recommended_level = 16
+victory_title = "Stage 14 Clear"
+victory_message = "The Thunderhawk comes to rest!"
+waves = Array[ExtResource("w")]([ExtResource("w0"), ExtResource("w1"), ExtResource("w2"), ExtResource("w3")])
+background = ExtResource("background")
+story_pages = PackedStringArray("The Thunderhawk spiraled down and landed on a broken spire, its feathers smoking.\n\nLena: \"It only wanted the noise to stop. I know how that feels.\"", "Above the clouds, a giant stood with both arms raised, catching every bolt.\n\nKain: \"Orun. The titan who holds up the sky.\"")

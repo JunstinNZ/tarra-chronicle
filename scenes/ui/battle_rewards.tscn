@@ -1,0 +1,119 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://scripts/ui/battle_rewards.gd" id="script"]
+[ext_resource type="Theme" path="res://assets/ui/themes/battle_theme.tres" id="theme"]
+[ext_resource type="Texture2D" path="res://assets/ui/frames/plaque.png" id="fr_plaque"]
+[ext_resource type="Texture2D" path="res://assets/ui/frames/panel_ornate.png" id="fr_ornate"]
+[sub_resource type="StyleBoxTexture" id="AnnouncePlaque"]
+content_margin_left = 36.0
+content_margin_top = 22.0
+content_margin_right = 36.0
+content_margin_bottom = 22.0
+texture = ExtResource("fr_plaque")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="OrnatePanel"]
+content_margin_left = 56.0
+content_margin_top = 52.0
+content_margin_right = 56.0
+content_margin_bottom = 52.0
+texture = ExtResource("fr_ornate")
+texture_margin_left = 64.0
+texture_margin_top = 64.0
+texture_margin_right = 64.0
+texture_margin_bottom = 64.0
+
+[sub_resource type="StyleBoxEmpty" id="Badge"]
+[node name="BattleRewards" type="CanvasLayer"]
+layer = 20
+script = ExtResource("script")
+[node name="Wallet" type="PanelContainer" parent="."]
+offset_left = 20.0
+offset_top = 100.0
+offset_right = 340.0
+offset_bottom = 140.0
+mouse_filter = 2
+theme = ExtResource("theme")
+theme_override_styles/panel = SubResource("Badge")
+[node name="Gold" type="Label" parent="Wallet"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 23
+theme_override_colors/font_color = Color(0.94,0.80,0.44,1)
+text = "Gold : 0"
+horizontal_alignment = 2
+[node name="Announcement" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+theme = ExtResource("theme")
+[node name="Center" type="CenterContainer" parent="Announcement"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+[node name="Panel" type="PanelContainer" parent="Announcement/Center"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("AnnouncePlaque")
+[node name="Text" type="Label" parent="Announcement/Center/Panel"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Stage 1 · Wave 1"
+mouse_filter = 2
+[node name="Summary" type="ColorRect" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.0,0.015,0.02,0.68)
+theme = ExtResource("theme")
+[node name="Center" type="CenterContainer" parent="Summary"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+[node name="Panel" type="PanelContainer" parent="Summary/Center"]
+layout_mode = 2
+custom_minimum_size = Vector2(600,0)
+theme_override_styles/panel = SubResource("OrnatePanel")
+[node name="Body" type="VBoxContainer" parent="Summary/Center/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 18
+[node name="Title" type="Label" parent="Summary/Center/Panel/Body"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Stage 1 cleared!"
+horizontal_alignment = 1
+[node name="Kills" type="Label" parent="Summary/Center/Panel/Body"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+[node name="Waves" type="Label" parent="Summary/Center/Panel/Body"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+[node name="Clear" type="Label" parent="Summary/Center/Panel/Body"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+[node name="First" type="Label" parent="Summary/Center/Panel/Body"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+[node name="Separator" type="HSeparator" parent="Summary/Center/Panel/Body"]
+layout_mode = 2
+[node name="Total" type="Label" parent="Summary/Center/Panel/Body"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 27
+theme_override_colors/font_color = Color(0.94,0.80,0.44,1)
+[node name="Wallet" type="Label" parent="Summary/Center/Panel/Body"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+[node name="Continue" type="Button" parent="Summary/Center/Panel/Body"]
+layout_mode = 2
+theme_type_variation = &"GoldButton"
+custom_minimum_size = Vector2(0,80)
+theme_override_font_sizes/font_size = 28
+text = "Go to Camp"

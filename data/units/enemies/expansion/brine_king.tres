@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="UnitDefinition" format=3]
+[ext_resource type="Script" path="res://scripts/content/unit_definition.gd" id="u"]
+[ext_resource type="Texture2D" path="res://assets/art/expansion_20261210/brine_king.png" id="art"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_brine_1.tres" id="a0"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_brine_2.tres" id="a1"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_brine_3.tres" id="a2"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_brine_4.tres" id="a3"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_brine_5.tres" id="a4"]
+[ext_resource type="Resource" path="res://data/encounter_actions/x_brine_6.tres" id="a5"]
+
+[sub_resource type="AtlasTexture" id="Portrait"]
+atlas = ExtResource("art")
+region = Rect2(256, 0, 1024, 1024)
+filter_clip = true
+
+[resource]
+script = ExtResource("u")
+role = -1
+allegiance = 1
+unit_key = &"brine_king"
+display_name = "Brine King"
+max_hp = 795
+attack = 32
+defense = 44
+magic_attack = 28
+magic_defense = 42
+footprint = 2
+is_boss = true
+portrait = SubResource("Portrait")
+full_body = ExtResource("art")
+xp_reward = 25
+allowed_stages = Array[int]([12])
+encounter_actions = Array[Resource]([ExtResource("a0"), ExtResource("a1"), ExtResource("a2"), ExtResource("a3"), ExtResource("a4"), ExtResource("a5")])

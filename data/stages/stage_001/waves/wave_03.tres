@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WaveDefinition" format=3 uid="uid://byixdenul5fms"]
+
+[ext_resource type="Script" uid="uid://dh24iihetndhj" path="res://scripts/content/wave_definition.gd" id="1"]
+[ext_resource type="Script" uid="uid://dsiyuvwchoqfd" path="res://scripts/content/unit_definition.gd" id="5"]
+[ext_resource type="Resource" uid="uid://c51qvaf3hldep" path="res://data/units/enemies/new_roster/slime_splitter.tres" id="roster_0"]
+[ext_resource type="Resource" uid="uid://dv6s3p04fkakc" path="res://data/units/enemies/new_roster/slime_blue.tres" id="roster_1"]
+[ext_resource type="Resource" uid="uid://bn0sbdjagc1nb" path="res://data/units/enemies/new_roster/slime_green.tres" id="roster_2"]
+
+[resource]
+script = ExtResource("1")
+reward_xp = 25
+wave_key = &"stage_001_wave_03"
+title = "The Budding Colony"
+enemies = Array[ExtResource("5")]([ExtResource("roster_0"), ExtResource("roster_1"), ExtResource("roster_2")])
+positions = Array[Vector2i]([Vector2i(1, 2), Vector2i(4, 2), Vector2i(2, 0)])
+random_spawn_patterns = 31
+hp_multiplier = 1.1
+offense_multiplier = 1.1

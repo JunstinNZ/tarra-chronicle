@@ -1,0 +1,991 @@
+{
+  "date": "2026-10-22",
+  "sample_rate": 44100,
+  "channels": 1,
+  "source_sha256": {
+    "drawKnife1.ogg": "276403e72c3b71c47bc24db3083970c23f8e5551ffa78f436f83483c56f3f0bb",
+    "knifeSlice2.ogg": "6c2064d0ef988d1ec3d56868e823ea8823a5cac00f2742560052633529407def",
+    "blow.wav": "45317f1d5810be8a82486ab6084a51057a68021e45344f789dc92294d9bd5347",
+    "impactMetal_light_000.ogg": "33b5e6e37c6e9d54e07bf5a89b12c76e879f40c1ea83cdd82714df1d6f9fec6d",
+    "drawKnife2.ogg": "d5df6a4130cbb016f97b4883769a418917b9629cb4c21717030b186e0c73281a",
+    "impactMetal_light_001.ogg": "fba69c467ddd85da7b1d82e259f936b876d9ba6a3d6f1b24bdd10468e46bfe08",
+    "drawKnife3.ogg": "a11ae62fb1a628425769d11a9de394980ad8909c31f4c9a4316f226963e21caf",
+    "impactMetal_light_002.ogg": "25a96f90a9a1f88a531e824e126f0519504625e5635e65a72e4f31611428db29",
+    "chop.ogg": "d00c2b3c9fff07e376145c8c8c45c90e5084ec192f6ce0387db233f7b86f1486",
+    "impactWood_heavy_000.ogg": "15ff82332f342c30e469215539e1cc57e11b221aa2cf7e11e811d313a9927f3d",
+    "impactWood_heavy_001.ogg": "f1b07a53ac10c615fff9ba470511fdeb722b5902e1a8520759fc20ad6f546015",
+    "impactWood_heavy_002.ogg": "ce1e06f2a05f2634c645cb72f6a1623e64bc2d92be34917430a61031fb6597d4",
+    "bow.wav": "eaf9df1081f884e8999bff5a0f3a17ee6913df8c0224860e0faca89d0a5d5637",
+    "impactWood_light_000.ogg": "eb45e35b4bed784d3f120de4afec4b0d6ac09d9e143cce8cfcb7d739e1b1f3c3",
+    "impactWood_light_001.ogg": "4b76bf3ccc8e60d19188f3165b778a7817786faa6887c55d9049bcbeef3b425f",
+    "impactWood_light_002.ogg": "b183cf7a5bd783817e0e4b82af34ac6658fa1927049089dadc8b15c2ecc771dc",
+    "fire.wav": "a027961cae4ffdeccfd497788b229dfe32547dcb32f30b8e0429976ae9e9ef57",
+    "impactSoft_heavy_000.ogg": "49e7ca88743fca974bb8676ea138b751cfd8f9033b5e7af8736c2a215d6edbc1",
+    "impactSoft_heavy_001.ogg": "4d0096364ba9e46119d2ff6df493fdc101bd2e1efae061da5e5f77a53b3fdcb6",
+    "impactSoft_heavy_002.ogg": "d130ae541951243d3f6ed963d0057450a445ffe117fbf9a084d34eb1635cb563",
+    "water_splash-01.flac": "9bdc7921e76e22753368a5d239bd3f5e6a204ef8eae33d469c8c8bac426d9fd8",
+    "water_splash-05.flac": "03047bdb77a52874687beb538548f0dda5797a5a7bbce6d69fcc60cf8851cc7c",
+    "water_splash-03.flac": "a22c5cac675fa60aaff8d907acf7627f1e9dcc337798ff4eb34f2f8e7a4c9e2e",
+    "water_splash-06.flac": "c6a464efeb0e1df6405165939f020c5031825e376a1e09045c130ad157bbd62e",
+    "impactMetal_medium_000.ogg": "a96f879fec0864a8938e0c745b6996a6c5679c16a234ce31a01cc995e8401003",
+    "impactMetal_medium_001.ogg": "e8a9eaba7c4d27422e4eeb3e6c7100d5d7dc0f83e005efc98c960adcc5265337",
+    "impactMetal_medium_002.ogg": "7e89ce2ca0dbda95ea2b78d4b50791cab35c10d20e9f5ccd45dd0b00e99ff548",
+    "heal.wav": "c254c71a4e09af6cfe0825f16ac466c745e694cbaf30487f0a1ec7186598f3dd",
+    "glass_001.ogg": "183eebee20eb0a532b0b85104d139cbf2673eb66d95c3cc733ac9ea98362e7e8",
+    "magic.ogg": "119f9061a566c72c1c58444b03f8685b833079ef268dda02fe742eb34d3bc68f",
+    "confirmation_001.ogg": "063564703b6094d70718a3e787a55cc9141611e4ecd6b6637f8828f79b4a8c3a",
+    "cloth1.ogg": "ddb93a3671233f95da0e0b10367f082f7eb42fa6caaddcf776410aa8833c747d",
+    "pluck_001.ogg": "be97ec4893a02d6eccfb678daa76c83e34cb2583b834ec2593d2641def739fa4",
+    "drop_001.ogg": "692ee3a6f1821402ca649ff735bee9591dc4846c8098fc7d6a90fd15fa57c1af",
+    "bookPlace1.ogg": "26f3ce60fbde85b678b0ad7f6624d80535fe540d88232ad1e38e47a96662d977",
+    "click_003.ogg": "2fa929138bc3a0f432696588f66eac94b8f6d463905ec8808c6461ce4b054292",
+    "pluck_002.ogg": "c977fe249ff42d1c93a552b33abc13a8399df3879fa510475426e5c4bbac1da9",
+    "back_001.ogg": "07db973f79f6ae0f2edc34561e7592e24d0577455919fb602cb8ecc0da991dcf",
+    "cloth2.ogg": "8a7451193c38bc05483aec25dd193e163a15d44cf7fff04ac7912573231b0201"
+  },
+  "outputs": [
+    {
+      "key": "sword_slash",
+      "variant": 1,
+      "path": "assets/audio/sfx_v3/sword_slash_1.wav",
+      "duration": 0.4,
+      "peak": 0.52,
+      "rms": 0.042652627579730595,
+      "layers": [
+        {
+          "source": "drawKnife1.ogg",
+          "gain": 0.3,
+          "pitch": 1.067,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "knifeSlice2.ogg",
+          "gain": 0.36,
+          "pitch": 1.0185,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "blow.wav",
+          "gain": 0.68,
+          "pitch": 1.0864,
+          "delay": 0.018,
+          "offset": 0.0
+        },
+        {
+          "source": "impactMetal_light_000.ogg",
+          "gain": 0.13,
+          "pitch": 1.261,
+          "delay": 0.025,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "4f09102fa0ad8a0a1ff81c87384caae07a01f4b2a97b3e09379f5d4d048fc9b9"
+    },
+    {
+      "key": "sword_slash",
+      "variant": 2,
+      "path": "assets/audio/sfx_v3/sword_slash_2.wav",
+      "duration": 0.4,
+      "peak": 0.52,
+      "rms": 0.04903968577260087,
+      "layers": [
+        {
+          "source": "drawKnife2.ogg",
+          "gain": 0.3,
+          "pitch": 1.1,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "knifeSlice2.ogg",
+          "gain": 0.36,
+          "pitch": 1.05,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "blow.wav",
+          "gain": 0.68,
+          "pitch": 1.12,
+          "delay": 0.018,
+          "offset": 0.0
+        },
+        {
+          "source": "impactMetal_light_001.ogg",
+          "gain": 0.13,
+          "pitch": 1.3,
+          "delay": 0.025,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "76ca57216c3e66413e34a8e4129d0b37dd0a799a0e3fd365434f3fff5a501b2d"
+    },
+    {
+      "key": "sword_slash",
+      "variant": 3,
+      "path": "assets/audio/sfx_v3/sword_slash_3.wav",
+      "duration": 0.4,
+      "peak": 0.52,
+      "rms": 0.03928662791386186,
+      "layers": [
+        {
+          "source": "drawKnife3.ogg",
+          "gain": 0.3,
+          "pitch": 1.1385,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "knifeSlice2.ogg",
+          "gain": 0.36,
+          "pitch": 1.0867499999999999,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "blow.wav",
+          "gain": 0.68,
+          "pitch": 1.1592,
+          "delay": 0.018,
+          "offset": 0.0
+        },
+        {
+          "source": "impactMetal_light_002.ogg",
+          "gain": 0.13,
+          "pitch": 1.3455,
+          "delay": 0.025,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "176ae170ae63d5f31371b5408cca2a059d1e131db1341914f859e9ff2cd613c4"
+    },
+    {
+      "key": "axe_impact",
+      "variant": 1,
+      "path": "assets/audio/sfx_v3/axe_impact_1.wav",
+      "duration": 0.48,
+      "peak": 0.52,
+      "rms": 0.04601880048695453,
+      "layers": [
+        {
+          "source": "blow.wav",
+          "gain": 0.75,
+          "pitch": 0.7566,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "chop.ogg",
+          "gain": 0.38,
+          "pitch": 0.873,
+          "delay": 0.015,
+          "offset": 0.0
+        },
+        {
+          "source": "impactWood_heavy_000.ogg",
+          "gain": 0.22,
+          "pitch": 0.8245,
+          "delay": 0.025,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "88ba4867fbec97caebebf0648ed995c7dc481e389f5719cd769ca3986e6399c5"
+    },
+    {
+      "key": "axe_impact",
+      "variant": 2,
+      "path": "assets/audio/sfx_v3/axe_impact_2.wav",
+      "duration": 0.48,
+      "peak": 0.52,
+      "rms": 0.04438789994702033,
+      "layers": [
+        {
+          "source": "blow.wav",
+          "gain": 0.75,
+          "pitch": 0.78,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "chop.ogg",
+          "gain": 0.38,
+          "pitch": 0.9,
+          "delay": 0.015,
+          "offset": 0.0
+        },
+        {
+          "source": "impactWood_heavy_001.ogg",
+          "gain": 0.22,
+          "pitch": 0.85,
+          "delay": 0.025,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "39c7d03e449b417f5c26cf874d8d8f2dc3bc9c36c1b42abd90aa725b20d4d628"
+    },
+    {
+      "key": "axe_impact",
+      "variant": 3,
+      "path": "assets/audio/sfx_v3/axe_impact_3.wav",
+      "duration": 0.48,
+      "peak": 0.52,
+      "rms": 0.044269638540583876,
+      "layers": [
+        {
+          "source": "blow.wav",
+          "gain": 0.75,
+          "pitch": 0.8073,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "chop.ogg",
+          "gain": 0.38,
+          "pitch": 0.9315,
+          "delay": 0.015,
+          "offset": 0.0
+        },
+        {
+          "source": "impactWood_heavy_002.ogg",
+          "gain": 0.22,
+          "pitch": 0.8797499999999999,
+          "delay": 0.025,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "56755fbbcd3fea4f532247dfa18d813dc7fceb1de565de6e4ae4029b643cb1ac"
+    },
+    {
+      "key": "arrow_release",
+      "variant": 1,
+      "path": "assets/audio/sfx_v3/arrow_release_1.wav",
+      "duration": 0.38,
+      "peak": 0.44,
+      "rms": 0.02446008953081416,
+      "layers": [
+        {
+          "source": "bow.wav",
+          "gain": 0.72,
+          "pitch": 1.2125,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "impactWood_light_000.ogg",
+          "gain": 0.2,
+          "pitch": 1.3579999999999999,
+          "delay": 0.045,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "8f3162894ee434b32f710471f0ba81694a48587d8f0084cc771fb7b778b99801"
+    },
+    {
+      "key": "arrow_release",
+      "variant": 2,
+      "path": "assets/audio/sfx_v3/arrow_release_2.wav",
+      "duration": 0.38,
+      "peak": 0.44,
+      "rms": 0.022802098968127193,
+      "layers": [
+        {
+          "source": "bow.wav",
+          "gain": 0.72,
+          "pitch": 1.25,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "impactWood_light_001.ogg",
+          "gain": 0.2,
+          "pitch": 1.4,
+          "delay": 0.045,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "82a3b05c524fabce51928b6d19378ca3d2288c37341ce7458081ad94c775887a"
+    },
+    {
+      "key": "arrow_release",
+      "variant": 3,
+      "path": "assets/audio/sfx_v3/arrow_release_3.wav",
+      "duration": 0.38,
+      "peak": 0.44,
+      "rms": 0.02562737420549163,
+      "layers": [
+        {
+          "source": "bow.wav",
+          "gain": 0.72,
+          "pitch": 1.29375,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "impactWood_light_002.ogg",
+          "gain": 0.2,
+          "pitch": 1.4489999999999998,
+          "delay": 0.045,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "2176865e6dc9a6c1293d82b6b91b25e147c06d6dda16394e371090e64b2cc85a"
+    },
+    {
+      "key": "fire_burst",
+      "variant": 1,
+      "path": "assets/audio/sfx_v3/fire_burst_1.wav",
+      "duration": 0.72,
+      "peak": 0.44,
+      "rms": 0.06849858985634519,
+      "layers": [
+        {
+          "source": "fire.wav",
+          "gain": 0.85,
+          "pitch": 1.0185,
+          "delay": 0.0,
+          "offset": 0.12
+        },
+        {
+          "source": "impactSoft_heavy_000.ogg",
+          "gain": 0.22,
+          "pitch": 0.7275,
+          "delay": 0.0,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "7ecf16dc36db9cf4a6a742b5886377ba247bc2cea909044b8a6ebfad0914470f"
+    },
+    {
+      "key": "fire_burst",
+      "variant": 2,
+      "path": "assets/audio/sfx_v3/fire_burst_2.wav",
+      "duration": 0.72,
+      "peak": 0.44,
+      "rms": 0.05072938376347062,
+      "layers": [
+        {
+          "source": "fire.wav",
+          "gain": 0.85,
+          "pitch": 1.05,
+          "delay": 0.0,
+          "offset": 0.25
+        },
+        {
+          "source": "impactSoft_heavy_001.ogg",
+          "gain": 0.22,
+          "pitch": 0.75,
+          "delay": 0.0,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "90d544ee513f76aa0913eea5133dc2e976fe7c96f9fcef421cc306b4358477c3"
+    },
+    {
+      "key": "fire_burst",
+      "variant": 3,
+      "path": "assets/audio/sfx_v3/fire_burst_3.wav",
+      "duration": 0.72,
+      "peak": 0.44,
+      "rms": 0.08139779047751149,
+      "layers": [
+        {
+          "source": "fire.wav",
+          "gain": 0.85,
+          "pitch": 1.0867499999999999,
+          "delay": 0.0,
+          "offset": 0.38
+        },
+        {
+          "source": "impactSoft_heavy_002.ogg",
+          "gain": 0.22,
+          "pitch": 0.7762499999999999,
+          "delay": 0.0,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "f438a44b5d4d4104e985375ceff005a0b53664aef37530de083667de2d412d8d"
+    },
+    {
+      "key": "water_pulse",
+      "variant": 1,
+      "path": "assets/audio/sfx_v3/water_pulse_1.wav",
+      "duration": 0.65,
+      "peak": 0.44,
+      "rms": 0.04250126345332992,
+      "layers": [
+        {
+          "source": "water_splash-01.flac",
+          "gain": 0.82,
+          "pitch": 1.0476,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "water_splash-05.flac",
+          "gain": 0.18,
+          "pitch": 0.776,
+          "delay": 0.045,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "6a490a3118ca40196700c0e0c4e6bf5b7d20e1da0586318148a3fe4017a67e13"
+    },
+    {
+      "key": "water_pulse",
+      "variant": 2,
+      "path": "assets/audio/sfx_v3/water_pulse_2.wav",
+      "duration": 0.65,
+      "peak": 0.44,
+      "rms": 0.03350065186837388,
+      "layers": [
+        {
+          "source": "water_splash-03.flac",
+          "gain": 0.82,
+          "pitch": 1.08,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "water_splash-05.flac",
+          "gain": 0.18,
+          "pitch": 0.8,
+          "delay": 0.045,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "71a3260ac43373db2e303298c6f899e94d626aea56ead0eb8e1b0d7bacc12aec"
+    },
+    {
+      "key": "water_pulse",
+      "variant": 3,
+      "path": "assets/audio/sfx_v3/water_pulse_3.wav",
+      "duration": 0.65,
+      "peak": 0.44,
+      "rms": 0.042632689840346065,
+      "layers": [
+        {
+          "source": "water_splash-06.flac",
+          "gain": 0.82,
+          "pitch": 1.1178,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "water_splash-05.flac",
+          "gain": 0.18,
+          "pitch": 0.828,
+          "delay": 0.045,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "a8fd8793eb1a0f34abe39cc26b93e78fec9c1a8d05aad5116ef4fa740ea940f4"
+    },
+    {
+      "key": "lightning_crack",
+      "variant": 1,
+      "path": "assets/audio/sfx_v3/lightning_crack_1.wav",
+      "duration": 0.45,
+      "peak": 0.52,
+      "rms": 0.033558616201079534,
+      "layers": [
+        {
+          "source": "impactMetal_medium_000.ogg",
+          "gain": 0.2,
+          "pitch": 1.4064999999999999,
+          "delay": 0.0,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "3eb9b1a1c06fdecb1f39e98df6a3e91a4dc4af2fd828655fda5255b9d130e835"
+    },
+    {
+      "key": "lightning_crack",
+      "variant": 2,
+      "path": "assets/audio/sfx_v3/lightning_crack_2.wav",
+      "duration": 0.45,
+      "peak": 0.52,
+      "rms": 0.03673740021613927,
+      "layers": [
+        {
+          "source": "impactMetal_medium_001.ogg",
+          "gain": 0.2,
+          "pitch": 1.45,
+          "delay": 0.0,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "e775b19352b1c2e1f80a4d65e4b486b1ca9de93529f7d8ded6b8074262f20ed9"
+    },
+    {
+      "key": "lightning_crack",
+      "variant": 3,
+      "path": "assets/audio/sfx_v3/lightning_crack_3.wav",
+      "duration": 0.45,
+      "peak": 0.52,
+      "rms": 0.035020436729258815,
+      "layers": [
+        {
+          "source": "impactMetal_medium_002.ogg",
+          "gain": 0.2,
+          "pitch": 1.5007499999999998,
+          "delay": 0.0,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "7036f994c0854a570021b1a3516ac5358a36e922bfe17f9f7c856b638680d776"
+    },
+    {
+      "key": "holy_heal",
+      "variant": 1,
+      "path": "assets/audio/sfx_v3/holy_heal_1.wav",
+      "duration": 0.9,
+      "peak": 0.35,
+      "rms": 0.06775629788294414,
+      "layers": [
+        {
+          "source": "heal.wav",
+          "gain": 0.65,
+          "pitch": 1.1155,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "glass_001.ogg",
+          "gain": 0.12,
+          "pitch": 0.873,
+          "delay": 0.04,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "c169e886c75fc270b5bd94b7b387cdb57134604dd08b931d08b8dd14853223ee"
+    },
+    {
+      "key": "holy_heal",
+      "variant": 2,
+      "path": "assets/audio/sfx_v3/holy_heal_2.wav",
+      "duration": 0.9,
+      "peak": 0.35,
+      "rms": 0.06631638430503425,
+      "layers": [
+        {
+          "source": "heal.wav",
+          "gain": 0.65,
+          "pitch": 1.15,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "glass_001.ogg",
+          "gain": 0.12,
+          "pitch": 0.9,
+          "delay": 0.04,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "b13d120ee11764ccc60889738d44783f9d179d2c79aaf5c009b53d68bb8522f2"
+    },
+    {
+      "key": "holy_heal",
+      "variant": 3,
+      "path": "assets/audio/sfx_v3/holy_heal_3.wav",
+      "duration": 0.9,
+      "peak": 0.3499999999999999,
+      "rms": 0.06419209038129409,
+      "layers": [
+        {
+          "source": "heal.wav",
+          "gain": 0.65,
+          "pitch": 1.1902499999999998,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "glass_001.ogg",
+          "gain": 0.12,
+          "pitch": 0.9315,
+          "delay": 0.04,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "f4d817b1692a8889e8fce76b0643a26b17f33af0ce3ebb3a61f83f6c2c148b7f"
+    },
+    {
+      "key": "link_activate",
+      "variant": 1,
+      "path": "assets/audio/sfx_v3/link_activate_1.wav",
+      "duration": 0.65,
+      "peak": 0.35,
+      "rms": 0.08620884380199544,
+      "layers": [
+        {
+          "source": "magic.ogg",
+          "gain": 0.42,
+          "pitch": 1.164,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "confirmation_001.ogg",
+          "gain": 0.18,
+          "pitch": 0.8924,
+          "delay": 0.025,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "758a61f082ae8dbef02fae87bbe24ac42354ecbefbe7ae4d6bf6331972334bc0"
+    },
+    {
+      "key": "link_activate",
+      "variant": 2,
+      "path": "assets/audio/sfx_v3/link_activate_2.wav",
+      "duration": 0.65,
+      "peak": 0.35,
+      "rms": 0.08055283082383903,
+      "layers": [
+        {
+          "source": "magic.ogg",
+          "gain": 0.42,
+          "pitch": 1.2,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "confirmation_001.ogg",
+          "gain": 0.18,
+          "pitch": 0.92,
+          "delay": 0.025,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "fb814368e76b9ed89426399d70d28bb231bd9f6d3ea48b24da61f40387cf8ad5"
+    },
+    {
+      "key": "link_activate",
+      "variant": 3,
+      "path": "assets/audio/sfx_v3/link_activate_3.wav",
+      "duration": 0.65,
+      "peak": 0.35,
+      "rms": 0.08116175194598138,
+      "layers": [
+        {
+          "source": "magic.ogg",
+          "gain": 0.42,
+          "pitch": 1.2419999999999998,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "confirmation_001.ogg",
+          "gain": 0.18,
+          "pitch": 0.9521999999999999,
+          "delay": 0.025,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "f50d8255729f1c333a0a9ce05824f4796dd455c0048bcd054e07e6036a6bb503"
+    },
+    {
+      "key": "unit_pickup",
+      "variant": 1,
+      "path": "assets/audio/sfx_v3/unit_pickup_1.wav",
+      "duration": 0.14,
+      "peak": 0.3,
+      "rms": 0.032505987223585456,
+      "layers": [
+        {
+          "source": "cloth1.ogg",
+          "gain": 0.3,
+          "pitch": 1.455,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "pluck_001.ogg",
+          "gain": 0.24,
+          "pitch": 1.1155,
+          "delay": 0.0,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "0c0b578c064139152d27bec0abee1f53aa611efbd9d91dd6058a391cac7d0610"
+    },
+    {
+      "key": "unit_pickup",
+      "variant": 2,
+      "path": "assets/audio/sfx_v3/unit_pickup_2.wav",
+      "duration": 0.14,
+      "peak": 0.3,
+      "rms": 0.030638807370694708,
+      "layers": [
+        {
+          "source": "cloth1.ogg",
+          "gain": 0.3,
+          "pitch": 1.5,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "pluck_001.ogg",
+          "gain": 0.24,
+          "pitch": 1.15,
+          "delay": 0.0,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "13998c6b160ace283fae9e0b4ca32ee3fc87ee6e57021397b2d65a27ff205216"
+    },
+    {
+      "key": "unit_pickup",
+      "variant": 3,
+      "path": "assets/audio/sfx_v3/unit_pickup_3.wav",
+      "duration": 0.14,
+      "peak": 0.3,
+      "rms": 0.027631986988369727,
+      "layers": [
+        {
+          "source": "cloth1.ogg",
+          "gain": 0.3,
+          "pitch": 1.5524999999999998,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "pluck_001.ogg",
+          "gain": 0.24,
+          "pitch": 1.1902499999999998,
+          "delay": 0.0,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "d4417cb3ef86700fe4456b4dff1f34e06a6353b4d791235fa80856aed9d3a93d"
+    },
+    {
+      "key": "unit_place",
+      "variant": 1,
+      "path": "assets/audio/sfx_v3/unit_place_1.wav",
+      "duration": 0.18,
+      "peak": 0.3,
+      "rms": 0.04055028391397117,
+      "layers": [
+        {
+          "source": "drop_001.ogg",
+          "gain": 0.46,
+          "pitch": 0.9215,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "bookPlace1.ogg",
+          "gain": 0.18,
+          "pitch": 1.164,
+          "delay": 0.0,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "4593b602ffed8a8126451bddede684287349148107abc4f6140a17b52f3dfaf3"
+    },
+    {
+      "key": "unit_place",
+      "variant": 2,
+      "path": "assets/audio/sfx_v3/unit_place_2.wav",
+      "duration": 0.18,
+      "peak": 0.3,
+      "rms": 0.039850201103973575,
+      "layers": [
+        {
+          "source": "drop_001.ogg",
+          "gain": 0.46,
+          "pitch": 0.95,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "bookPlace1.ogg",
+          "gain": 0.18,
+          "pitch": 1.2,
+          "delay": 0.0,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "976ec387f2195b65d149744f954829c4ee090ff94cd29d6f568aaab912ed367c"
+    },
+    {
+      "key": "unit_place",
+      "variant": 3,
+      "path": "assets/audio/sfx_v3/unit_place_3.wav",
+      "duration": 0.18,
+      "peak": 0.3,
+      "rms": 0.0391204033480051,
+      "layers": [
+        {
+          "source": "drop_001.ogg",
+          "gain": 0.46,
+          "pitch": 0.9832499999999998,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "bookPlace1.ogg",
+          "gain": 0.18,
+          "pitch": 1.2419999999999998,
+          "delay": 0.0,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "382cf04559970f44aa58902d565f1bfd0a7cb11fd1580df3e328902d8071046c"
+    },
+    {
+      "key": "ui_confirm",
+      "variant": 1,
+      "path": "assets/audio/sfx_v3/ui_confirm_1.wav",
+      "duration": 0.17,
+      "peak": 0.3,
+      "rms": 0.027628710818655842,
+      "layers": [
+        {
+          "source": "click_003.ogg",
+          "gain": 0.45,
+          "pitch": 0.8924,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "pluck_002.ogg",
+          "gain": 0.13,
+          "pitch": 1.0185,
+          "delay": 0.01,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "9b015215e504b96b568b3e7fa032cfa2ffe18dadcc26f6454e42657cde773004"
+    },
+    {
+      "key": "ui_confirm",
+      "variant": 2,
+      "path": "assets/audio/sfx_v3/ui_confirm_2.wav",
+      "duration": 0.17,
+      "peak": 0.3,
+      "rms": 0.028083072740891477,
+      "layers": [
+        {
+          "source": "click_003.ogg",
+          "gain": 0.45,
+          "pitch": 0.92,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "pluck_002.ogg",
+          "gain": 0.13,
+          "pitch": 1.05,
+          "delay": 0.01,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "e64e601679350330b4efeae39d5560d00a0791209b24f3061c1c2ff56a3700b4"
+    },
+    {
+      "key": "ui_confirm",
+      "variant": 3,
+      "path": "assets/audio/sfx_v3/ui_confirm_3.wav",
+      "duration": 0.17,
+      "peak": 0.3,
+      "rms": 0.027853602395309724,
+      "layers": [
+        {
+          "source": "click_003.ogg",
+          "gain": 0.45,
+          "pitch": 0.9521999999999999,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "pluck_002.ogg",
+          "gain": 0.13,
+          "pitch": 1.0867499999999999,
+          "delay": 0.01,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "e80853109af79fbc30d704a4dc247aa035f38953c2a85240e8c0becb90460066"
+    },
+    {
+      "key": "ui_cancel",
+      "variant": 1,
+      "path": "assets/audio/sfx_v3/ui_cancel_1.wav",
+      "duration": 0.19,
+      "peak": 0.3,
+      "rms": 0.01461198942999763,
+      "layers": [
+        {
+          "source": "back_001.ogg",
+          "gain": 0.4,
+          "pitch": 0.97,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "cloth2.ogg",
+          "gain": 0.12,
+          "pitch": 1.261,
+          "delay": 0.0,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "f39069c7665291cb086a032304f3f9be4c39fb5b4f4c38daebac130ebb886543"
+    },
+    {
+      "key": "ui_cancel",
+      "variant": 2,
+      "path": "assets/audio/sfx_v3/ui_cancel_2.wav",
+      "duration": 0.19,
+      "peak": 0.3,
+      "rms": 0.01424735744274202,
+      "layers": [
+        {
+          "source": "back_001.ogg",
+          "gain": 0.4,
+          "pitch": 1.0,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "cloth2.ogg",
+          "gain": 0.12,
+          "pitch": 1.3,
+          "delay": 0.0,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "fbf5e2c851b6d61e024f94bd78b8d728fca532becb13f2a4bc12b88693931d60"
+    },
+    {
+      "key": "ui_cancel",
+      "variant": 3,
+      "path": "assets/audio/sfx_v3/ui_cancel_3.wav",
+      "duration": 0.19,
+      "peak": 0.3,
+      "rms": 0.014075221064819291,
+      "layers": [
+        {
+          "source": "back_001.ogg",
+          "gain": 0.4,
+          "pitch": 1.035,
+          "delay": 0.0,
+          "offset": 0.0
+        },
+        {
+          "source": "cloth2.ogg",
+          "gain": 0.12,
+          "pitch": 1.3455,
+          "delay": 0.0,
+          "offset": 0.0
+        }
+      ],
+      "sha256": "db6859d2027ddb06e3285350bad74c0ab8367a42a65bf2ccd72156c10302e081"
+    }
+  ],
+  "method": "Foley layers, original electric discharge, EQ, micro-variation, short tails, peak headroom; no hard saturation"
+}

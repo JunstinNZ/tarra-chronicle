@@ -1,0 +1,131 @@
+[gd_scene format=3 uid="uid://duspdww15xy4v"]
+
+[ext_resource type="Texture2D" path="res://assets/stone.png" id="20_jt4d8"]
+[ext_resource type="Resource" path="res://data/units/argon.tres" id="argon"]
+[ext_resource type="PackedScene" path="res://scenes/board/board.tscn" id="board"]
+[ext_resource type="Script" path="res://scripts/battle.gd" id="controller"]
+[ext_resource type="PackedScene" path="res://scenes/effects/skill_cutin.tscn" id="cutin"]
+[ext_resource type="PackedScene" path="res://scenes/ui/unit_details.tscn" id="details"]
+[ext_resource type="PackedScene" path="res://scenes/effects/combat_effect.tscn" id="effect"]
+[ext_resource type="Script" uid="uid://b5xqtgq1jb1jm" path="res://scripts/effects/effects_layer.gd" id="effects"]
+[ext_resource type="Resource" path="res://data/units/erin.tres" id="erin"]
+[ext_resource type="Resource" path="res://data/units/goblin.tres" id="goblin"]
+[ext_resource type="Resource" path="res://data/units/guard.tres" id="guard"]
+[ext_resource type="PackedScene" path="res://scenes/ui/battle_hud.tscn" id="hud"]
+[ext_resource type="Resource" path="res://data/units/kain.tres" id="kain"]
+[ext_resource type="Resource" path="res://data/units/lena.tres" id="lena"]
+[ext_resource type="Resource" path="res://data/units/lucian.tres" id="lucian"]
+[ext_resource type="Resource" path="res://data/units/sera.tres" id="sera"]
+[ext_resource type="Resource" path="res://data/units/skeleton.tres" id="skeleton"]
+[ext_resource type="PackedScene" path="res://scenes/units/unit.tscn" id="unit"]
+[ext_resource type="Script" path="res://scripts/data/unit_definition.gd" id="unit_type"]
+[ext_resource type="Resource" path="res://data/waves/wave_01.tres" id="wave1"]
+[ext_resource type="Resource" path="res://data/waves/wave_02.tres" id="wave2"]
+[ext_resource type="Resource" path="res://data/waves/wave_03.tres" id="wave3"]
+[ext_resource type="Resource" path="res://data/waves/wave_04.tres" id="wave4"]
+[ext_resource type="Resource" path="res://data/waves/wave_05.tres" id="wave5"]
+[ext_resource type="Script" path="res://scripts/data/wave_definition.gd" id="wave_type"]
+
+[node name="Battle" type="Node2D" unique_id=1182001717]
+script = ExtResource("controller")
+unit_scene = ExtResource("unit")
+unit_catalog = Array[ExtResource("unit_type")]([ExtResource("kain"), ExtResource("lena"), ExtResource("sera"), ExtResource("lucian"), ExtResource("erin"), ExtResource("guard"), ExtResource("goblin"), ExtResource("skeleton"), ExtResource("argon")])
+waves = Array[ExtResource("wave_type")]([ExtResource("wave1"), ExtResource("wave2"), ExtResource("wave3"), ExtResource("wave4"), ExtResource("wave5")])
+
+[node name="Background" type="ColorRect" parent="." unique_id=202563682]
+offset_right = 720.0
+offset_bottom = 1080.0
+mouse_filter = 2
+color = Color(0.067, 0.098, 0.11, 1)
+
+[node name="Battlefield" type="Node2D" parent="." unique_id=1344957298]
+position = Vector2(114, 182)
+
+[node name="Board" parent="Battlefield" unique_id=789970433 instance=ExtResource("board")]
+tile_texture = ExtResource("20_jt4d8")
+
+[node name="Units" type="Node2D" parent="Battlefield" unique_id=1297481636]
+
+[node name="Party" type="Node2D" parent="Battlefield/Units" unique_id=770583982]
+
+[node name="Kain" parent="Battlefield/Units/Party" unique_id=1522039572 instance=ExtResource("unit")]
+position = Vector2(82, 410)
+grid_position = Vector2i(1, 5)
+corner_radius = null
+
+[node name="Lena" parent="Battlefield/Units/Party" unique_id=739787861 instance=ExtResource("unit")]
+position = Vector2(328, 410)
+unit_id = 1
+grid_position = Vector2i(4, 5)
+definition = ExtResource("lena")
+corner_radius = null
+
+[node name="Sera" parent="Battlefield/Units/Party" unique_id=1418822133 instance=ExtResource("unit")]
+position = Vector2(0, 574)
+unit_id = 2
+grid_position = Vector2i(0, 7)
+definition = ExtResource("sera")
+corner_radius = null
+
+[node name="Lucian" parent="Battlefield/Units/Party" unique_id=1063019572 instance=ExtResource("unit")]
+position = Vector2(410, 574)
+unit_id = 3
+grid_position = Vector2i(5, 7)
+definition = ExtResource("lucian")
+corner_radius = null
+
+[node name="Erin" parent="Battlefield/Units/Party" unique_id=830684079 instance=ExtResource("unit")]
+position = Vector2(164, 574)
+unit_id = 4
+grid_position = Vector2i(2, 7)
+definition = ExtResource("erin")
+corner_radius = null
+
+[node name="Guard" parent="Battlefield/Units/Party" unique_id=164097156 instance=ExtResource("unit")]
+position = Vector2(246, 492)
+unit_id = 5
+grid_position = Vector2i(3, 6)
+definition = ExtResource("guard")
+corner_radius = null
+
+[node name="Enemies" type="Node2D" parent="Battlefield/Units" unique_id=2013550793]
+
+[node name="Goblin" parent="Battlefield/Units/Enemies" unique_id=1055889860 instance=ExtResource("unit")]
+position = Vector2(82, 164)
+unit_id = 100
+grid_position = Vector2i(1, 2)
+definition = ExtResource("goblin")
+enemy = true
+corner_radius = null
+
+[node name="Skeleton" parent="Battlefield/Units/Enemies" unique_id=2015801113 instance=ExtResource("unit")]
+position = Vector2(328, 164)
+unit_id = 101
+grid_position = Vector2i(4, 2)
+definition = ExtResource("skeleton")
+enemy = true
+corner_radius = null
+
+[node name="Effects" type="Node2D" parent="Battlefield" unique_id=1608336806]
+script = ExtResource("effects")
+effect_scene = ExtResource("effect")
+
+[node name="Flash" type="ColorRect" parent="Battlefield" unique_id=1460761556]
+modulate = Color(1, 1, 1, 0)
+offset_right = 492.0
+offset_bottom = 656.0
+mouse_filter = 2
+color = Color(1, 0.85, 0.55, 1)
+
+[node name="BattleHUD" parent="." unique_id=1210197698 instance=ExtResource("hud")]
+
+[node name="SkillCutin" parent="." unique_id=978977451 instance=ExtResource("cutin")]
+visible = false
+
+[node name="Audio" type="Node" parent="." unique_id=152444963]
+
+[node name="HitSound" type="AudioStreamPlayer" parent="Audio" unique_id=948570079]
+volume_db = -16.0
+
+[node name="UnitDetails" parent="." unique_id=1614430452 instance=ExtResource("details")]
+visible = false

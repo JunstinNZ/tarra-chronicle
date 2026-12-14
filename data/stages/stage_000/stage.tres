@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="StageDefinition" format=3]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="stage"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="wave"]
+[ext_resource type="Texture2D" path="res://assets/art/backgrounds/slime_marsh_v1.png" id="background"]
+[ext_resource type="Resource" path="res://data/stages/stage_000/waves/wave_01.tres" id="w1"]
+[ext_resource type="Resource" path="res://data/stages/stage_000/waves/wave_02.tres" id="w2"]
+[ext_resource type="Resource" path="res://data/stages/stage_000/waves/wave_03.tres" id="w3"]
+[resource]
+script = ExtResource("stage")
+stage_key = &"stage_000"
+stage_number = 0
+display_name = "First Resonance"
+is_tutorial = true
+scale_to_party = false
+background = ExtResource("background")
+waves = Array[ExtResource("wave")]([ExtResource("w1"),ExtResource("w2"),ExtResource("w3")])
+
+story_pages = PackedStringArray("At the marsh border, Garr raised his staff. Six pale lights answered: one from each traveler.\n\nGarr: \"Resonance is a promise. Two people hold the line; the others lend their strength.\"", "A distant bell rang beneath the water. The slimes along the road turned toward it as one.\n\nKain: \"Something is calling them.\"\nWalter: \"Then let us find who is asking for help.\"")

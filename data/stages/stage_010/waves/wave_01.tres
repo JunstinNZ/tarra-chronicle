@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="WaveDefinition" format=3]
+[ext_resource type="Script" path="res://scripts/content/unit_definition.gd" id="u"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/units/enemies/thorn_stalker.tres" id="e0"]
+[ext_resource type="Resource" path="res://data/units/enemies/expansion/bramble_creeper.tres" id="e1"]
+[ext_resource type="Resource" path="res://data/units/enemies/ruins_archer.tres" id="e2"]
+[ext_resource type="Resource" path="res://data/units/enemies/new_roster/slime_green.tres" id="e3"]
+
+[resource]
+script = ExtResource("w")
+enemy_level = 11
+reward_xp = 172
+wave_key = &"stage_010_wave_01"
+title = "Thorn Court"
+enemies = Array[ExtResource("u")]([ExtResource("e0"), ExtResource("e1"), ExtResource("e2"), ExtResource("e3")])
+positions = Array[Vector2i]([Vector2i(0, 1), Vector2i(5, 1), Vector2i(2, 0), Vector2i(3, 3)])
+random_spawn_patterns = 31
+hp_multiplier = 1.2
+offense_multiplier = 1.2

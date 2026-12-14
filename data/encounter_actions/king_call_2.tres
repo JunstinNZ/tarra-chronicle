@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="EncounterAction" format=3 uid="uid://b5ug6vvnbiru6"]
+
+[ext_resource type="Script" uid="uid://dbrwuj1qe3wck" path="res://scripts/content/encounter_action.gd" id="a"]
+[ext_resource type="Resource" uid="uid://c05ke7pgnvkbr" path="res://data/units/enemies/new_roster/goblin_sword.tres" id="summon"]
+
+[resource]
+script = ExtResource("a")
+action_key = &"king_call_2"
+display_name = "Call Reinforcements"
+kind = 2
+first_phase = 3
+target_count = 2
+summon_definition = ExtResource("summon")
+reposition_steps = 1
+spawn_pattern = 1

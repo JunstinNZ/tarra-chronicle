@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="StageDefinition" format=3]
+[ext_resource type="Texture2D" path="res://assets/art/backgrounds/ruined_fortress_v1.png" id="background"]
+[ext_resource type="Script" path="res://scripts/content/stage_definition.gd" id="s"]
+[ext_resource type="Script" path="res://scripts/content/wave_definition.gd" id="w"]
+[ext_resource type="Resource" path="res://data/stages/stage_017/waves/wave_01.tres" id="w0"]
+[ext_resource type="Resource" path="res://data/stages/stage_017/waves/wave_02.tres" id="w1"]
+[ext_resource type="Resource" path="res://data/stages/stage_017/waves/wave_03.tres" id="w2"]
+[ext_resource type="Resource" path="res://data/stages/stage_017/waves/wave_04.tres" id="w3"]
+
+[resource]
+script = ExtResource("s")
+stage_key = &"stage_017"
+stage_number = 17
+display_name = "Shattered Road"
+recommended_level = 18
+victory_title = "Stage 17 Clear"
+victory_message = "The Ashen Echo burns out!"
+waves = Array[ExtResource("w")]([ExtResource("w0"), ExtResource("w1"), ExtResource("w2"), ExtResource("w3")])
+background = ExtResource("background")
+story_pages = PackedStringArray("The Ashen Echo burned out like a candle. In the ashes lay the empty staff socket from the Cinder Ossuary.\n\nGarr: \"The seal's heart once rested here. The crack is calling its pieces home.\"", "Ahead, the sun dimmed at noon. A gate of black glass stood open, and someone waited beyond it.\n\nErin: \"It's getting dark. In the middle of the day.\"")

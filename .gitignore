@@ -1,0 +1,55 @@
+# --- Godot 4 ---
+.godot/
+.import/
+*.translation
+export_credentials.cfg
+.mono/
+data_*/
+mono_crash.*.json
+
+# --- Exported builds and build outputs ---
+builds/
+android/build/
+export_templates/
+*.apk
+*.apk.idsig
+*.aab
+*.ipa
+*.pck
+*.exe
+*.dmg
+*.xcframework/
+*.xcodeproj/
+
+# --- Generated previews / scratch ---
+docs/previews/
+Users/
+
+# --- Signing keys, certificates and secrets (never commit) ---
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.crt
+*.der
+*.p8
+*.mobileprovision
+*.provisionprofile
+KEYSTORE_INFO*
+*keystore*.txt
+*password*
+*secret*
+.env
+.env.*
+local.properties
+gradle.properties
+
+# --- OS / editor clutter ---
+.DS_Store
+Thumbs.db
+.claude/
+*.tmp
+*.swp
