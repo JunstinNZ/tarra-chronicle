@@ -1,5 +1,7 @@
 # Difficulty increase — 2026-10-21
 
+2026-12-14 balance pass "C" (BALANCE_PASS_20261214.md) supersedes the multipliers in the table below: stage 1 ordinary 1.10 (unchanged), stage 2 ordinary 1.25, stage 3-5 ordinary 1.30, crowds 1.05/0.90/0.80 HP; boss-wave offense stage 1 1.15, stage 2 1.25, stages 3-5 1.30 (boss HP multipliers unchanged). Stages 6-20 are set in tests/tools/build_stages_006_020.py.
+
 The user completed the current content and found it too easy. This pass raises pressure through existing enemies and mechanics, without adding surprise boss rules, changing faction themes or changing player growth/save data. Stage 0 remains unchanged. Twenty-three numbered wave Resources remain editable in the Inspector.
 
 | Encounter | HP multiplier | ATK and MATK multiplier |

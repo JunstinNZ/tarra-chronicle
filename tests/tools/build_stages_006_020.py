@@ -204,7 +204,7 @@ BOSS_HP_SCALE = {
  "briar_huntmaster": 0.955, "bone_sentinel": 0.937, "bramble_heart": 0.891, "rootbound_king": 0.88,
  "thorn_matron": 0.88, "tide_priestess": 0.909, "brine_king": 0.883, "tidemaw": 0.886,
  "thunderhawk": 0.893, "sky_titan": 0.827, "iron_warlord": 0.776, "ashen_echo": 0.774,
- "eclipse_regent": 0.78, "hollow_bellwarden": 0.774, "bell_caller": 0.70,
+ "eclipse_regent": 0.78, "hollow_bellwarden": 0.80, "bell_caller": 0.70,
 }
 def _scaled(stats, key):
     return (round(stats[0] * BOSS_HP_SCALE.get(key, 1.0)),) + tuple(stats[1:])
@@ -427,13 +427,23 @@ def wave_tres(stage, index, title, units, level, hp_mult, off_mult):
     body += [f'hp_multiplier = {hp_mult:g}', f'offense_multiplier = {off_mult:g}']
     return "\n".join(head + body) + "\n"
 
-# Boss waves keep the stage HP multiplier but use act one's offense multiplier: at 1.3-1.4 the
-# act 3-4 bosses whittled the bot party to a lone survivor in most fixed-level runs (2026-12-09).
-BOSS_WAVE_OFFENSE = 1.2
+# Boss waves keep the stage HP multiplier and use a shared offense multiplier. 2026-12-09 lowered it
+# to 1.2 (act 3-4 bosses at 1.3-1.4 left lone survivors); 2026-12-14 "C" balance pass (user pick,
+# measured on Linux headless, docs/BALANCE_PASS_20261214.md) raises it to 1.3 with per-boss overrides.
+BOSS_WAVE_OFFENSE = 1.3
 # The user asked for a clearly stronger final boss (2026-12-09). Measured on Mac: 1.3 left stage 20
 # about as hard as stage 16 (5/10 vs 6/10 fixed-level wins); 1.6 makes it the act-4 low (4/10);
 # 1.75 became a wall (7-12 losses before the first clear). Boss HP above 0.70 changed nothing measurable.
 FINAL_BOSS_OFFENSE = 1.6
+# Per-boss offense overrides for the boss wave (2026-12-14). Thorn Matron and Eclipse Regent were
+# spikes (14/20 and 11/20 fixed-level wins); Hollow Bellwarden's kit was weak (20/20), so it gets much
+# more offense and a slightly higher BOSS_HP_SCALE (0.80; higher breaks the 12-pincer budget).
+BOSS_OFFENSE = {"thorn_matron": 1.2, "eclipse_regent": 1.15, "hollow_bellwarden": 1.8}
+# Ordinary (non-boss) waves of stages 6-19 add these to their HP and offense multipliers
+# (2026-12-14), so ordinary waves wear the party down more. Stage 20 is left alone because its
+# 12-enemy wave is already the known stall point.
+ORDINARY_OFFENSE_BONUS = {n: 0.15 for n in range(6, 20)}
+ORDINARY_HP_BONUS = {n: 0.15 for n in range(6, 20)}
 
 BOSS_NAMES = {"thorn_matron": "Veyra, the Thorn Matron", "tidemaw": "Neris, the Tidemaw",
               "sky_titan": "Orun, the Storm Titan", "eclipse_regent": "Nyx, the Eclipse Regent"}
@@ -465,8 +475,10 @@ def build():
         for i, (title, units, hp) in enumerate(all_waves, start=1):
             is_boss = i == len(all_waves)
             write(f"{folder}/waves/wave_{i:02d}.tres",
-                  wave_tres(n, i, title, units, lvl + (1 if is_boss else 0), hp if hp else mult,
-                            (FINAL_BOSS_OFFENSE if n == max(STAGES) else BOSS_WAVE_OFFENSE) if is_boss else mult))
+                  wave_tres(n, i, title, units, lvl + (1 if is_boss else 0),
+                            (hp if hp else mult) if is_boss else round((hp if hp else mult) + ORDINARY_HP_BONUS.get(n, 0.0), 2),
+                            BOSS_OFFENSE.get(boss, FINAL_BOSS_OFFENSE if n == max(STAGES) else BOSS_WAVE_OFFENSE)
+                            if is_boss else round(mult + ORDINARY_OFFENSE_BONUS.get(n, 0.0), 2)))
             refs.append(f"res://{folder}/waves/wave_{i:02d}.tres")
         story = STORY[n]
         head = ['[gd_resource type="Resource" script_class="StageDefinition" format=3]',

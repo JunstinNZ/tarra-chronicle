@@ -1,5 +1,21 @@
 # Tarra Chronicle — Project Handoff
 
+## 2026-12-14: Balance pass "C" (allies, ordinary waves, boss waves)
+
+Current state first:
+- User asked for a balance check and stat changes, compared three options and picked "C". Details, before/after tables and results: BALANCE_PASS_20261214.md. Measured on Linux x86_64 Godot 4.7.2 headless (cloud copy of the repo), not on the Mac.
+- Allies: Erin ATK 26 -> 28, ATK growth 0.10 -> 0.12; Kain ATK growth 0.10 -> 0.11; Lucian MATK growth 0.12 -> 0.11, HP growth 0.09 -> 0.10.
+- Stages 1-5 (wave .tres): ordinary HP/offense +0.1 on stages 2-5 (stage 2 1.25, stages 3-5 1.30, crowd HP 1.05/0.90/0.80); boss-wave offense +0.05 (stage 1) / +0.1 (stages 2-5).
+- Stages 6-20 (generator, rerun from the project root): ORDINARY_HP_BONUS and ORDINARY_OFFENSE_BONUS +0.15 for stages 6-19; BOSS_WAVE_OFFENSE 1.2 -> 1.3; new BOSS_OFFENSE overrides Thorn Matron 1.2, Eclipse Regent 1.15, Hollow Bellwarden 1.8; Bellwarden BOSS_HP_SCALE 0.774 -> 0.80 (0.95 broke the 12-pincer budget in campaign_balance_test, so it was lowered rather than the test changed). Stage 20 unchanged (FINAL_BOSS_OFFENSE 1.6).
+- Fixed-level wins /20 (recommended level, seeds 1000-1019) total 348 -> 340 of 400; stage 10 14 -> 13, stage 18 11 -> 17, stage 19 20 -> 18, stage 20 5 -> 7, stage 9 19 -> 14, stage 12 18 -> 14. Completion sims (balanced, stop at clear) seed 1000 / 1001: 51 / 52 battles to clear all 20 (before 54 / 54), defeats 19 / 21 (before 20 / 18).
+
+Limitations:
+- Bot results, not human win rates; only two completion seeds. Act 1 is still easy for the bot. Stage 9 (Rootbound King) is now the steepest act-2 point (seed 1000 lost it eight times before clearing).
+- Economy spiral (losses -> bot buys levels -> enemy floor follows -> fragments stall) exists before and after; option B seed 1000 never cleared stage 20 in 108 battles. Not addressed in this pass.
+- Not checked on macOS, in the editor, on a device or by a human.
+
+Validation (Linux, isolated HOME per process): all 74 regression scripts except pause_log_test (known hang) run on this branch and on an unchanged copy of main 26f0c70. Same pre-existing failures on both: camp_economy_test (1), campaign_menu_save_test (1), content_library_test (2), hit_feedback_test (9), terra_rules_test (1). campaign_balance_test and difficulty_tuning_test pass (stage 19 budget 12). encounter_actions_test 'Dominated ally executes exactly one damaging basic and no links' failed 2 of 6 runs on this branch and 0 of 5 on main here; it is the known flaky check (2/3 on the original Mac, 12-09). role_growth_test regenerated simulation/role_growth_20261021.json. No export, install or save change.
+
 ## 2026-12-10 (later): Echo boss recolors (5 images)
 
 - The 5 echo bosses no longer borrow their source king's texture: bone_sentinel (S7, muted spectral moss green from skeleton_king), rootbound_king (S9, darker bark brown/amber from goblin_king), brine_king (S12, deep sea teal from slime_king, gold crown kept), ashen_echo (S17, ash grey with ember-orange fire kept, from skeleton_mage_king), hollow_bellwarden (S19, tarnished bronze/old gold from goblin_mage_king) use HSV recolors at assets/art/expansion_20261210/KEY.png (same size, alpha identical to source, same portrait region). Recolor script: tests/tools/recolor_echo_bosses.py (needs Pillow+numpy; run from project root). Generator entries now use art/region instead of from; .import mipmaps/generate=true. Backup and source-vs-recolor contact sheet: builds/_backup_20261210_echo_before/ (echo_preview.png). Validation (macOS Godot 4.7.2, isolated HOME, logs .godot/validation/mac-20261210-echo): reimport clean (first import had the same load-order errors as before); character_art, content, expansion, enemy_roster 0 failures; all 5 load non-null portrait/full_body from the new PNGs. Not checked: in-game look, editor, device. These are still derivative recolors, not unique illustrations.

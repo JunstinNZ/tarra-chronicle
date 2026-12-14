@@ -15,5 +15,5 @@ title = "Crossed Blades"
 enemies = Array[ExtResource("u")]([ExtResource("roster_0"), ExtResource("roster_1"), ExtResource("roster_2")])
 positions = Array[Vector2i]([Vector2i(1, 1), Vector2i(4, 1), Vector2i(2, 3)])
 random_spawn_patterns = 31
-hp_multiplier = 1.15
-offense_multiplier = 1.15
+hp_multiplier = 1.25
+offense_multiplier = 1.25
